@@ -1,0 +1,54 @@
+{
+	"aomGreekRumor0": {
+		"text": "Kerberoi, Hellfire Cerberi and Gatekeeper Cerberi are the mightiest creatures of the Greeks.",
+		"faction": "aomGreek"
+	},
+	"aomGreekRumor1": {
+		"text": "They say the Greeks raise a Temple of Olympus to honor the hero who brings them the Grail; in that town enlisting costs half, needs one rank less, and heroes of any age will come.",
+		"faction": "aomGreek"
+	},
+	"aomGreekRumor2": {
+		"text": "Greek soldiers who become veterans can be enlisted in town as Legend heroes like Jason and Heracles.",
+		"faction": "aomGreek"
+	},
+	"aomGreekRumor3": {
+		"text": "A Greek town grows age by age, from the Archaic to the Wonder Age, and with each age another hero statue rises before the Hero Shrine.",
+		"faction": "aomGreek"
+	},
+	"aomGreekRumor4": {
+		"text": "Heroes who visited the Temple of the Patrons swear by it: Zeus gives Attack, Poseidon Defense, Hades Spell Power and Demeter Knowledge.",
+		"faction": "aomGreek"
+	},
+	"aomGreekRumor5": {
+		"text": "The priests of the Oracle see far, and heroes who consult them for the first time gain a point of Knowledge.",
+		"faction": "aomGreek"
+	},
+	"aomGreekRumor6": {
+		"text": "The Siege Workshop builds two Helepoleis a week, each for nine hundred gold.",
+		"faction": "aomGreek"
+	},
+	"aomGreekRumor7": {
+		"text": "A Siren's song carries four hexes, and those she draws in forget even to strike back.",
+		"faction": "aomGreek"
+	},
+	"aomGreekRumor8": {
+		"text": "Scylla grows a new head every round, up to three, and each head means another retaliation.",
+		"faction": "aomGreek"
+	},
+	"aomGreekRumor9": {
+		"text": "The Shades of Hades roam the battlefield, and some of the humanoids who fall become new Shades.",
+		"faction": "aomGreek"
+	},
+	"aomGreekRumor10": {
+		"text": "Some of those the Wolves of Lykaon kill become wolves themselves.",
+		"faction": "aomGreek"
+	},
+	"aomGreekRumor11": {
+		"text": "Once the Common Hearth is built, six more Hoplites come to a Greek town every week.",
+		"faction": "aomGreek"
+	},
+	"aomGreekRumor12": {
+		"text": "The Hero Shrine takes four trophies: the Minotaur's Horn, the Hydra's Venom, the Cyclops' Hammer and the Head of Medusa. Offer all four, and the legends of the heroes come true on the battlefield.",
+		"faction": "aomGreek"
+	}
+}

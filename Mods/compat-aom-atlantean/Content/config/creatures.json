@@ -1,0 +1,242 @@
+{
+	"aom-atlantean:aomAutomaton": {
+		"abilities": {
+			"aomGreMyth": {
+				"type": "AOM_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-atlantean:aomAutomatonKronos": {
+		"abilities": {
+			"aomGreMyth": {
+				"type": "AOM_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-atlantean:aomAutomatonGaia": {
+		"abilities": {
+			"aomGreMyth": {
+				"type": "AOM_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-atlantean:aomCaladria": {
+		"abilities": {
+			"aomGreMyth": {
+				"type": "AOM_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-atlantean:aomCaladriaUranus": {
+		"abilities": {
+			"aomGreMyth": {
+				"type": "AOM_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-atlantean:aomCaladriaGaia": {
+		"abilities": {
+			"aomGreMyth": {
+				"type": "AOM_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-atlantean:aomNereid": {
+		"abilities": {
+			"aomGreMyth": {
+				"type": "AOM_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-atlantean:aomNereidKronos": {
+		"abilities": {
+			"aomGreMyth": {
+				"type": "AOM_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-atlantean:aomNereidUranus": {
+		"abilities": {
+			"aomGreMyth": {
+				"type": "AOM_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-atlantean:aomCentimanus": {
+		"abilities": {
+			"aomGreMyth": {
+				"type": "AOM_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-atlantean:aomCentimanusKronos": {
+		"abilities": {
+			"aomGreMyth": {
+				"type": "AOM_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-atlantean:aomCentimanusUranus": {
+		"abilities": {
+			"aomGreMyth": {
+				"type": "AOM_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-atlantean:aomTitan": {
+		"abilities": {
+			"aomGreMyth": {
+				"type": "AOM_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-atlantean:aomTitanKronos": {
+		"abilities": {
+			"aomGreMyth": {
+				"type": "AOM_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-atlantean:aomTitanGaia": {
+		"abilities": {
+			"aomGreMyth": {
+				"type": "AOM_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-atlantean:aomPromethean": {
+		"abilities": {
+			"aomGreMyth": {
+				"type": "AOM_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-atlantean:aomStymphalian": {
+		"abilities": {
+			"aomGreMyth": {
+				"type": "AOM_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-atlantean:aomTartarian": {
+		"abilities": {
+			"aomGreMyth": {
+				"type": "AOM_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-atlantean:aomArgus": {
+		"abilities": {
+			"aomGreMyth": {
+				"type": "AOM_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-atlantean:aomPrometheanOffspring": {
+		"abilities": {
+			"aomGreMyth": {
+				"type": "AOM_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-atlantean:aomServant": {
+		"abilities": {
+			"aomGreMyth": {
+				"type": "AOM_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-atlantean:aomSatyr": {
+		"abilities": {
+			"aomGreMyth": {
+				"type": "AOM_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-atlantean:aomDryad": {
+		"abilities": {
+			"aomGreMyth": {
+				"type": "AOM_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-atlantean:aomLampades": {
+		"abilities": {
+			"aomGreMyth": {
+				"type": "AOM_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-atlantean:aomManOWar": {
+		"abilities": {
+			"aomGreMyth": {
+				"type": "AOM_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-atlantean:aomCarnivora": {
+		"abilities": {
+			"aomGreMyth": {
+				"type": "AOM_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-atlantean:aomPrometheanLava": {
+		"abilities": {
+			"aomGreMyth": {
+				"type": "AOM_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-atlantean:aomSatyrGold": {
+		"abilities": {
+			"aomGreMyth": {
+				"type": "AOM_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-atlantean:aomLampadesStar": {
+		"abilities": {
+			"aomGreMyth": {
+				"type": "AOM_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-atlantean:aomBehemoth": {
+		"abilities": {
+			"aomGreMyth": {
+				"type": "AOM_MYTH",
+				"hidden": true
+			}
+		}
+	}
+}

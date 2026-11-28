@@ -1,0 +1,328 @@
+{
+	"AOM_MYTH": {
+		"hidden": true,
+		"creatureNature": false
+	},
+	"AOM_GRE_HEADGROWER": {
+		"hidden": true,
+		"creatureNature": false
+	},
+	"AOM_GRE_LOG": {
+		"hidden": true,
+		"creatureNature": false,
+		"valueDescriptions": {
+			"1": "%s strike from ambush for %d extra damage.",
+			"2": "The sun-fire of %s deals %d extra damage.",
+			"3": "%s roar: %d enemy stacks take %d damage.",
+			"4": "%s lure %s.",
+			"5": "%s grow a new head; %d now.",
+			"6": "%s grow fiercer: +%d Attack.",
+			"7": "%s heal %d friendly stacks.",
+			"8": "%s raise the Gorgon Head and %s turn to stone.",
+			"9": "%s touch %s, and they turn to gold.",
+			"10": "%s sears the necks of %s; no head grows next round.",
+			"11": "%s swarm the target for %d extra damage.",
+			"12": "Under the fangs of %s, %d %s turn into wolves.",
+			"13": "%s gore %s and knock them back.",
+			"14": "%s hurl %s away; the landing deals %d damage.",
+			"15": "%s carry off %s.",
+			"16": "%s loose a volley: %d enemy stacks take %d damage.",
+			"17": "%s burst apart: %d enemy stacks take %d damage.",
+			"18": "%s take the field (rank %d).",
+			"19": "%s hurl a boulder: %d enemy stacks take %d damage.",
+			"20": "%s burn from the fire boulder and take %d damage.",
+			"21": "%s shoot the walls %d more times.",
+			"22": "The wave crashes into the enemy: %d stacks take %d damage.",
+			"23": "Harvest Goddess: %d stacks heal %d health.",
+			"24": "King of the Gods: %d Legend heroes on the field, army +%d Attack.",
+			"25": "Legends: %d Legend heroes on the field, Legend heroes +%d Attack and Defense."
+		}
+	},
+	"AOM_GRE_AMBUSH_USED": {
+		"hidden": true,
+		"creatureNature": false
+	},
+	"AOM_GRE_ROAR_USED": {
+		"hidden": true,
+		"creatureNature": false
+	},
+	"AOM_GRE_VOLLEY_USED": {
+		"hidden": true,
+		"creatureNature": false
+	},
+	"AOM_GRE_SOULS": {
+		"hidden": true,
+		"creatureNature": false
+	},
+	"AOM_GRE_WOLFHP": {
+		"hidden": true,
+		"creatureNature": false
+	},
+	"AOM_GRE_FAVOR": {
+		"hidden": false,
+		"creatureNature": false,
+		"description": "{Favor}\n${val} now, +1 per round;\nboons at 2, 3 and 5.",
+		"valueDescriptions": {
+			"1": "%s gain Divinity: favor %d.",
+			"2": "%s receive the boon of their patron: favor %d.",
+			"3": "%s receive the power of the major god: favor %d."
+		},
+		"graphics": {
+			"icon": "aom/gre/abicons/laurel.png"
+		}
+	},
+	"AOM_GRE_DIVINITY": {
+		"hidden": false,
+		"creatureNature": false,
+		"description": "{Divinity}\nIgnores 15% of the target's\nDefense.",
+		"valueDescriptions": {},
+		"graphics": {
+			"icon": "aom/gre/abicons/divineWeapon.png"
+		}
+	},
+	"AOM_GRE_FAVOR_SEEN": {
+		"hidden": true,
+		"creatureNature": false
+	},
+	"AOM_GRE_FAVOR_TICK": {
+		"hidden": true,
+		"creatureNature": false
+	},
+	"AOM_GRE_FAVOR_TIER": {
+		"hidden": true,
+		"creatureNature": false
+	},
+	"AOM_GRE_FAVOR_PRAY": {
+		"hidden": true,
+		"creatureNature": false
+	},
+	"AOM_GRE_PETRO": {
+		"hidden": true,
+		"creatureNature": false
+	},
+	"AOM_GRE_HERO": {
+		"hidden": true,
+		"creatureNature": false
+	},
+	"AOM_GRE_HEROLV": {
+		"hidden": true,
+		"creatureNature": false
+	},
+	"AOM_GRE_TIDE_DONE": {
+		"hidden": true,
+		"creatureNature": false
+	},
+	"AOM_GRE_BALLISTA_K": {
+		"hidden": true,
+		"creatureNature": false
+	},
+	"AOM_GRE_GOD_ZEUS": {
+		"hidden": true,
+		"creatureNature": false
+	},
+	"AOM_GRE_GOD_POSEIDON": {
+		"hidden": true,
+		"creatureNature": false
+	},
+	"AOM_GRE_GOD_HADES": {
+		"hidden": true,
+		"creatureNature": false
+	},
+	"AOM_GRE_GOD_DEMETER": {
+		"hidden": true,
+		"creatureNature": false
+	},
+	"AOM_GRE_PETRO_LV": {
+		"hidden": false,
+		"creatureNature": false,
+		"description": "{Greek Petrobolos}\nRank ${val} by Ballistics (5\nwith three skills)",
+		"valueDescriptions": {},
+		"graphics": {
+			"icon": "aom/gre/abicons/boulder.png"
+		}
+	},
+	"AOM_GRE_STONE": {
+		"hidden": false,
+		"creatureNature": false,
+		"description": "{Petrified}\nTurned to stone: cannot act,\ntakes half damage",
+		"valueDescriptions": {},
+		"graphics": {
+			"icon": "aom/gre/abicons/medusaHead.png"
+		}
+	},
+	"AOM_GRE_LURED": {
+		"hidden": false,
+		"creatureNature": false,
+		"description": "{Lured}\nEnchanted by a Siren; cannot\nretaliate this round",
+		"valueDescriptions": {},
+		"graphics": {
+			"icon": "aom/gre/abicons/lure.png"
+		}
+	},
+	"AOM_GRE_HEADS": {
+		"hidden": false,
+		"creatureNature": false,
+		"description": "{Regrowth}\n${val} new heads grown",
+		"valueDescriptions": {},
+		"graphics": {
+			"icon": "aom/gre/abicons/heads.png"
+		}
+	},
+	"AOM_GRE_GROW": {
+		"hidden": false,
+		"creatureNature": false,
+		"description": "{Battle Fury}\n+${val} Attack",
+		"valueDescriptions": {},
+		"graphics": {
+			"icon": "aom/gre/abicons/labors.png"
+		}
+	},
+	"AOM_GRE_LYRE": {
+		"hidden": false,
+		"creatureNature": false,
+		"description": "{Lyre}\n+${val}% damage to myth\nunits",
+		"valueDescriptions": {},
+		"graphics": {
+			"icon": "aom/gre/abicons/lyre.png"
+		}
+	},
+	"AOM_GRE_BELT": {
+		"hidden": false,
+		"creatureNature": false,
+		"description": "{War Girdle}\n+${val}% damage",
+		"valueDescriptions": {},
+		"graphics": {
+			"icon": "aom/gre/abicons/girdle.png"
+		}
+	},
+	"AOM_GRE_SEARED": {
+		"hidden": false,
+		"creatureNature": false,
+		"description": "{Seared Necks}\nNo head grows next round",
+		"valueDescriptions": {},
+		"graphics": {
+			"icon": "aom/gre/abicons/sear.png"
+		}
+	},
+	"AOM_GRE_GOD": {
+		"hidden": true,
+		"creatureNature": false
+	},
+	"AOM_GRE_WITHER_HP": {
+		"hidden": true,
+		"creatureNature": false
+	},
+	"AOM_GRE_WITHERED": {
+		"hidden": false,
+		"creatureNature": false,
+		"description": "{Withered}\nCannot heal for ${val}\nrounds",
+		"graphics": {
+			"icon": "aom/gre/spells/aomGreWither_effect.png"
+		}
+	},
+	"AOM_GRE_SITE": {
+		"hidden": true,
+		"creatureNature": false,
+		"valueDescriptions": {
+			"1": "The Lure Glyph draws in %d enemy stacks.",
+			"2": "Lightning strikes %s for %d damage; %d perish.",
+			"3": "The hearth heals %d friendly stacks by %d each.",
+			"4": "%s are drawn to the hearth; %d join you."
+		}
+	},
+	"AOM_GRE_PIG_BACK": {
+		"hidden": false,
+		"creatureNature": false,
+		"description": "{Swine Curse}\nChanges back in ${val}\nrounds",
+		"graphics": {
+			"icon": "aom/gre/spells/aomGrePig_effect.png"
+		},
+		"valueDescriptions": {
+			"1": "%s are turned into pigs for %d rounds.",
+			"2": "The curse lifts: %s change back (%d)."
+		}
+	},
+	"AOM_GRE_LEGEND": {
+		"hidden": true,
+		"creatureNature": false
+	},
+	"AOM_GRE_LEGEND_XP": {
+		"hidden": true,
+		"creatureNature": false
+	},
+	"AOM_GRE_LEGEND_PRAY": {
+		"hidden": true,
+		"creatureNature": false
+	},
+	"AOM_GRE_PRAY_LV": {
+		"hidden": true,
+		"creatureNature": false
+	},
+	"AOM_GRE_PRAY_WISDOM": {
+		"hidden": true,
+		"creatureNature": false
+	},
+	"AOM_GRE_PRAY_MYST": {
+		"hidden": true,
+		"creatureNature": false
+	},
+	"AOM_GRE_PRAY_SEEN": {
+		"hidden": true,
+		"creatureNature": false
+	},
+	"AOM_GRE_PRAY_TICK": {
+		"hidden": true,
+		"creatureNature": false
+	},
+	"AOM_GRE_PRAY_LAST": {
+		"hidden": true,
+		"creatureNature": false
+	},
+	"AOM_GRE_PRAYER": {
+		"hidden": false,
+		"creatureNature": false,
+		"description": "{Temple Prayer}\n${val} prayer: next Greek\ngod power +${val}×8%",
+		"graphics": {
+			"icon": "aom/gre/skills/aomGrePray_basic_32.png"
+		},
+		"valueDescriptions": {
+			"1": "Temple Prayer: %s spends %d prayer for +%d% effect."
+		}
+	},
+	"AOM_GRE_EPIC": {
+		"hidden": true,
+		"creatureNature": false,
+		"valueDescriptions": {
+			"1": "The legend of %s comes true: %s (%d) join the fight."
+		}
+	},
+	"AOM_GRE_RAGE": {
+		"hidden": true,
+		"creatureNature": false,
+		"valueDescriptions": {
+			"1": "%s fall, and Eudoros cries the name of Patroclus: the army burns with the wrath of Achilles, +%d Attack and +1 Speed.",
+			"2": "%s fall, and Eudoros cries the name of Patroclus: the army burns with the wrath of Achilles, +%d Attack and +1 Speed; Achilles rages for +4 Attack more and an extra attack."
+		}
+	},
+	"AOM_GRE_RAGE_SEEN": {
+		"hidden": true,
+		"creatureNature": false
+	},
+	"AOM_GRE_SWARM_BASE": {
+		"hidden": true,
+		"creatureNature": false,
+		"valueDescriptions": {
+			"1": "Swarm: %d more Ant Myrmidons crawl out of the earth."
+		}
+	},
+	"AOM_GRE_WRATH": {
+		"hidden": true,
+		"creatureNature": false,
+		"valueDescriptions": {
+			"1": "Zeus' judgment: %d enemy stacks are struck for %d damage and -3 Defense for %d rounds.",
+			"2": "Poseidon raises the sea: %d enemy stacks -3 Attack and -2 Speed for %d rounds.",
+			"3": "Hades shows his dread: %d enemy stacks -3 Morale and -3 Luck for %d rounds.",
+			"4": "Demeter brings blight: %d enemy stacks cannot heal for %d rounds and lose 5% health each round."
+		}
+	}
+}

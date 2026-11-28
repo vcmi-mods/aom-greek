@@ -1,0 +1,325 @@
+{
+	"aomGreLegend": {
+		"name": "Legends",
+		"gainChance": {
+			"might": 0,
+			"magic": 0
+		},
+		"tags": {
+			"wisdom": false,
+			"special": false,
+			"onlyOnWaterMap": false,
+			"spellSchool": true,
+			"bannedForUniversity": true,
+			"bannedForWitchHut": true,
+			"bannedForScholar": true
+		},
+		"specialty": [],
+		"base": {
+			"effects": {
+				"combocreature1": {
+					"type": "PRIMARY_SKILL",
+					"subtype": "attack",
+					"val": 2,
+					"valueType": "ADDITIVE_VALUE",
+					"limiters": [
+						"allOf",
+						{
+							"type": "CREATURE_TYPE_LIMITER",
+							"creature": "aomGreOdysseus",
+							"includeUpgrades": false
+						}
+					]
+				},
+				"combocreature2": {
+					"type": "PRIMARY_SKILL",
+					"subtype": "defence",
+					"val": 2,
+					"valueType": "ADDITIVE_VALUE",
+					"limiters": [
+						"allOf",
+						{
+							"type": "CREATURE_TYPE_LIMITER",
+							"creature": "aomGreOdysseus",
+							"includeUpgrades": false
+						}
+					]
+				},
+				"mark": {
+					"type": "STACKS_SPEED",
+					"val": 0
+				},
+				"legend": {
+					"type": "COMBAT_EVENT_TRIGGER",
+					"subtype": "aomGreLegend",
+					"val": 1,
+					"valueType": "BASE_NUMBER",
+					"hidden": true,
+					"stacking": "aomGreLegend"
+				},
+				"comboLeadership": {
+					"type": "MORALE",
+					"val": 1,
+					"valueType": "BASE_NUMBER",
+					"limiters": [
+						"allOf",
+						{
+							"type": "HAS_ANOTHER_BONUS_LIMITER",
+							"bonusType": "MORALE",
+							"bonusSourceType": "SECONDARY_SKILL",
+							"bonusSourceID": "leadership"
+						},
+						{
+							"type": "HAS_ANOTHER_BONUS_LIMITER",
+							"bonusType": "AOM_GRE_HERO"
+						}
+					]
+				},
+				"comboOffence": {
+					"type": "HATES_TRAIT",
+					"subtype": "AOM_MYTH",
+					"val": 10,
+					"valueType": "BASE_NUMBER",
+					"limiters": [
+						"allOf",
+						{
+							"type": "HAS_ANOTHER_BONUS_LIMITER",
+							"bonusType": "PERCENTAGE_DAMAGE_BOOST",
+							"bonusSourceType": "SECONDARY_SKILL",
+							"bonusSourceID": "offence"
+						},
+						{
+							"type": "HAS_ANOTHER_BONUS_LIMITER",
+							"bonusType": "AOM_GRE_HERO"
+						}
+					]
+				},
+				"comboPray": {
+					"type": "AOM_GRE_LEGEND_PRAY",
+					"val": 1,
+					"valueType": "BASE_NUMBER",
+					"limiters": [
+						"allOf",
+						{
+							"type": "HAS_ANOTHER_BONUS_LIMITER",
+							"bonusType": "AOM_GRE_PRAY_LV",
+							"bonusSourceType": "SECONDARY_SKILL",
+							"bonusSourceID": "aomGrePray"
+						}
+					]
+				}
+			}
+		},
+		"basic": {
+			"description": "{Basic Legends}\n\nEnlisting needs 1 rank less;\nin battle each different Legend hero on your side\ngives Legend heroes +1 Attack and Defense (max +2).\n\n{#F800F8|Link effects}\n {#002366|Odysseus}: Odysseus +2 Attack and Defense.\n {#D7D7D7|Leadership}: Legend heroes +1 Morale.\n {#D7D7D7|Offense}: Legend heroes a further +10% damage to myth units.\n {#D7D7D7|Temple Prayer}: +1 prayer at the start of battle for each Legend hero on the field.",
+			"images": {
+				"small": "aom/gre/skills/aomGreLegend_basic_32",
+				"medium": "aom/gre/skills/aomGreLegend_basic_44",
+				"large": "aom/gre/skills/aomGreLegend_basic_82",
+				"scenarioBonus": "aom/gre/skills/aomGreLegend_basic_82"
+			},
+			"effects": {
+				"main": {
+					"type": "AOM_GRE_LEGEND",
+					"val": 1,
+					"valueType": "BASE_NUMBER"
+				},
+				"xp": {
+					"type": "AOM_GRE_LEGEND_XP",
+					"val": 1,
+					"valueType": "BASE_NUMBER"
+				}
+			}
+		},
+		"advanced": {
+			"description": "{Advanced Legends}\n\nEnlisting needs 2 ranks less;\nin battle each different Legend hero on your side\ngives Legend heroes +1 Attack and Defense (max +3).\n\n{#F800F8|Link effects}\n {#002366|Odysseus}: Odysseus +2 Attack and Defense.\n {#D7D7D7|Leadership}: Legend heroes +1 Morale.\n {#D7D7D7|Offense}: Legend heroes a further +10% damage to myth units.\n {#D7D7D7|Temple Prayer}: +1 prayer at the start of battle for each Legend hero on the field.",
+			"images": {
+				"small": "aom/gre/skills/aomGreLegend_advanced_32",
+				"medium": "aom/gre/skills/aomGreLegend_advanced_44",
+				"large": "aom/gre/skills/aomGreLegend_advanced_82",
+				"scenarioBonus": "aom/gre/skills/aomGreLegend_advanced_82"
+			},
+			"effects": {
+				"main": {
+					"type": "AOM_GRE_LEGEND",
+					"val": 2,
+					"valueType": "BASE_NUMBER"
+				},
+				"xp": {
+					"type": "AOM_GRE_LEGEND_XP",
+					"val": 2,
+					"valueType": "BASE_NUMBER"
+				}
+			}
+		},
+		"expert": {
+			"description": "{Expert Legends}\n\nEnlisting needs 3 ranks less;\nin battle each different Legend hero on your side\ngives Legend heroes +1 Attack and Defense (max +4).\n\n{#F800F8|Link effects}\n {#002366|Odysseus}: Odysseus +2 Attack and Defense.\n {#D7D7D7|Leadership}: Legend heroes +1 Morale.\n {#D7D7D7|Offense}: Legend heroes a further +10% damage to myth units.\n {#D7D7D7|Temple Prayer}: +1 prayer at the start of battle for each Legend hero on the field.",
+			"images": {
+				"small": "aom/gre/skills/aomGreLegend_expert_32",
+				"medium": "aom/gre/skills/aomGreLegend_expert_44",
+				"large": "aom/gre/skills/aomGreLegend_expert_82",
+				"scenarioBonus": "aom/gre/skills/aomGreLegend_expert_82"
+			},
+			"effects": {
+				"main": {
+					"type": "AOM_GRE_LEGEND",
+					"val": 3,
+					"valueType": "BASE_NUMBER"
+				},
+				"xp": {
+					"type": "AOM_GRE_LEGEND_XP",
+					"val": 3,
+					"valueType": "BASE_NUMBER"
+				}
+			}
+		}
+	},
+	"aomGrePray": {
+		"name": "Temple Prayer",
+		"gainChance": {
+			"might": 0,
+			"magic": 0
+		},
+		"tags": {
+			"wisdom": false,
+			"special": false,
+			"onlyOnWaterMap": false,
+			"spellSchool": true,
+			"bannedForUniversity": true,
+			"bannedForWitchHut": true,
+			"bannedForScholar": true
+		},
+		"specialty": [],
+		"base": {
+			"effects": {
+				"combocreature1": {
+					"type": "PRIMARY_SKILL",
+					"subtype": "attack",
+					"val": 2,
+					"valueType": "ADDITIVE_VALUE",
+					"limiters": [
+						"allOf",
+						{
+							"type": "CREATURE_TYPE_LIMITER",
+							"creature": "aomGreOrpheus",
+							"includeUpgrades": false
+						}
+					]
+				},
+				"combocreature2": {
+					"type": "PRIMARY_SKILL",
+					"subtype": "defence",
+					"val": 2,
+					"valueType": "ADDITIVE_VALUE",
+					"limiters": [
+						"allOf",
+						{
+							"type": "CREATURE_TYPE_LIMITER",
+							"creature": "aomGreOrpheus",
+							"includeUpgrades": false
+						}
+					]
+				},
+				"mark": {
+					"type": "STACKS_SPEED",
+					"val": 0
+				},
+				"pray": {
+					"type": "COMBAT_EVENT_TRIGGER",
+					"subtype": "aomGrePray",
+					"val": 1,
+					"valueType": "BASE_NUMBER",
+					"hidden": true,
+					"stacking": "aomGrePray"
+				},
+				"comboWisdom": {
+					"type": "AOM_GRE_PRAY_WISDOM",
+					"val": 1,
+					"valueType": "BASE_NUMBER",
+					"limiters": [
+						"allOf",
+						{
+							"type": "HAS_ANOTHER_BONUS_LIMITER",
+							"bonusType": "MAX_LEARNABLE_SPELL_LEVEL",
+							"bonusSourceType": "SECONDARY_SKILL",
+							"bonusSourceID": "wisdom"
+						}
+					]
+				},
+				"comboMysticism": {
+					"type": "AOM_GRE_PRAY_MYST",
+					"val": 1,
+					"valueType": "BASE_NUMBER",
+					"limiters": [
+						"allOf",
+						{
+							"type": "HAS_ANOTHER_BONUS_LIMITER",
+							"bonusType": "MANA_REGENERATION",
+							"bonusSourceType": "SECONDARY_SKILL",
+							"bonusSourceID": "mysticism"
+						}
+					]
+				}
+			}
+		},
+		"basic": {
+			"description": "{Basic Temple Prayer}\n\nGathers 1 prayer each round in battle, up to 3;\ncasting a Greek god power spends it all, +8% effect per point.\n\n{#F800F8|Link effects}\n {#002366|Orpheus}: Orpheus +2 Attack and Defense.\n {#D7D7D7|Wisdom}: +1 maximum prayer.\n {#D7D7D7|Mysticism}: starts each battle with 1 prayer.\n {#D7D7D7|Legends}: +1 prayer at the start of battle for each Legend hero on the field.",
+			"images": {
+				"small": "aom/gre/skills/aomGrePray_basic_32",
+				"medium": "aom/gre/skills/aomGrePray_basic_44",
+				"large": "aom/gre/skills/aomGrePray_basic_82",
+				"scenarioBonus": "aom/gre/skills/aomGrePray_basic_82"
+			},
+			"effects": {
+				"main": {
+					"type": "AOM_GRE_PRAY_LV",
+					"val": 1,
+					"valueType": "BASE_NUMBER"
+				}
+			}
+		},
+		"advanced": {
+			"description": "{Advanced Temple Prayer}\n\nGathers 1 prayer each round in battle, up to 4;\ncasting a Greek god power spends it all, +8% effect per point.\n\n{#F800F8|Link effects}\n {#002366|Orpheus}: Orpheus +2 Attack and Defense.\n {#D7D7D7|Wisdom}: +1 maximum prayer.\n {#D7D7D7|Mysticism}: starts each battle with 1 prayer.\n {#D7D7D7|Legends}: +1 prayer at the start of battle for each Legend hero on the field.",
+			"images": {
+				"small": "aom/gre/skills/aomGrePray_advanced_32",
+				"medium": "aom/gre/skills/aomGrePray_advanced_44",
+				"large": "aom/gre/skills/aomGrePray_advanced_82",
+				"scenarioBonus": "aom/gre/skills/aomGrePray_advanced_82"
+			},
+			"effects": {
+				"main": {
+					"type": "AOM_GRE_PRAY_LV",
+					"val": 2,
+					"valueType": "BASE_NUMBER"
+				}
+			}
+		},
+		"expert": {
+			"description": "{Expert Temple Prayer}\n\nGathers 2 prayer each round in battle, up to 5;\ncasting a Greek god power spends it all, +8% effect per point.\n\n{#F800F8|Link effects}\n {#002366|Orpheus}: Orpheus +2 Attack and Defense.\n {#D7D7D7|Wisdom}: +1 maximum prayer.\n {#D7D7D7|Mysticism}: starts each battle with 1 prayer.\n {#D7D7D7|Legends}: +1 prayer at the start of battle for each Legend hero on the field.",
+			"images": {
+				"small": "aom/gre/skills/aomGrePray_expert_32",
+				"medium": "aom/gre/skills/aomGrePray_expert_44",
+				"large": "aom/gre/skills/aomGrePray_expert_82",
+				"scenarioBonus": "aom/gre/skills/aomGrePray_expert_82"
+			},
+			"effects": {
+				"main": {
+					"type": "AOM_GRE_PRAY_LV",
+					"val": 3,
+					"valueType": "BASE_NUMBER"
+				}
+			}
+		}
+	},
+	"core:ballistics": {
+		"base": {
+			"effects": {
+				"aomGrePetroManual": {
+					"type": "MANUAL_CONTROL",
+					"subtype": "aomGrePetrobolosWM",
+					"val": 100
+				}
+			}
+		}
+	}
+}

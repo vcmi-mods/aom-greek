@@ -1,0 +1,758 @@
+{
+	"core:creatureBank": {
+		"types": {
+			"aomGreMazeBank": {
+				"name": "Labyrinth of Minos",
+				"aiValue": 10000,
+				"sounds": {
+					"ambient": [
+						"LOOPCAVE"
+					]
+				},
+				"templates": {
+					"base": {
+						"animation": "aom/gre/map/bank/aomGreMazeBank.json",
+						"visitableFrom": [
+							"---",
+							"+++",
+							"+++"
+						],
+						"mask": [
+							"VVV",
+							"BAB"
+						]
+					}
+				},
+				"rmg": {
+					"value": 8000,
+					"zoneLimit": 1,
+					"rarity": 40,
+					"mapLimit": 4
+				},
+				"onGuardedMessage": "A great windowless stone house with a pair of horns nailed over the door and gnawed bones before it. Inside is the labyrinth of Daedalus, the roars of the Minotaurs echoing off its walls. Will you take the thread and go in?",
+				"onVisitedMessage": "Someone has been here before you; only the empty lair remains.",
+				"visitMode": "once",
+				"selectMode": "selectFirst",
+				"guardsLayout": "creatureBankNarrow",
+				"rewards": [
+					{
+						"message": "The roaring stops, but this is only an outer gallery of Daedalus' Labyrinth; the horn is not here. Some gold and a treasure are scattered in a corner, and one Minotaur, won over, offers to follow you.",
+						"appearChance": {
+							"min": 0,
+							"max": 30
+						},
+						"guards": [
+							{
+								"amount": 1,
+								"type": "aomGreMinotaurBoss"
+							},
+							{
+								"amount": 2,
+								"type": "aomGreMinotaur"
+							},
+							{
+								"amount": 2,
+								"type": "aomGreMinotaur"
+							},
+							{
+								"amount": 2,
+								"type": "aomGreMinotaur"
+							},
+							{
+								"amount": 2,
+								"type": "aomGreMinotaur"
+							}
+						],
+						"creatures": [
+							{
+								"type": "aomGreMinotaur",
+								"amount": 1
+							}
+						],
+						"artifacts": [
+							{
+								"class": "TREASURE"
+							}
+						],
+						"resources": {
+							"gold": 1000
+						}
+					},
+					{
+						"message": "The last Minotaur falls at a corner. You take the Minotaur's Horn from a bronze ring on the wall. Some gold is scattered in a corner, and 2 Minotaurs, won over, offer to follow you.",
+						"appearChance": {
+							"min": 30,
+							"max": 60
+						},
+						"guards": [
+							{
+								"amount": 1,
+								"type": "aomGreMinotaurBoss"
+							},
+							{
+								"amount": 6,
+								"type": "aomGreMinotaur"
+							},
+							{
+								"amount": 6,
+								"type": "aomGreMinotaur"
+							},
+							{
+								"amount": 6,
+								"type": "aomGreMinotaur"
+							},
+							{
+								"amount": 6,
+								"type": "aomGreMinotaur"
+							}
+						],
+						"creatures": [
+							{
+								"type": "aomGreMinotaur",
+								"amount": 2
+							}
+						],
+						"artifacts": [
+							"aomGreTrophyHorn"
+						],
+						"resources": {
+							"gold": 5500
+						}
+					},
+					{
+						"message": "Asterion sinks to his knees at the heart of the labyrinth. You take one of his horns, and a treasure from under his straw bed. Some gold is scattered in a corner, and 3 Minotaurs, won over, offer to follow you.",
+						"appearChance": {
+							"min": 60,
+							"max": 90
+						},
+						"guards": [
+							{
+								"amount": 1,
+								"type": "aomGreMinotaurBoss"
+							},
+							{
+								"amount": 9,
+								"type": "aomGreMinotaur"
+							},
+							{
+								"amount": 9,
+								"type": "aomGreMinotaur"
+							},
+							{
+								"amount": 9,
+								"type": "aomGreMinotaur"
+							},
+							{
+								"amount": 9,
+								"type": "aomGreMinotaur"
+							}
+						],
+						"creatures": [
+							{
+								"type": "aomGreMinotaur",
+								"amount": 3
+							}
+						],
+						"artifacts": [
+							"aomGreTrophyHorn",
+							{
+								"class": "TREASURE"
+							}
+						],
+						"resources": {
+							"gold": 7000
+						}
+					},
+					{
+						"message": "The whole labyrinth falls silent, even the echoes. You take the Minotaur's Horn and the treasure King Minos locked away here. Some gold is scattered in a corner, and 4 Minotaurs, won over, offer to follow you.",
+						"appearChance": {
+							"min": 90,
+							"max": 100
+						},
+						"guards": [
+							{
+								"amount": 1,
+								"type": "aomGreMinotaurBoss"
+							},
+							{
+								"amount": 13,
+								"type": "aomGreMinotaur"
+							},
+							{
+								"amount": 13,
+								"type": "aomGreMinotaur"
+							},
+							{
+								"amount": 13,
+								"type": "aomGreMinotaur"
+							},
+							{
+								"amount": 13,
+								"type": "aomGreMinotaur"
+							}
+						],
+						"creatures": [
+							{
+								"type": "aomGreMinotaur",
+								"amount": 4
+							}
+						],
+						"artifacts": [
+							"aomGreTrophyHorn",
+							{
+								"class": "MINOR"
+							}
+						],
+						"resources": {
+							"gold": 9000
+						}
+					}
+				]
+			},
+			"aomGreLernaBank": {
+				"name": "Lernaean Swamp",
+				"aiValue": 14000,
+				"sounds": {
+					"ambient": [
+						"LOOPHYDR"
+					]
+				},
+				"templates": {
+					"base": {
+						"animation": "aom/gre/map/bank/aomGreLernaBank.json",
+						"visitableFrom": [
+							"---",
+							"+++",
+							"+++"
+						],
+						"mask": [
+							"VVV",
+							"BAB"
+						]
+					}
+				},
+				"rmg": {
+					"value": 12000,
+					"zoneLimit": 1,
+					"rarity": 40,
+					"mapLimit": 4
+				},
+				"onGuardedMessage": "The swamp water is so green it is black, foul vapors rise between dead trees, and long necks glide beneath the surface. The Lernaean Hydra lives under that mossy rock. Will you wade in?",
+				"onVisitedMessage": "Someone has been here before you; only the empty lair remains.",
+				"visitMode": "once",
+				"selectMode": "selectFirst",
+				"guardsLayout": "creatureBankNarrow",
+				"rewards": [
+					{
+						"message": "The Hydras sink into the black water. This is only a shallow edge of the Lernaean Swamp; their venom is not here. Some gold and a treasure are scattered in a corner, and one Hydra, won over, offers to follow you.",
+						"appearChance": {
+							"min": 0,
+							"max": 30
+						},
+						"guards": [
+							{
+								"amount": 1,
+								"type": "aomGreHydraBoss"
+							},
+							{
+								"amount": 2,
+								"type": "aomGreHydra"
+							},
+							{
+								"amount": 2,
+								"type": "aomGreHydra"
+							}
+						],
+						"creatures": [
+							{
+								"type": "aomGreHydra",
+								"amount": 1
+							}
+						],
+						"artifacts": [
+							{
+								"class": "TREASURE"
+							}
+						],
+						"resources": {
+							"gold": 4000
+						}
+					},
+					{
+						"message": "The severed necks smoke on the water. You fill a clay flask with Hydra's Venom. Some gold is scattered in a corner, and 2 Hydras, won over, offer to follow you.",
+						"appearChance": {
+							"min": 30,
+							"max": 60
+						},
+						"guards": [
+							{
+								"amount": 1,
+								"type": "aomGreHydraBoss"
+							},
+							{
+								"amount": 6,
+								"type": "aomGreHydra"
+							},
+							{
+								"amount": 6,
+								"type": "aomGreHydra"
+							}
+						],
+						"creatures": [
+							{
+								"type": "aomGreHydra",
+								"amount": 2
+							}
+						],
+						"artifacts": [
+							"aomGreTrophyBlood"
+						],
+						"resources": {
+							"gold": 11000
+						}
+					},
+					{
+						"message": "The last, deathless head of the Lernaean Hydra lies pinned under a great stone. You take its venom, and a treasure from a crack in the rock. Some gold is scattered in a corner, and 3 Hydras, won over, offer to follow you.",
+						"appearChance": {
+							"min": 60,
+							"max": 90
+						},
+						"guards": [
+							{
+								"amount": 1,
+								"type": "aomGreHydraBoss"
+							},
+							{
+								"amount": 11,
+								"type": "aomGreHydra"
+							},
+							{
+								"amount": 11,
+								"type": "aomGreHydra"
+							}
+						],
+						"creatures": [
+							{
+								"type": "aomGreHydra",
+								"amount": 3
+							}
+						],
+						"artifacts": [
+							"aomGreTrophyBlood",
+							{
+								"class": "TREASURE"
+							}
+						],
+						"resources": {
+							"gold": 18000
+						}
+					},
+					{
+						"message": "The vapors lift and the swamp runs clear for the first time. You take the Hydra's Venom and the treasure sunk in the mud. Some gold is scattered in a corner, and 4 Hydras, won over, offer to follow you.",
+						"appearChance": {
+							"min": 90,
+							"max": 100
+						},
+						"guards": [
+							{
+								"amount": 1,
+								"type": "aomGreHydraBoss"
+							},
+							{
+								"amount": 15,
+								"type": "aomGreHydra"
+							},
+							{
+								"amount": 15,
+								"type": "aomGreHydra"
+							}
+						],
+						"creatures": [
+							{
+								"type": "aomGreHydra",
+								"amount": 4
+							}
+						],
+						"artifacts": [
+							"aomGreTrophyBlood",
+							{
+								"class": "MINOR"
+							}
+						],
+						"resources": {
+							"gold": 21500
+						}
+					}
+				]
+			},
+			"aomGreCyclopsBank": {
+				"name": "Cyclops Cave",
+				"aiValue": 14000,
+				"sounds": {
+					"ambient": [
+						"LOOPVOLC"
+					]
+				},
+				"templates": {
+					"base": {
+						"animation": "aom/gre/map/bank/aomGreCyclopsBank.json",
+						"visitableFrom": [
+							"---",
+							"+++",
+							"+++"
+						],
+						"mask": [
+							"VVV",
+							"BAB"
+						]
+					}
+				},
+				"rmg": {
+					"value": 12000,
+					"zoneLimit": 1,
+					"rarity": 40,
+					"mapLimit": 4
+				},
+				"onGuardedMessage": "A great rocky hill, its cave half blocked by a boulder. The red glow of furnaces shines out and the clang of hammers shakes the ground: the Cyclopes are forging thunderbolts for Zeus. Will you go in?",
+				"onVisitedMessage": "Someone has been here before you; only the empty lair remains.",
+				"visitMode": "once",
+				"selectMode": "selectFirst",
+				"guardsLayout": "creatureBankNarrow",
+				"rewards": [
+					{
+						"message": "The Cyclopes lie among the sheep bones. This is only a shepherds' cave, with no anvil and no hammer. Some gold and a treasure are scattered in a corner, and one Cyclops, won over, offers to follow you.",
+						"appearChance": {
+							"min": 0,
+							"max": 30
+						},
+						"guards": [
+							{
+								"amount": 1,
+								"type": "aomGreCyclopsBoss"
+							},
+							{
+								"amount": 2,
+								"type": "aomGreCyclops"
+							},
+							{
+								"amount": 2,
+								"type": "aomGreCyclops"
+							}
+						],
+						"creatures": [
+							{
+								"type": "aomGreCyclops",
+								"amount": 1
+							}
+						],
+						"artifacts": [
+							{
+								"class": "TREASURE"
+							}
+						],
+						"resources": {
+							"gold": 4000
+						}
+					},
+					{
+						"message": "The furnace fire dies down. You take the Cyclops' Hammer from the anvil. Some gold is scattered in a corner, and 2 Cyclopes, won over, offer to follow you.",
+						"appearChance": {
+							"min": 30,
+							"max": 60
+						},
+						"guards": [
+							{
+								"amount": 1,
+								"type": "aomGreCyclopsBoss"
+							},
+							{
+								"amount": 6,
+								"type": "aomGreCyclops"
+							},
+							{
+								"amount": 6,
+								"type": "aomGreCyclops"
+							}
+						],
+						"creatures": [
+							{
+								"type": "aomGreCyclops",
+								"amount": 2
+							}
+						],
+						"artifacts": [
+							"aomGreTrophyHammer"
+						],
+						"resources": {
+							"gold": 10500
+						}
+					},
+					{
+						"message": "Brontes lays down his hammer. He hands it to you and digs a treasure out of the ashes. Some gold is scattered in a corner, and 3 Cyclopes, won over, offer to follow you.",
+						"appearChance": {
+							"min": 60,
+							"max": 90
+						},
+						"guards": [
+							{
+								"amount": 1,
+								"type": "aomGreCyclopsBoss"
+							},
+							{
+								"amount": 11,
+								"type": "aomGreCyclops"
+							},
+							{
+								"amount": 11,
+								"type": "aomGreCyclops"
+							}
+						],
+						"creatures": [
+							{
+								"type": "aomGreCyclops",
+								"amount": 3
+							}
+						],
+						"artifacts": [
+							"aomGreTrophyHammer",
+							{
+								"class": "TREASURE"
+							}
+						],
+						"resources": {
+							"gold": 17500
+						}
+					},
+					{
+						"message": "Only the crackle of the furnace is left in the cave. You take the Cyclops' Hammer and the treasure they made for the gods. Some gold is scattered in a corner, and 4 Cyclopes, won over, offer to follow you.",
+						"appearChance": {
+							"min": 90,
+							"max": 100
+						},
+						"guards": [
+							{
+								"amount": 1,
+								"type": "aomGreCyclopsBoss"
+							},
+							{
+								"amount": 15,
+								"type": "aomGreCyclops"
+							},
+							{
+								"amount": 15,
+								"type": "aomGreCyclops"
+							}
+						],
+						"creatures": [
+							{
+								"type": "aomGreCyclops",
+								"amount": 4
+							}
+						],
+						"artifacts": [
+							"aomGreTrophyHammer",
+							{
+								"class": "MINOR"
+							}
+						],
+						"resources": {
+							"gold": 21000
+						}
+					}
+				]
+			},
+			"aomGreGorgonBank": {
+				"name": "Gorgon Isle",
+				"aiValue": 10000,
+				"sounds": {
+					"ambient": [
+						"LOOPOCEA"
+					]
+				},
+				"templates": {
+					"base": {
+						"animation": "aom/gre/map/bank/aomGreGorgonBank.json",
+						"visitableFrom": [
+							"---",
+							"+++",
+							"+++"
+						],
+						"mask": [
+							"VVV",
+							"BAB"
+						]
+					}
+				},
+				"rmg": {
+					"value": 8000,
+					"zoneLimit": 1,
+					"rarity": 40,
+					"mapLimit": 4
+				},
+				"onGuardedMessage": "On a rocky isle stands a half-fallen temple surrounded by stone men: some raising shields, some looking back, some running. Behind the columns the snake hair of the Gorgons hisses. Do not meet their eyes. Will you land?",
+				"onVisitedMessage": "Someone has been here before you; only the empty lair remains.",
+				"visitMode": "once",
+				"selectMode": "selectFirst",
+				"guardsLayout": "creatureBankNarrow",
+				"rewards": [
+					{
+						"message": "The Medusas fall, and you never once looked up. This is only a small shrine off the Gorgon Isle; the Head of Medusa is not here. Some gold and a treasure are scattered in a corner, and one Gorgon Medusa, won over, offers to follow you.",
+						"appearChance": {
+							"min": 0,
+							"max": 30
+						},
+						"guards": [
+							{
+								"amount": 1,
+								"type": "aomGreMedusaBoss"
+							},
+							{
+								"amount": 1,
+								"type": "aomGreMedusa"
+							},
+							{
+								"amount": 1,
+								"type": "aomGreMedusa"
+							},
+							{
+								"amount": 1,
+								"type": "aomGreMedusa"
+							}
+						],
+						"creatures": [
+							{
+								"type": "aomGreMedusa",
+								"amount": 1
+							}
+						],
+						"artifacts": [
+							{
+								"class": "TREASURE"
+							}
+						],
+						"resources": {
+							"gold": 1000
+						}
+					},
+					{
+						"message": "The snakes hiss no more. With your back to the light you feel for the bag holding the Head of Medusa. Some gold is scattered in a corner, and 2 Gorgon Medusas, won over, offer to follow you.",
+						"appearChance": {
+							"min": 30,
+							"max": 60
+						},
+						"guards": [
+							{
+								"amount": 1,
+								"type": "aomGreMedusaBoss"
+							},
+							{
+								"amount": 4,
+								"type": "aomGreMedusa"
+							},
+							{
+								"amount": 4,
+								"type": "aomGreMedusa"
+							},
+							{
+								"amount": 4,
+								"type": "aomGreMedusa"
+							}
+						],
+						"creatures": [
+							{
+								"type": "aomGreMedusa",
+								"amount": 2
+							}
+						],
+						"artifacts": [
+							"aomGreTrophyHead"
+						],
+						"resources": {
+							"gold": 5000
+						}
+					},
+					{
+						"message": "Stheno, who cannot be killed, retreats into the sea. You take the Head of Medusa in its bag, and a treasure besides. Some gold is scattered in a corner, and 3 Gorgon Medusas, won over, offer to follow you.",
+						"appearChance": {
+							"min": 60,
+							"max": 90
+						},
+						"guards": [
+							{
+								"amount": 1,
+								"type": "aomGreMedusaBoss"
+							},
+							{
+								"amount": 7,
+								"type": "aomGreMedusa"
+							},
+							{
+								"amount": 7,
+								"type": "aomGreMedusa"
+							},
+							{
+								"amount": 7,
+								"type": "aomGreMedusa"
+							}
+						],
+						"creatures": [
+							{
+								"type": "aomGreMedusa",
+								"amount": 3
+							}
+						],
+						"artifacts": [
+							"aomGreTrophyHead",
+							{
+								"class": "TREASURE"
+							}
+						],
+						"resources": {
+							"gold": 7500
+						}
+					},
+					{
+						"message": "Only the sound of the waves is left, and the stone warriors seem to sigh with relief. You take the Head of Medusa and the temple treasure. Some gold is scattered in a corner, and 4 Gorgon Medusas, won over, offer to follow you.",
+						"appearChance": {
+							"min": 90,
+							"max": 100
+						},
+						"guards": [
+							{
+								"amount": 1,
+								"type": "aomGreMedusaBoss"
+							},
+							{
+								"amount": 10,
+								"type": "aomGreMedusa"
+							},
+							{
+								"amount": 10,
+								"type": "aomGreMedusa"
+							},
+							{
+								"amount": 10,
+								"type": "aomGreMedusa"
+							}
+						],
+						"creatures": [
+							{
+								"type": "aomGreMedusa",
+								"amount": 4
+							}
+						],
+						"artifacts": [
+							"aomGreTrophyHead",
+							{
+								"class": "MINOR"
+							}
+						],
+						"resources": {
+							"gold": 8500
+						}
+					}
+				]
+			}
+		}
+	}
+}

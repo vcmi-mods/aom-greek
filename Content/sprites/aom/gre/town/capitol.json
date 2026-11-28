@@ -1,0 +1,9 @@
+{
+	"basepath": "aom/gre/town/frames/",
+	"images": [
+		{
+			"frame": 0,
+			"file": "capitol_00.png"
+		}
+	]
+}

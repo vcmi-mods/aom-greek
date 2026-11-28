@@ -1,0 +1,526 @@
+{
+	"aomGreExtra": {
+		"implements": "combatEvent",
+		"script": "combat/aomGreExtra",
+		"patches": [],
+		"priority": 0,
+		"schema": {
+			"type": "object",
+			"properties": {
+				"school": {
+					"type": "string"
+				},
+				"once": {
+					"type": "boolean"
+				},
+				"log": {
+					"type": "number"
+				}
+			},
+			"additionalProperties": false
+		},
+		"description": "{Extra Damage}\nAttacks deal ${val}% extra\ndamage"
+	},
+	"aomGreRoar": {
+		"implements": "combatEvent",
+		"script": "combat/aomGreRoar",
+		"patches": [],
+		"priority": 0,
+		"schema": {
+			"type": "object",
+			"properties": {},
+			"additionalProperties": false
+		},
+		"description": "{Roar}\nFirst attack: enemies within\n2 hexes take ${val}% of it"
+	},
+	"aomGreLure": {
+		"implements": "combatEvent",
+		"script": "combat/aomGreLure",
+		"patches": [],
+		"priority": 0,
+		"schema": {
+			"type": "object",
+			"properties": {},
+			"additionalProperties": false
+		},
+		"description": "{Lure}\nEach round pulls in an enemy\nwithin ${val} hexes"
+	},
+	"aomGreHeads": {
+		"implements": "combatEvent",
+		"script": "combat/aomGreHeads",
+		"patches": [],
+		"priority": 0,
+		"schema": {
+			"type": "object",
+			"properties": {
+				"max": {
+					"type": "number"
+				}
+			},
+			"additionalProperties": false
+		},
+		"description": "{Regrowth}\nNew head each round: +${val}\nAttack, +1 retal."
+	},
+	"aomGreGrow": {
+		"implements": "combatEvent",
+		"script": "combat/aomGreGrow",
+		"patches": [],
+		"priority": 0,
+		"schema": {
+			"type": "object",
+			"properties": {
+				"myth": {
+					"type": "boolean"
+				},
+				"cap": {
+					"type": "number"
+				}
+			},
+			"additionalProperties": false
+		},
+		"description": "{Battle Fury}\n+${val} Attack per enemy\nstack destroyed"
+	},
+	"aomGreMentor": {
+		"implements": "combatEvent",
+		"script": "combat/aomGreMentor",
+		"patches": [],
+		"priority": 0,
+		"schema": {
+			"type": "object",
+			"properties": {},
+			"additionalProperties": false
+		},
+		"description": "{Mentor}\nEach round heals allies\nwithin 3 hexes by ${val}%"
+	},
+	"aomGreStone": {
+		"implements": "combatEvent",
+		"script": "combat/aomGreStone",
+		"patches": [],
+		"priority": 0,
+		"schema": {
+			"type": "object",
+			"properties": {
+				"myth": {
+					"type": "boolean"
+				},
+				"log": {
+					"type": "number"
+				}
+			},
+			"additionalProperties": false
+		},
+		"description": "{Petrify}\n${val}% chance to petrify\nthe target for 1 round"
+	},
+	"aomGreAura": {
+		"implements": "combatEvent",
+		"script": "combat/aomGreAura",
+		"patches": [],
+		"priority": 0,
+		"schema": {
+			"type": "object",
+			"properties": {
+				"kind": {
+					"type": "string"
+				}
+			},
+			"additionalProperties": false
+		},
+		"description": "{Adjacent Bonus}\nAdjacent allies gain a bonus"
+	},
+	"aomGreSear": {
+		"implements": "combatEvent",
+		"script": "combat/aomGreSear",
+		"patches": [],
+		"priority": 0,
+		"schema": {
+			"type": "object",
+			"properties": {},
+			"additionalProperties": false
+		},
+		"description": "{Seared Necks}\nA head-grower it hits grows\nno head next round"
+	},
+	"aomGreRise": {
+		"implements": "combatEvent",
+		"script": "combat/aomGreRise",
+		"patches": [],
+		"priority": 100,
+		"schema": {
+			"type": "object",
+			"properties": {
+				"hades": {
+					"type": "boolean"
+				}
+			},
+			"additionalProperties": false
+		},
+		"description": "{Underworld Rising}\n${val}% of fallen friendly\nhumanoids rise as Shades"
+	},
+	"aomGreWolf": {
+		"implements": "combatEvent",
+		"script": "combat/aomGreWolf",
+		"patches": [],
+		"priority": 0,
+		"schema": {
+			"type": "object",
+			"properties": {},
+			"additionalProperties": false
+		},
+		"description": "{Feral Surge}\n${val}% of humanoids it\nkills rise as wolves"
+	},
+	"aomGreToss": {
+		"implements": "combatEvent",
+		"script": "combat/aomGreToss",
+		"patches": [],
+		"priority": 0,
+		"schema": {
+			"type": "object",
+			"properties": {
+				"mode": {
+					"type": "string"
+				}
+			},
+			"additionalProperties": false
+		},
+		"description": "{Displacing Attack}\nMoves the target after\nattacking"
+	},
+	"aomGreVolley": {
+		"implements": "combatEvent",
+		"script": "combat/aomGreVolley",
+		"patches": [],
+		"priority": 0,
+		"schema": {
+			"type": "object",
+			"properties": {},
+			"additionalProperties": false
+		},
+		"description": "{Volley}\nOnce per battle a shot hits\nall around the target"
+	},
+	"aomGreBurst": {
+		"implements": "combatEvent",
+		"script": "combat/aomGreBurst",
+		"patches": [],
+		"priority": 100,
+		"schema": {
+			"type": "object",
+			"properties": {},
+			"additionalProperties": false
+		},
+		"description": "{Shell Burst}\nWhen killed, damages\nadjacent enemies"
+	},
+	"aomGrePetro": {
+		"implements": "combatEvent",
+		"script": "combat/aomGrePetro",
+		"patches": [],
+		"priority": 0,
+		"schema": {
+			"type": "object",
+			"properties": {},
+			"additionalProperties": false
+		},
+		"description": "{Greek Petrobolos}\nWith Ballistics replaces the\ncatapult"
+	},
+	"aomGrePetroWM": {
+		"implements": "combatEvent",
+		"script": "combat/aomGrePetroWM",
+		"patches": [],
+		"priority": 0,
+		"schema": {
+			"type": "object",
+			"properties": {},
+			"additionalProperties": false
+		},
+		"description": "{Greek Petrobolos}\nBoulders, fire boulders,\nextra siege shots"
+	},
+	"aomGreBurn": {
+		"implements": "combatEvent",
+		"script": "combat/aomGreBurn",
+		"patches": [],
+		"priority": 0,
+		"schema": {
+			"type": "object",
+			"properties": {},
+			"additionalProperties": false
+		},
+		"description": "{Burning}\nTakes ${val} fire damage\neach round"
+	},
+	"aomGreZeus": {
+		"implements": "combatEvent",
+		"script": "combat/aomGreZeus",
+		"patches": [],
+		"priority": 0,
+		"schema": {
+			"type": "object",
+			"properties": {
+				"cap": {
+					"type": "number"
+				}
+			},
+			"additionalProperties": false
+		},
+		"description": "{King of the Gods}\nLegends +${val} Attack, +1\nSpeed; +1 Attack each"
+	},
+	"aomGreTide": {
+		"implements": "combatEvent",
+		"script": "combat/aomGreTide",
+		"patches": [],
+		"priority": 0,
+		"schema": {
+			"type": "object",
+			"properties": {},
+			"additionalProperties": false
+		},
+		"description": "{Lord of the Seas}\nA wave pushes back enemy\nground troops at the start"
+	},
+	"aomGreFavor": {
+		"implements": "combatEvent",
+		"script": "combat/aomGreFavor",
+		"patches": [],
+		"priority": 0,
+		"schema": {
+			"type": "object",
+			"properties": {
+				"creatures": {
+					"type": "array"
+				},
+				"patron": {
+					"type": "string"
+				},
+				"god": {
+					"type": "string"
+				}
+			},
+			"additionalProperties": false
+		},
+		"description": "{Favor}\nFavor +${val} per round;\nboons at 2, 3 and 5"
+	},
+	"aomGreHarvest": {
+		"implements": "combatEvent",
+		"script": "combat/aomGreHarvest",
+		"patches": [],
+		"priority": 0,
+		"schema": {
+			"type": "object",
+			"properties": {},
+			"additionalProperties": false
+		},
+		"description": "{Harvest Goddess}\nHeals ${val}% of health each\nround, revives dead"
+	},
+	"aomGreDamage": {
+		"implements": "spellEffect",
+		"script": "spells/aomGreDamage",
+		"patches": [],
+		"schema": {
+			"type": "object",
+			"additionalProperties": true
+		}
+	},
+	"aomGreTimed": {
+		"implements": "spellEffect",
+		"script": "spells/aomGreTimed",
+		"patches": [],
+		"schema": {
+			"type": "object",
+			"additionalProperties": true
+		}
+	},
+	"aomGreSummon": {
+		"implements": "spellEffect",
+		"script": "spells/aomGreSummon",
+		"patches": [],
+		"schema": {
+			"type": "object",
+			"additionalProperties": true
+		}
+	},
+	"aomGreSiteEffect": {
+		"implements": "spellEffect",
+		"script": "spells/aomGreSite",
+		"patches": [],
+		"schema": {
+			"type": "object",
+			"additionalProperties": true
+		}
+	},
+	"aomGreObstacle": {
+		"implements": "spellEffect",
+		"script": "spells/aomGreObstacle",
+		"patches": [],
+		"schema": {
+			"type": "object",
+			"additionalProperties": true
+		}
+	},
+	"aomGrePigEffect": {
+		"implements": "spellEffect",
+		"script": "spells/aomGrePig",
+		"patches": [],
+		"schema": {
+			"type": "object",
+			"additionalProperties": true
+		}
+	},
+	"aomGreSite": {
+		"implements": "combatEvent",
+		"script": "combat/aomGreSite",
+		"patches": [],
+		"priority": 0,
+		"schema": {
+			"type": "object",
+			"properties": {
+				"kind": {
+					"type": "string"
+				},
+				"x": {
+					"type": "number"
+				},
+				"y": {
+					"type": "number"
+				},
+				"radius": {
+					"type": "number"
+				},
+				"animation": {
+					"type": "string"
+				},
+				"left": {
+					"type": "number"
+				},
+				"hits": {
+					"type": "number"
+				},
+				"stage": {
+					"type": "number"
+				}
+			},
+			"additionalProperties": false
+		},
+		"description": "{God Site}\nThe effect of a Greek god-\npower site each round."
+	},
+	"aomGreWithered": {
+		"implements": "combatEvent",
+		"script": "combat/aomGreWithered",
+		"patches": [],
+		"priority": 0,
+		"schema": {
+			"type": "object",
+			"properties": {
+				"left": {
+					"type": "number"
+				},
+				"drain": {
+					"type": "number"
+				}
+			},
+			"additionalProperties": false
+		},
+		"description": "{Withered}\nCannot heal."
+	},
+	"aomGrePigBack": {
+		"implements": "combatEvent",
+		"script": "combat/aomGrePigBack",
+		"patches": [],
+		"priority": 0,
+		"schema": {
+			"type": "object",
+			"properties": {
+				"creature": {
+					"type": "string"
+				},
+				"left": {
+					"type": "number"
+				}
+			},
+			"additionalProperties": false
+		},
+		"description": "{Swine Curse}\nTurned into a pig; changes\nback in a few rounds."
+	},
+	"aomGrePray": {
+		"implements": "combatEvent",
+		"script": "combat/aomGrePray",
+		"patches": [],
+		"priority": 0,
+		"schema": {
+			"type": "object",
+			"properties": {},
+			"additionalProperties": false
+		},
+		"description": "{Temple Prayer}\nGathers prayer in battle,\nspent on Greek god powers."
+	},
+	"aomGreLegend": {
+		"implements": "combatEvent",
+		"script": "combat/aomGreLegend",
+		"patches": [],
+		"priority": 0,
+		"schema": {
+			"type": "object",
+			"properties": {},
+			"additionalProperties": false
+		},
+		"description": "{Legends}\nLegends +1 Attack and\nDefense per Legend"
+	},
+	"aomGreEpic": {
+		"implements": "spellEffect",
+		"script": "spells/aomGreEpic",
+		"patches": [],
+		"schema": {
+			"type": "object",
+			"additionalProperties": true
+		}
+	},
+	"aomGreVengeance": {
+		"implements": "combatEvent",
+		"script": "combat/aomGreVengeance",
+		"patches": [],
+		"priority": 0,
+		"schema": {
+			"type": "object",
+			"properties": {
+				"achilles": {
+					"type": "number"
+				}
+			},
+			"additionalProperties": false
+		},
+		"description": "{Patroclus' Vengeance}\nFirst stack lost: army\n+${val} Attack, +1 Speed"
+	},
+	"aomGreSwarm": {
+		"implements": "combatEvent",
+		"script": "combat/aomGreSwarm",
+		"patches": [],
+		"priority": 0,
+		"schema": {
+			"type": "object",
+			"properties": {
+				"cap": {
+					"type": "number"
+				},
+				"creature": {
+					"type": "string"
+				}
+			},
+			"additionalProperties": false
+		},
+		"description": "{Swarm}\nAnt Myrmidons +${val}% each\nround, max ${cap}×"
+	},
+	"aomGreSwarmStrike": {
+		"implements": "combatEvent",
+		"script": "combat/aomGreSwarmStrike",
+		"patches": [],
+		"priority": 0,
+		"schema": {
+			"type": "object",
+			"properties": {},
+			"additionalProperties": false
+		},
+		"description": "{Swarm Strike}\n+${val}% damage per other\nally beside the target"
+	},
+	"aomGreWrath": {
+		"implements": "spellEffect",
+		"script": "spells/aomGreWrath",
+		"patches": [],
+		"schema": {
+			"type": "object",
+			"additionalProperties": true
+		}
+	}
+}

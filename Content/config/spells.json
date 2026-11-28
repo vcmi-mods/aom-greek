@@ -1,0 +1,2041 @@
+{
+	"aomGreBolt": {
+		"type": "combat",
+		"name": "Divine Bolt",
+		"targetType": "CREATURE",
+		"school": {
+			"air": true,
+			"earth": false,
+			"fire": false,
+			"water": false
+		},
+		"level": 3,
+		"power": 30,
+		"defaultGainChance": 0,
+		"gainChance": {},
+		"flags": {
+			"damage": true,
+			"negative": true
+		},
+		"targetCondition": {
+			"noneOf": {
+				"bonus.SIEGE_WEAPON": "absolute"
+			}
+		},
+		"animation": {
+			"affect": [
+				"aom/gre/fx/spBolt"
+			]
+		},
+		"sounds": {
+			"cast": "aom/gre/sp_aomGreBolt.wav"
+		},
+		"graphics": {
+			"iconBook": "aom/gre/spells/aomGreBolt_book",
+			"iconScroll": "aom/gre/spells/aomGreBolt_scroll",
+			"iconScenarioBonus": "aom/gre/spells/aomGreBolt_bonus",
+			"iconEffect": "aom/gre/spells/aomGreBolt_effect",
+			"iconImmune": "aom/gre/spells/aomGreBolt_effect"
+		},
+		"levels": {
+			"base": {
+				"range": "0",
+				"targetModifier": {
+					"smart": true
+				},
+				"battleEffects": {
+					"bolt": {
+						"type": "aomGreDamage",
+						"minKill": true
+					}
+				}
+			},
+			"none": {
+				"description": "{Divine Bolt}\n\nZeus' thunderbolt strikes an enemy stack for (Power×30+50) damage, killing at least one.\n{Affinity}: cast by a hero of Zeus: +25% damage.",
+				"cost": 15,
+				"power": 50
+			},
+			"basic": {
+				"description": "{Basic Divine Bolt}\n\nZeus' thunderbolt strikes an enemy stack for (Power×30+50) damage, killing at least one.\n{Affinity}: cast by a hero of Zeus: +25% damage.",
+				"cost": 12,
+				"power": 50
+			},
+			"advanced": {
+				"description": "{Advanced Divine Bolt}\n\nZeus' thunderbolt strikes an enemy stack for (Power×30+75) damage, killing at least one.\n{Affinity}: cast by a hero of Zeus: +25% damage.",
+				"cost": 12,
+				"power": 75
+			},
+			"expert": {
+				"description": "{Expert Divine Bolt}\n\nZeus' thunderbolt strikes an enemy stack for (Power×30+100) damage, killing at least one.\n{Affinity}: cast by a hero of Zeus: +25% damage.",
+				"cost": 12,
+				"power": 100
+			}
+		}
+	},
+	"aomGreSentinel": {
+		"type": "combat",
+		"name": "Sentinel",
+		"targetType": "NO_TARGET",
+		"school": {
+			"air": false,
+			"earth": true,
+			"fire": false,
+			"water": false
+		},
+		"level": 3,
+		"power": 2,
+		"defaultGainChance": 0,
+		"gainChance": {},
+		"flags": {
+			"positive": true
+		},
+		"targetCondition": {},
+		"animation": {},
+		"sounds": {
+			"cast": "aom/gre/sp_aomGreSentinel.wav"
+		},
+		"graphics": {
+			"iconBook": "aom/gre/spells/aomGreSentinel_book",
+			"iconScroll": "aom/gre/spells/aomGreSentinel_scroll",
+			"iconScenarioBonus": "aom/gre/spells/aomGreSentinel_bonus",
+			"iconEffect": "aom/gre/spells/aomGreSentinel_effect",
+			"iconImmune": "aom/gre/spells/aomGreSentinel_effect"
+		},
+		"levels": {
+			"base": {
+				"range": "X",
+				"battleEffects": {
+					"sentinel": {
+						"type": "aomGreSummon",
+						"id": "aom-greek:aomGreSentinel",
+						"permanent": false,
+						"exclusive": false,
+						"summonByHealth": false,
+						"animation": "aom/gre/fx/spSentinel.json"
+					}
+				}
+			},
+			"none": {
+				"description": "{Sentinel}\n\nHades raises (Power×2+0) stone guardians before your lines: they cannot move, shoot enemies, and vanish after the battle.\n{Affinity}: cast by a hero of Hades: +25% summoned.",
+				"cost": 15,
+				"power": 0
+			},
+			"basic": {
+				"description": "{Basic Sentinel}\n\nHades raises (Power×2+0) stone guardians before your lines: they cannot move, shoot enemies, and vanish after the battle.\n{Affinity}: cast by a hero of Hades: +25% summoned.",
+				"cost": 12,
+				"power": 0
+			},
+			"advanced": {
+				"description": "{Advanced Sentinel}\n\nHades raises (Power×2+4) stone guardians before your lines: they cannot move, shoot enemies, and vanish after the battle.\n{Affinity}: cast by a hero of Hades: +25% summoned.",
+				"cost": 12,
+				"power": 4
+			},
+			"expert": {
+				"description": "{Expert Sentinel}\n\nHades raises (Power×2+8) stone guardians before your lines: they cannot move, shoot enemies, and vanish after the battle.\n{Affinity}: cast by a hero of Hades: +25% summoned.",
+				"cost": 12,
+				"power": 8
+			}
+		}
+	},
+	"aomGreLure": {
+		"type": "combat",
+		"name": "Lure Glyph",
+		"targetType": "LOCATION",
+		"school": {
+			"air": false,
+			"earth": false,
+			"fire": false,
+			"water": true
+		},
+		"level": 2,
+		"power": 1,
+		"defaultGainChance": 0,
+		"gainChance": {},
+		"flags": {
+			"indifferent": true
+		},
+		"targetCondition": {},
+		"animation": {
+			"affect": [
+				"aom/gre/fx/spLure"
+			]
+		},
+		"sounds": {
+			"cast": "aom/gre/sp_aomGreLure.wav"
+		},
+		"graphics": {
+			"iconBook": "aom/gre/spells/aomGreLure_book",
+			"iconScroll": "aom/gre/spells/aomGreLure_scroll",
+			"iconScenarioBonus": "aom/gre/spells/aomGreLure_bonus",
+			"iconEffect": "aom/gre/spells/aomGreLure_effect",
+			"iconImmune": "aom/gre/spells/aomGreLure_effect"
+		},
+		"levels": {
+			"base": {
+				"range": "0",
+				"targetModifier": {
+					"clearAffected": true
+				},
+				"battleEffects": {
+					"glyph": {
+						"type": "aomGreObstacle",
+						"hidden": false,
+						"passable": false,
+						"trap": false,
+						"turnsRemaining": 3,
+						"gods": [
+							2
+						],
+						"attacker": {
+							"animation": "aom/gre/fx/obLure.json",
+							"appearAnimation": "aom/gre/fx/obLure.json",
+							"range": [
+								[
+									"L"
+								]
+							],
+							"shape": [
+								[
+									"R"
+								]
+							]
+						},
+						"defender": {
+							"animation": "aom/gre/fx/obLure.json",
+							"appearAnimation": "aom/gre/fx/obLure.json",
+							"range": [
+								[
+									"L"
+								]
+							],
+							"shape": [
+								[
+									"R"
+								]
+							]
+						}
+					},
+					"pull": {
+						"type": "aomGreSiteEffect",
+						"kind": "lure",
+						"factor": 1,
+						"turns": 3,
+						"gods": [
+							2
+						],
+						"animation": "aom/gre/fx/spLurePull.json",
+						"radius": 3
+					}
+				}
+			},
+			"none": {
+				"description": "{Lure Glyph}\n\nRaises a Lure Glyph on an empty hex for 3 rounds: each round every non-flying enemy within 3 hexes is pulled 1 hex closer and cannot retaliate that round.\n{Affinity}: cast by a hero of Poseidon: lasts 1 round longer.",
+				"cost": 10,
+				"power": 1
+			},
+			"basic": {
+				"description": "{Basic Lure Glyph}\n\nRaises a Lure Glyph on an empty hex for 3 rounds: each round every non-flying enemy within 3 hexes is pulled 1 hex closer and cannot retaliate that round.\n{Affinity}: cast by a hero of Poseidon: lasts 1 round longer.",
+				"cost": 8,
+				"power": 1
+			},
+			"advanced": {
+				"description": "{Advanced Lure Glyph}\n\nRaises a Lure Glyph on an empty hex for 3 rounds: each round every non-flying enemy within 3 hexes is pulled 1 hex closer and cannot retaliate that round.\n{Affinity}: cast by a hero of Poseidon: lasts 1 round longer.",
+				"cost": 8,
+				"power": 1
+			},
+			"expert": {
+				"battleEffects": {
+					"glyph": {
+						"type": "aomGreObstacle",
+						"hidden": false,
+						"passable": false,
+						"trap": false,
+						"turnsRemaining": 4,
+						"gods": [
+							2
+						],
+						"attacker": {
+							"animation": "aom/gre/fx/obLure.json",
+							"appearAnimation": "aom/gre/fx/obLure.json",
+							"range": [
+								[
+									"L"
+								]
+							],
+							"shape": [
+								[
+									"R"
+								]
+							]
+						},
+						"defender": {
+							"animation": "aom/gre/fx/obLure.json",
+							"appearAnimation": "aom/gre/fx/obLure.json",
+							"range": [
+								[
+									"L"
+								]
+							],
+							"shape": [
+								[
+									"R"
+								]
+							]
+						}
+					},
+					"pull": {
+						"type": "aomGreSiteEffect",
+						"kind": "lure",
+						"factor": 1,
+						"turns": 4,
+						"gods": [
+							2
+						],
+						"animation": "aom/gre/fx/spLurePull.json",
+						"radius": 3
+					}
+				},
+				"description": "{Expert Lure Glyph}\n\nRaises a Lure Glyph on an empty hex for 4 rounds: each round every non-flying enemy within 3 hexes is pulled 1 hex closer and cannot retaliate that round.\n{Affinity}: cast by a hero of Poseidon: lasts 1 round longer.",
+				"cost": 8,
+				"power": 1
+			}
+		}
+	},
+	"aomGreWither": {
+		"type": "combat",
+		"name": "Withering Tide",
+		"targetType": "LOCATION",
+		"school": {
+			"air": false,
+			"earth": true,
+			"fire": false,
+			"water": false
+		},
+		"level": 3,
+		"power": 10,
+		"defaultGainChance": 0,
+		"gainChance": {},
+		"flags": {
+			"damage": true,
+			"negative": true
+		},
+		"targetCondition": {
+			"noneOf": {
+				"bonus.SIEGE_WEAPON": "absolute"
+			}
+		},
+		"animation": {
+			"affect": [
+				"aom/gre/fx/spWither"
+			]
+		},
+		"sounds": {
+			"cast": "aom/gre/sp_aomGreWither.wav"
+		},
+		"graphics": {
+			"iconBook": "aom/gre/spells/aomGreWither_book",
+			"iconScroll": "aom/gre/spells/aomGreWither_scroll",
+			"iconScenarioBonus": "aom/gre/spells/aomGreWither_bonus",
+			"iconEffect": "aom/gre/spells/aomGreWither_effect",
+			"iconImmune": "aom/gre/spells/aomGreWither_effect"
+		},
+		"levels": {
+			"base": {
+				"range": "0",
+				"battleEffects": {
+					"wither": {
+						"type": "aomGreDamage",
+						"row": true,
+						"plant": 2,
+						"wither": 2
+					}
+				}
+			},
+			"none": {
+				"description": "{Withering Tide}\n\nA withering tide sweeps the chosen row: each enemy stack on it takes (Power×10+30) damage, plants double; survivors cannot heal for 2 rounds.\n{Affinity}: cast by a hero of Demeter: +25% damage.",
+				"cost": 15,
+				"power": 30
+			},
+			"basic": {
+				"description": "{Basic Withering Tide}\n\nA withering tide sweeps the chosen row: each enemy stack on it takes (Power×10+30) damage, plants double; survivors cannot heal for 2 rounds.\n{Affinity}: cast by a hero of Demeter: +25% damage.",
+				"cost": 12,
+				"power": 30
+			},
+			"advanced": {
+				"description": "{Advanced Withering Tide}\n\nA withering tide sweeps the chosen row: each enemy stack on it takes (Power×10+45) damage, plants double; survivors cannot heal for 2 rounds.\n{Affinity}: cast by a hero of Demeter: +25% damage.",
+				"cost": 12,
+				"power": 45
+			},
+			"expert": {
+				"description": "{Expert Withering Tide}\n\nA withering tide sweeps the chosen row: each enemy stack on it takes (Power×10+60) damage, plants double; survivors cannot heal for 2 rounds.\n{Affinity}: cast by a hero of Demeter: +25% damage.",
+				"cost": 12,
+				"power": 60
+			}
+		}
+	},
+	"aomGreRestore": {
+		"type": "combat",
+		"name": "Restoration",
+		"targetType": "LOCATION",
+		"school": {
+			"air": false,
+			"earth": false,
+			"fire": false,
+			"water": true
+		},
+		"level": 2,
+		"power": 5,
+		"defaultGainChance": 0,
+		"gainChance": {},
+		"flags": {
+			"positive": true
+		},
+		"targetCondition": {},
+		"animation": {
+			"affect": [
+				"aom/gre/fx/spHeal"
+			]
+		},
+		"sounds": {
+			"cast": "aom/gre/sp_aomGreRestore.wav"
+		},
+		"graphics": {
+			"iconBook": "aom/gre/spells/aomGreRestore_book",
+			"iconScroll": "aom/gre/spells/aomGreRestore_scroll",
+			"iconScenarioBonus": "aom/gre/spells/aomGreRestore_bonus",
+			"iconEffect": "aom/gre/spells/aomGreRestore_effect",
+			"iconImmune": "aom/gre/spells/aomGreRestore_effect"
+		},
+		"levels": {
+			"base": {
+				"range": "0-2",
+				"battleEffects": {
+					"heal": {
+						"type": "heal",
+						"healLevel": "heal",
+						"healPower": "permanent",
+						"optional": true
+					}
+				}
+			},
+			"none": {
+				"description": "{Restoration}\n\nEach friendly stack within 2 hexes, war machines included, heals (Power×5+30).\n{Affinity}: cast by a hero of Zeus or Hades: +25% healing.",
+				"cost": 10,
+				"power": 30
+			},
+			"basic": {
+				"description": "{Basic Restoration}\n\nEach friendly stack within 2 hexes, war machines included, heals (Power×5+30).\n{Affinity}: cast by a hero of Zeus or Hades: +25% healing.",
+				"cost": 8,
+				"power": 30
+			},
+			"advanced": {
+				"description": "{Advanced Restoration}\n\nEach friendly stack within 2 hexes, war machines included, heals (Power×5+45).\n{Affinity}: cast by a hero of Zeus or Hades: +25% healing.",
+				"cost": 8,
+				"power": 45
+			},
+			"expert": {
+				"description": "{Expert Restoration}\n\nEach friendly stack within 2 hexes, war machines included, heals (Power×5+60).\n{Affinity}: cast by a hero of Zeus or Hades: +25% healing.",
+				"cost": 8,
+				"power": 60
+			}
+		}
+	},
+	"aomGreCease": {
+		"type": "combat",
+		"name": "Ceasefire",
+		"targetType": "NO_TARGET",
+		"school": {
+			"air": true,
+			"earth": false,
+			"fire": false,
+			"water": false
+		},
+		"level": 3,
+		"power": 0,
+		"defaultGainChance": 0,
+		"gainChance": {},
+		"flags": {
+			"indifferent": true
+		},
+		"targetCondition": {},
+		"animation": {
+			"affect": [
+				"aom/gre/fx/spCease"
+			]
+		},
+		"sounds": {
+			"cast": "aom/gre/sp_aomGreCease.wav"
+		},
+		"graphics": {
+			"iconBook": "aom/gre/spells/aomGreCease_book",
+			"iconScroll": "aom/gre/spells/aomGreCease_scroll",
+			"iconScenarioBonus": "aom/gre/spells/aomGreCease_bonus",
+			"iconEffect": "aom/gre/spells/aomGreCease_effect",
+			"iconImmune": "aom/gre/spells/aomGreCease_effect"
+		},
+		"levels": {
+			"base": {
+				"range": "X",
+				"battleEffects": {
+					"peace": {
+						"type": "aomGreTimed",
+						"bonus": {
+							"peace": {
+								"type": "GENERAL_ATTACK_REDUCTION",
+								"val": 100,
+								"duration": "N_TURNS",
+								"turns": 1
+							}
+						},
+						"gods": [
+							1,
+							2
+						],
+						"mass": "all",
+						"noScale": true,
+						"trialRatio": 0.05,
+						"trialSelfVeto": 0.05
+					}
+				}
+			},
+			"none": {
+				"description": "{Ceasefire}\n\nHermes declares a ceasefire: all troops deal no damage for 1 round (they can still move, cast and defend).\n{Affinity}: cast by a hero of Zeus or Poseidon: lasts 1 round longer.",
+				"cost": 15,
+				"power": 0
+			},
+			"basic": {
+				"description": "{Basic Ceasefire}\n\nHermes declares a ceasefire: all troops deal no damage for 1 round (they can still move, cast and defend).\n{Affinity}: cast by a hero of Zeus or Poseidon: lasts 1 round longer.",
+				"cost": 12,
+				"power": 0
+			},
+			"advanced": {
+				"description": "{Advanced Ceasefire}\n\nHermes declares a ceasefire: all troops deal no damage for 1 round (they can still move, cast and defend).\n{Affinity}: cast by a hero of Zeus or Poseidon: lasts 1 round longer.",
+				"cost": 12,
+				"power": 0
+			},
+			"expert": {
+				"battleEffects": {
+					"peace": {
+						"type": "aomGreTimed",
+						"bonus": {
+							"peace": {
+								"type": "GENERAL_ATTACK_REDUCTION",
+								"val": 100,
+								"duration": "N_TURNS",
+								"turns": 2
+							}
+						},
+						"gods": [
+							1,
+							2
+						],
+						"mass": "all",
+						"noScale": true,
+						"trialRatio": 0.05,
+						"trialSelfVeto": 0.05
+					}
+				},
+				"description": "{Expert Ceasefire}\n\nHermes declares a ceasefire: all troops deal no damage for 2 rounds (they can still move, cast and defend).\n{Affinity}: cast by a hero of Zeus or Poseidon: lasts 1 round longer.",
+				"cost": 12,
+				"power": 0
+			}
+		}
+	},
+	"aomGrePest": {
+		"type": "combat",
+		"name": "Pestilence",
+		"targetType": "LOCATION",
+		"school": {
+			"air": false,
+			"earth": true,
+			"fire": false,
+			"water": false
+		},
+		"level": 2,
+		"power": 0,
+		"defaultGainChance": 0,
+		"gainChance": {},
+		"flags": {
+			"negative": true
+		},
+		"targetCondition": {},
+		"animation": {
+			"affect": [
+				"aom/gre/fx/spPest"
+			]
+		},
+		"sounds": {
+			"cast": "aom/gre/sp_aomGrePest.wav"
+		},
+		"graphics": {
+			"iconBook": "aom/gre/spells/aomGrePest_book",
+			"iconScroll": "aom/gre/spells/aomGrePest_scroll",
+			"iconScenarioBonus": "aom/gre/spells/aomGrePest_bonus",
+			"iconEffect": "aom/gre/spells/aomGrePest_effect",
+			"iconImmune": "aom/gre/spells/aomGrePest_effect"
+		},
+		"levels": {
+			"base": {
+				"range": "0-2",
+				"battleEffects": {
+					"plague": {
+						"type": "aomGreTimed",
+						"bonus": {
+							"plague": {
+								"type": "PERCENTAGE_DAMAGE_BOOST",
+								"val": -50,
+								"duration": "N_TURNS",
+								"subtype": "damageTypeRanged",
+								"turns": 3
+							}
+						},
+						"gods": [
+							3,
+							2,
+							4
+						],
+						"side": "enemy",
+						"noScale": true,
+						"trialRatio": 0.12
+					},
+					"towers": {
+						"type": "aomGreTimed",
+						"bonus": {
+							"stop": {
+								"type": "NOT_ACTIVE",
+								"val": 0,
+								"duration": "N_TURNS",
+								"turns": 3
+							}
+						},
+						"gods": [
+							3,
+							2,
+							4
+						],
+						"mass": "enemy",
+						"filter": "turret",
+						"noScale": true,
+						"optional": true
+					}
+				}
+			},
+			"none": {
+				"description": "{Pestilence}\n\nEnemies within 2 hexes catch the plague: half ranged damage for 3 rounds; in sieges the enemy towers cannot shoot for 3 rounds.\n{Affinity}: cast by a hero of Poseidon or Hades or Demeter: lasts 1 round longer.",
+				"cost": 10,
+				"power": 0
+			},
+			"basic": {
+				"description": "{Basic Pestilence}\n\nEnemies within 2 hexes catch the plague: half ranged damage for 3 rounds; in sieges the enemy towers cannot shoot for 3 rounds.\n{Affinity}: cast by a hero of Poseidon or Hades or Demeter: lasts 1 round longer.",
+				"cost": 8,
+				"power": 0
+			},
+			"advanced": {
+				"description": "{Advanced Pestilence}\n\nEnemies within 2 hexes catch the plague: half ranged damage for 3 rounds; in sieges the enemy towers cannot shoot for 3 rounds.\n{Affinity}: cast by a hero of Poseidon or Hades or Demeter: lasts 1 round longer.",
+				"cost": 8,
+				"power": 0
+			},
+			"expert": {
+				"battleEffects": {
+					"plague": {
+						"type": "aomGreTimed",
+						"bonus": {
+							"plague": {
+								"type": "PERCENTAGE_DAMAGE_BOOST",
+								"val": -50,
+								"duration": "N_TURNS",
+								"subtype": "damageTypeRanged",
+								"turns": 4
+							}
+						},
+						"gods": [
+							3,
+							2,
+							4
+						],
+						"side": "enemy",
+						"noScale": true,
+						"trialRatio": 0.12
+					},
+					"towers": {
+						"type": "aomGreTimed",
+						"bonus": {
+							"stop": {
+								"type": "NOT_ACTIVE",
+								"val": 0,
+								"duration": "N_TURNS",
+								"turns": 4
+							}
+						},
+						"gods": [
+							3,
+							2,
+							4
+						],
+						"mass": "enemy",
+						"filter": "turret",
+						"noScale": true,
+						"optional": true
+					}
+				},
+				"description": "{Expert Pestilence}\n\nEnemies within 2 hexes catch the plague: half ranged damage for 4 rounds; in sieges the enemy towers cannot shoot for 4 rounds.\n{Affinity}: cast by a hero of Poseidon or Hades or Demeter: lasts 1 round longer.",
+				"cost": 8,
+				"power": 0
+			}
+		}
+	},
+	"aomGreMeadow": {
+		"type": "combat",
+		"name": "Arcadia",
+		"targetType": "LOCATION",
+		"school": {
+			"air": false,
+			"earth": true,
+			"fire": false,
+			"water": false
+		},
+		"level": 3,
+		"power": 0,
+		"defaultGainChance": 0,
+		"gainChance": {},
+		"flags": {
+			"indifferent": true
+		},
+		"targetCondition": {},
+		"animation": {
+			"affect": [
+				"aom/gre/fx/spMeadow"
+			]
+		},
+		"sounds": {
+			"cast": "aom/gre/sp_aomGreMeadow.wav"
+		},
+		"graphics": {
+			"iconBook": "aom/gre/spells/aomGreMeadow_book",
+			"iconScroll": "aom/gre/spells/aomGreMeadow_scroll",
+			"iconScenarioBonus": "aom/gre/spells/aomGreMeadow_bonus",
+			"iconEffect": "aom/gre/spells/aomGreMeadow_effect",
+			"iconImmune": "aom/gre/spells/aomGreMeadow_effect"
+		},
+		"levels": {
+			"base": {
+				"range": "0-2",
+				"battleEffects": {
+					"calm": {
+						"type": "aomGreTimed",
+						"bonus": {
+							"calm": {
+								"type": "GENERAL_ATTACK_REDUCTION",
+								"val": 100,
+								"duration": "N_TURNS",
+								"turns": 2
+							}
+						},
+						"gods": [
+							4
+						],
+						"noScale": true
+					}
+				}
+			},
+			"none": {
+				"description": "{Arcadia}\n\nTurns the ground within 2 hexes into the meadows of Arcadia: troops on it, friend or foe, deal no damage for 2 rounds.\n{Affinity}: cast by a hero of Demeter: lasts 1 round longer.",
+				"cost": 15,
+				"power": 0
+			},
+			"basic": {
+				"description": "{Basic Arcadia}\n\nTurns the ground within 2 hexes into the meadows of Arcadia: troops on it, friend or foe, deal no damage for 2 rounds.\n{Affinity}: cast by a hero of Demeter: lasts 1 round longer.",
+				"cost": 12,
+				"power": 0
+			},
+			"advanced": {
+				"battleEffects": {
+					"calm": {
+						"type": "aomGreTimed",
+						"bonus": {
+							"calm": {
+								"type": "GENERAL_ATTACK_REDUCTION",
+								"val": 100,
+								"duration": "N_TURNS",
+								"turns": 3
+							}
+						},
+						"gods": [
+							4
+						],
+						"noScale": true
+					}
+				},
+				"description": "{Advanced Arcadia}\n\nTurns the ground within 2 hexes into the meadows of Arcadia: troops on it, friend or foe, deal no damage for 3 rounds.\n{Affinity}: cast by a hero of Demeter: lasts 1 round longer.",
+				"cost": 12,
+				"power": 0
+			},
+			"expert": {
+				"battleEffects": {
+					"calm": {
+						"type": "aomGreTimed",
+						"bonus": {
+							"calm": {
+								"type": "GENERAL_ATTACK_REDUCTION",
+								"val": 100,
+								"duration": "N_TURNS",
+								"turns": 3
+							}
+						},
+						"gods": [
+							4
+						],
+						"noScale": true
+					}
+				},
+				"description": "{Expert Arcadia}\n\nTurns the ground within 2 hexes into the meadows of Arcadia: troops on it, friend or foe, deal no damage for 3 rounds.\n{Affinity}: cast by a hero of Demeter: lasts 1 round longer.",
+				"cost": 12,
+				"power": 0
+			}
+		}
+	},
+	"aomGrePassage": {
+		"type": "combat",
+		"name": "Underworld Passage",
+		"targetType": "CREATURE",
+		"school": {
+			"air": true,
+			"earth": false,
+			"fire": false,
+			"water": false
+		},
+		"level": 3,
+		"power": 0,
+		"defaultGainChance": 0,
+		"gainChance": {},
+		"flags": {
+			"positive": true
+		},
+		"targetCondition": {
+			"noneOf": {
+				"bonus.SIEGE_WEAPON": "absolute"
+			}
+		},
+		"animation": {
+			"affect": [
+				"aom/gre/fx/spPassage"
+			]
+		},
+		"sounds": {
+			"cast": "aom/gre/sp_aomGrePassage.wav"
+		},
+		"graphics": {
+			"iconBook": "aom/gre/spells/aomGrePassage_book",
+			"iconScroll": "aom/gre/spells/aomGrePassage_scroll",
+			"iconScenarioBonus": "aom/gre/spells/aomGrePassage_bonus",
+			"iconEffect": "aom/gre/spells/aomGrePassage_effect",
+			"iconImmune": "aom/gre/spells/aomGrePassage_effect"
+		},
+		"levels": {
+			"base": {
+				"range": "0",
+				"targetModifier": {
+					"smart": true
+				},
+				"battleEffects": {
+					"teleport": {
+						"type": "teleport"
+					}
+				}
+			},
+			"none": {
+				"description": "{Underworld Passage}\n\nA friendly stack passes through the underworld to any empty hex.",
+				"cost": 15,
+				"power": 0
+			},
+			"basic": {
+				"description": "{Basic Underworld Passage}\n\nA friendly stack passes through the underworld to any empty hex.",
+				"cost": 12,
+				"power": 0
+			},
+			"advanced": {
+				"battleEffects": {
+					"teleport": {
+						"isMoatPassable": true
+					}
+				},
+				"description": "{Advanced Underworld Passage}\n\nA friendly stack passes through the underworld to any empty hex, even across the moat.",
+				"cost": 12,
+				"power": 0
+			},
+			"expert": {
+				"battleEffects": {
+					"teleport": {
+						"isMoatPassable": true,
+						"isWallPassable": true
+					}
+				},
+				"description": "{Expert Underworld Passage}\n\nA friendly stack passes through the underworld to any empty hex, even across the moat and walls.",
+				"cost": 12,
+				"power": 0
+			}
+		}
+	},
+	"aomGreBronze": {
+		"type": "combat",
+		"name": "Bronze",
+		"targetType": "LOCATION",
+		"school": {
+			"air": false,
+			"earth": true,
+			"fire": false,
+			"water": false
+		},
+		"level": 3,
+		"power": 0,
+		"defaultGainChance": 0,
+		"gainChance": {},
+		"flags": {
+			"positive": true
+		},
+		"targetCondition": {
+			"noneOf": {
+				"bonus.SIEGE_WEAPON": "absolute"
+			}
+		},
+		"animation": {
+			"affect": [
+				"aom/gre/fx/spBronze"
+			]
+		},
+		"sounds": {
+			"cast": "aom/gre/sp_aomGreBronze.wav"
+		},
+		"graphics": {
+			"iconBook": "aom/gre/spells/aomGreBronze_book",
+			"iconScroll": "aom/gre/spells/aomGreBronze_scroll",
+			"iconScenarioBonus": "aom/gre/spells/aomGreBronze_bonus",
+			"iconEffect": "aom/gre/spells/aomGreBronze_effect",
+			"iconImmune": "aom/gre/spells/aomGreBronze_effect"
+		},
+		"levels": {
+			"base": {
+				"range": "0-2",
+				"battleEffects": {
+					"bronze": {
+						"type": "aomGreTimed",
+						"bonus": {
+							"bronze": {
+								"type": "GENERAL_DAMAGE_REDUCTION",
+								"val": 35,
+								"duration": "N_TURNS",
+								"subtype": "damageTypeAll",
+								"turns": 3
+							}
+						},
+						"gods": [
+							1,
+							2
+						],
+						"side": "own",
+						"noScale": true
+					}
+				}
+			},
+			"none": {
+				"description": "{Bronze}\n\nAllies within 2 hexes are clad in bronze: 35% less damage taken for 3 rounds.\n{Affinity}: cast by a hero of Zeus or Poseidon: lasts 1 round longer.",
+				"cost": 15,
+				"power": 0
+			},
+			"basic": {
+				"description": "{Basic Bronze}\n\nAllies within 2 hexes are clad in bronze: 35% less damage taken for 3 rounds.\n{Affinity}: cast by a hero of Zeus or Poseidon: lasts 1 round longer.",
+				"cost": 12,
+				"power": 0
+			},
+			"advanced": {
+				"description": "{Advanced Bronze}\n\nAllies within 2 hexes are clad in bronze: 35% less damage taken for 3 rounds.\n{Affinity}: cast by a hero of Zeus or Poseidon: lasts 1 round longer.",
+				"cost": 12,
+				"power": 0
+			},
+			"expert": {
+				"battleEffects": {
+					"bronze": {
+						"type": "aomGreTimed",
+						"bonus": {
+							"bronze": {
+								"type": "GENERAL_DAMAGE_REDUCTION",
+								"val": 35,
+								"duration": "N_TURNS",
+								"subtype": "damageTypeAll",
+								"turns": 4
+							}
+						},
+						"gods": [
+							1,
+							2
+						],
+						"side": "own",
+						"noScale": true
+					}
+				},
+				"description": "{Expert Bronze}\n\nAllies within 2 hexes are clad in bronze: 35% less damage taken for 4 rounds.\n{Affinity}: cast by a hero of Zeus or Poseidon: lasts 1 round longer.",
+				"cost": 12,
+				"power": 0
+			}
+		}
+	},
+	"aomGrePig": {
+		"type": "combat",
+		"name": "Swine Curse",
+		"targetType": "CREATURE",
+		"school": {
+			"air": false,
+			"earth": false,
+			"fire": false,
+			"water": true
+		},
+		"level": 4,
+		"power": 40,
+		"defaultGainChance": 0,
+		"gainChance": {},
+		"flags": {
+			"negative": true
+		},
+		"targetCondition": {
+			"noneOf": {
+				"bonus.SIEGE_WEAPON": "absolute",
+				"bonus.MIND_IMMUNITY": "normal"
+			}
+		},
+		"animation": {},
+		"sounds": {
+			"cast": "aom/gre/sp_aomGrePig.wav"
+		},
+		"graphics": {
+			"iconBook": "aom/gre/spells/aomGrePig_book",
+			"iconScroll": "aom/gre/spells/aomGrePig_scroll",
+			"iconScenarioBonus": "aom/gre/spells/aomGrePig_bonus",
+			"iconEffect": "aom/gre/spells/aomGrePig_effect",
+			"iconImmune": "aom/gre/spells/aomGrePig_effect"
+		},
+		"levels": {
+			"base": {
+				"range": "0",
+				"targetModifier": {
+					"smart": true
+				},
+				"battleEffects": {
+					"pig": {
+						"type": "aomGrePigEffect",
+						"hpCap": 1,
+						"turns": 2,
+						"gods": [
+							3,
+							2,
+							4
+						],
+						"animation": "aom/gre/fx/spCurse.json"
+					}
+				}
+			},
+			"none": {
+				"description": "{Swine Curse}\n\nTurns an enemy stack of up to (Power×40+100) total health into pigs; they change back after 2 rounds with the health left. Level 7 creatures and Legend heroes are immune.\n{Affinity}: cast by a hero of Poseidon or Hades or Demeter: +25% effect, 1 round longer.",
+				"cost": 20,
+				"power": 100
+			},
+			"basic": {
+				"description": "{Basic Swine Curse}\n\nTurns an enemy stack of up to (Power×40+100) total health into pigs; they change back after 2 rounds with the health left. Level 7 creatures and Legend heroes are immune.\n{Affinity}: cast by a hero of Poseidon or Hades or Demeter: +25% effect, 1 round longer.",
+				"cost": 16,
+				"power": 100
+			},
+			"advanced": {
+				"description": "{Advanced Swine Curse}\n\nTurns an enemy stack of up to (Power×40+150) total health into pigs; they change back after 2 rounds with the health left. Level 7 creatures and Legend heroes are immune.\n{Affinity}: cast by a hero of Poseidon or Hades or Demeter: +25% effect, 1 round longer.",
+				"cost": 16,
+				"power": 150
+			},
+			"expert": {
+				"battleEffects": {
+					"pig": {
+						"turns": 3
+					}
+				},
+				"description": "{Expert Swine Curse}\n\nTurns an enemy stack of up to (Power×40+200) total health into pigs; they change back after 3 rounds with the health left. Level 7 creatures and Legend heroes are immune.\n{Affinity}: cast by a hero of Poseidon or Hades or Demeter: +25% effect, 1 round longer.",
+				"cost": 16,
+				"power": 200
+			}
+		}
+	},
+	"aomGreHearth": {
+		"type": "combat",
+		"name": "Hearth Feast",
+		"targetType": "LOCATION",
+		"school": {
+			"air": false,
+			"earth": false,
+			"fire": true,
+			"water": false
+		},
+		"level": 4,
+		"power": 5,
+		"defaultGainChance": 0,
+		"gainChance": {},
+		"flags": {
+			"indifferent": true
+		},
+		"targetCondition": {},
+		"animation": {
+			"affect": [
+				"aom/gre/fx/spHearth"
+			]
+		},
+		"sounds": {
+			"cast": "aom/gre/sp_aomGreHearth.wav"
+		},
+		"graphics": {
+			"iconBook": "aom/gre/spells/aomGreHearth_book",
+			"iconScroll": "aom/gre/spells/aomGreHearth_scroll",
+			"iconScenarioBonus": "aom/gre/spells/aomGreHearth_bonus",
+			"iconEffect": "aom/gre/spells/aomGreHearth_effect",
+			"iconImmune": "aom/gre/spells/aomGreHearth_effect"
+		},
+		"levels": {
+			"base": {
+				"range": "0",
+				"targetModifier": {
+					"clearAffected": true
+				},
+				"battleEffects": {
+					"hearth": {
+						"type": "aomGreObstacle",
+						"hidden": false,
+						"passable": false,
+						"trap": false,
+						"turnsRemaining": 3,
+						"gods": [
+							4
+						],
+						"attacker": {
+							"animation": "aom/gre/fx/obHearth.json",
+							"appearAnimation": "aom/gre/fx/obHearth.json",
+							"range": [
+								[
+									"L"
+								]
+							],
+							"shape": [
+								[
+									"R"
+								]
+							]
+						},
+						"defender": {
+							"animation": "aom/gre/fx/obHearth.json",
+							"appearAnimation": "aom/gre/fx/obHearth.json",
+							"range": [
+								[
+									"L"
+								]
+							],
+							"shape": [
+								[
+									"R"
+								]
+							]
+						}
+					},
+					"feast": {
+						"type": "aomGreSiteEffect",
+						"kind": "hearth",
+						"factor": 1,
+						"turns": 3,
+						"gods": [
+							4
+						],
+						"animation": "aom/gre/fx/spHearthConv.json",
+						"radius": 2
+					}
+				}
+			},
+			"none": {
+				"description": "{Hearth Feast}\n\nLights a common hearth on an empty hex for 3 rounds: each round allies within 2 hexes heal (Power×5+20); part of an enemy stack within 2 hexes (up to twice that much health) is drawn to the fire and joins you.\n{Affinity}: cast by a hero of Demeter: +25% healing, 1 round longer.",
+				"cost": 20,
+				"power": 20
+			},
+			"basic": {
+				"description": "{Basic Hearth Feast}\n\nLights a common hearth on an empty hex for 3 rounds: each round allies within 2 hexes heal (Power×5+20); part of an enemy stack within 2 hexes (up to twice that much health) is drawn to the fire and joins you.\n{Affinity}: cast by a hero of Demeter: +25% healing, 1 round longer.",
+				"cost": 16,
+				"power": 20
+			},
+			"advanced": {
+				"description": "{Advanced Hearth Feast}\n\nLights a common hearth on an empty hex for 3 rounds: each round allies within 2 hexes heal (Power×5+30); part of an enemy stack within 2 hexes (up to twice that much health) is drawn to the fire and joins you.\n{Affinity}: cast by a hero of Demeter: +25% healing, 1 round longer.",
+				"cost": 16,
+				"power": 30
+			},
+			"expert": {
+				"battleEffects": {
+					"hearth": {
+						"type": "aomGreObstacle",
+						"hidden": false,
+						"passable": false,
+						"trap": false,
+						"turnsRemaining": 4,
+						"gods": [
+							4
+						],
+						"attacker": {
+							"animation": "aom/gre/fx/obHearth.json",
+							"appearAnimation": "aom/gre/fx/obHearth.json",
+							"range": [
+								[
+									"L"
+								]
+							],
+							"shape": [
+								[
+									"R"
+								]
+							]
+						},
+						"defender": {
+							"animation": "aom/gre/fx/obHearth.json",
+							"appearAnimation": "aom/gre/fx/obHearth.json",
+							"range": [
+								[
+									"L"
+								]
+							],
+							"shape": [
+								[
+									"R"
+								]
+							]
+						}
+					},
+					"feast": {
+						"type": "aomGreSiteEffect",
+						"kind": "hearth",
+						"factor": 1,
+						"turns": 4,
+						"gods": [
+							4
+						],
+						"animation": "aom/gre/fx/spHearthConv.json",
+						"radius": 2
+					}
+				},
+				"description": "{Expert Hearth Feast}\n\nLights a common hearth on an empty hex for 4 rounds: each round allies within 2 hexes heal (Power×5+40); part of an enemy stack within 2 hexes (up to twice that much health) is drawn to the fire and joins you.\n{Affinity}: cast by a hero of Demeter: +25% healing, 1 round longer.",
+				"cost": 16,
+				"power": 40
+			}
+		}
+	},
+	"aomGreStorm": {
+		"type": "combat",
+		"name": "Thunderstorm",
+		"targetType": "LOCATION",
+		"school": {
+			"air": true,
+			"earth": false,
+			"fire": false,
+			"water": false
+		},
+		"level": 5,
+		"power": 8,
+		"defaultGainChance": 0,
+		"gainChance": {},
+		"flags": {
+			"damage": true,
+			"indifferent": true
+		},
+		"targetCondition": {},
+		"animation": {
+			"affect": [
+				"aom/gre/fx/spStorm"
+			]
+		},
+		"sounds": {
+			"cast": "aom/gre/sp_aomGreStorm.wav"
+		},
+		"graphics": {
+			"iconBook": "aom/gre/spells/aomGreStorm_book",
+			"iconScroll": "aom/gre/spells/aomGreStorm_scroll",
+			"iconScenarioBonus": "aom/gre/spells/aomGreStorm_bonus",
+			"iconEffect": "aom/gre/spells/aomGreStorm_effect",
+			"iconImmune": "aom/gre/spells/aomGreStorm_effect"
+		},
+		"levels": {
+			"base": {
+				"range": "0",
+				"battleEffects": {
+					"cloud": {
+						"type": "aomGreObstacle",
+						"hidden": false,
+						"passable": true,
+						"trap": false,
+						"turnsRemaining": 3,
+						"gods": [
+							1,
+							4
+						],
+						"attacker": {
+							"animation": "aom/gre/fx/obStorm.json",
+							"appearAnimation": "aom/gre/fx/obStorm.json",
+							"range": [
+								[
+									"L"
+								]
+							],
+							"shape": [
+								[
+									"R"
+								]
+							]
+						},
+						"defender": {
+							"animation": "aom/gre/fx/obStorm.json",
+							"appearAnimation": "aom/gre/fx/obStorm.json",
+							"range": [
+								[
+									"L"
+								]
+							],
+							"shape": [
+								[
+									"R"
+								]
+							]
+						}
+					},
+					"storm": {
+						"type": "aomGreSiteEffect",
+						"kind": "storm",
+						"factor": 1,
+						"turns": 3,
+						"gods": [
+							1,
+							4
+						],
+						"animation": "aom/gre/fx/spStormHit.json",
+						"radius": 3,
+						"hits": 3
+					}
+				}
+			},
+			"none": {
+				"description": "{Thunderstorm}\n\nA thunderstorm for 3 rounds: each round three bolts fall within 3 hexes, each hitting a random enemy stack for (Power×8+20); ×1.5 from the second round, ×2 from the third.\n{Affinity}: cast by a hero of Zeus or Demeter: +25% damage, 1 round longer.",
+				"cost": 25,
+				"power": 20
+			},
+			"basic": {
+				"description": "{Basic Thunderstorm}\n\nA thunderstorm for 3 rounds: each round three bolts fall within 3 hexes, each hitting a random enemy stack for (Power×8+20); ×1.5 from the second round, ×2 from the third.\n{Affinity}: cast by a hero of Zeus or Demeter: +25% damage, 1 round longer.",
+				"cost": 20,
+				"power": 20
+			},
+			"advanced": {
+				"description": "{Advanced Thunderstorm}\n\nA thunderstorm for 3 rounds: each round three bolts fall within 3 hexes, each hitting a random enemy stack for (Power×8+40); ×1.5 from the second round, ×2 from the third.\n{Affinity}: cast by a hero of Zeus or Demeter: +25% damage, 1 round longer.",
+				"cost": 20,
+				"power": 40
+			},
+			"expert": {
+				"battleEffects": {
+					"cloud": {
+						"type": "aomGreObstacle",
+						"hidden": false,
+						"passable": true,
+						"trap": false,
+						"turnsRemaining": 4,
+						"gods": [
+							1,
+							4
+						],
+						"attacker": {
+							"animation": "aom/gre/fx/obStorm.json",
+							"appearAnimation": "aom/gre/fx/obStorm.json",
+							"range": [
+								[
+									"L"
+								]
+							],
+							"shape": [
+								[
+									"R"
+								]
+							]
+						},
+						"defender": {
+							"animation": "aom/gre/fx/obStorm.json",
+							"appearAnimation": "aom/gre/fx/obStorm.json",
+							"range": [
+								[
+									"L"
+								]
+							],
+							"shape": [
+								[
+									"R"
+								]
+							]
+						}
+					},
+					"storm": {
+						"type": "aomGreSiteEffect",
+						"kind": "storm",
+						"factor": 1,
+						"turns": 4,
+						"gods": [
+							1,
+							4
+						],
+						"animation": "aom/gre/fx/spStormHit.json",
+						"radius": 3,
+						"hits": 3
+					}
+				},
+				"description": "{Expert Thunderstorm}\n\nA thunderstorm for 4 rounds: each round three bolts fall within 3 hexes, each hitting a random enemy stack for (Power×8+60); ×1.5 from the second round, ×2 from the third.\n{Affinity}: cast by a hero of Zeus or Demeter: +25% damage, 1 round longer.",
+				"cost": 20,
+				"power": 60
+			}
+		}
+	},
+	"aomGreQuake": {
+		"type": "combat",
+		"name": "Earthquake",
+		"targetType": "LOCATION",
+		"school": {
+			"air": false,
+			"earth": true,
+			"fire": false,
+			"water": false
+		},
+		"level": 5,
+		"power": 40,
+		"defaultGainChance": 0,
+		"gainChance": {},
+		"flags": {
+			"damage": true,
+			"indifferent": true
+		},
+		"targetCondition": {},
+		"animation": {
+			"affect": [
+				"aom/gre/fx/spQuake"
+			]
+		},
+		"sounds": {
+			"cast": "aom/gre/sp_aomGreQuake.wav"
+		},
+		"graphics": {
+			"iconBook": "aom/gre/spells/aomGreQuake_book",
+			"iconScroll": "aom/gre/spells/aomGreQuake_scroll",
+			"iconScenarioBonus": "aom/gre/spells/aomGreQuake_bonus",
+			"iconEffect": "aom/gre/spells/aomGreQuake_effect",
+			"iconImmune": "aom/gre/spells/aomGreQuake_effect"
+		},
+		"levels": {
+			"base": {
+				"range": "0",
+				"battleEffects": {
+					"quake": {
+						"type": "aomGreDamage",
+						"falloff": [
+							1,
+							0.5,
+							0.2
+						],
+						"ally": 0.05,
+						"walls": 1
+					}
+				}
+			},
+			"none": {
+				"description": "{Earthquake}\n\nAn earthquake on the chosen hex: (Power×40+150) damage at the center, half within 1 hex, a fifth within 2; allies take only 5%. In sieges walls within 2 hexes take 1 damage each.\n{Affinity}: cast by a hero of Poseidon or Hades: +25% damage.",
+				"cost": 25,
+				"power": 150
+			},
+			"basic": {
+				"description": "{Basic Earthquake}\n\nAn earthquake on the chosen hex: (Power×40+150) damage at the center, half within 1 hex, a fifth within 2; allies take only 5%. In sieges walls within 2 hexes take 1 damage each.\n{Affinity}: cast by a hero of Poseidon or Hades: +25% damage.",
+				"cost": 20,
+				"power": 150
+			},
+			"advanced": {
+				"battleEffects": {
+					"quake": {
+						"type": "aomGreDamage",
+						"falloff": [
+							1,
+							0.5,
+							0.2
+						],
+						"ally": 0.05,
+						"walls": 2
+					}
+				},
+				"description": "{Advanced Earthquake}\n\nAn earthquake on the chosen hex: (Power×40+225) damage at the center, half within 1 hex, a fifth within 2; allies take only 5%. In sieges walls within 2 hexes take 2 damage each.\n{Affinity}: cast by a hero of Poseidon or Hades: +25% damage.",
+				"cost": 20,
+				"power": 225
+			},
+			"expert": {
+				"battleEffects": {
+					"quake": {
+						"type": "aomGreDamage",
+						"falloff": [
+							1,
+							0.5,
+							0.2
+						],
+						"ally": 0.05,
+						"walls": 2
+					}
+				},
+				"description": "{Expert Earthquake}\n\nAn earthquake on the chosen hex: (Power×40+300) damage at the center, half within 1 hex, a fifth within 2; allies take only 5%. In sieges walls within 2 hexes take 2 damage each.\n{Affinity}: cast by a hero of Poseidon or Hades: +25% damage.",
+				"cost": 20,
+				"power": 300
+			}
+		}
+	},
+	"aomGreInvasion": {
+		"type": "combat",
+		"name": "Underworld Invasion",
+		"targetType": "NO_TARGET",
+		"school": {
+			"air": false,
+			"earth": true,
+			"fire": false,
+			"water": false
+		},
+		"level": 5,
+		"power": 5,
+		"defaultGainChance": 0,
+		"gainChance": {},
+		"flags": {
+			"positive": true
+		},
+		"targetCondition": {},
+		"animation": {
+			"affect": [
+				"aom/gre/fx/spUnderworld"
+			]
+		},
+		"sounds": {
+			"cast": "aom/gre/sp_aomGreInvasion.wav"
+		},
+		"graphics": {
+			"iconBook": "aom/gre/spells/aomGreInvasion_book",
+			"iconScroll": "aom/gre/spells/aomGreInvasion_scroll",
+			"iconScenarioBonus": "aom/gre/spells/aomGreInvasion_bonus",
+			"iconEffect": "aom/gre/spells/aomGreInvasion_effect",
+			"iconImmune": "aom/gre/spells/aomGreInvasion_effect"
+		},
+		"levels": {
+			"base": {
+				"range": "X",
+				"battleEffects": {
+					"shades": {
+						"type": "aomGreSummon",
+						"id": "aom-greek:aomGreShade",
+						"fromDead": 50,
+						"permanent": false,
+						"exclusive": false,
+						"summonByHealth": false,
+						"animation": "aom/gre/fx/spShadeIn.json"
+					}
+				}
+			},
+			"none": {
+				"description": "{Underworld Invasion}\n\n(Power×5+0)% (max 50%) of the health of all humanoids fallen this battle, on both sides, rises as Shades of Hades to fight for you until the battle ends.\n{Affinity}: cast by a hero of Demeter: +25% summoned.",
+				"cost": 25,
+				"power": 0
+			},
+			"basic": {
+				"description": "{Basic Underworld Invasion}\n\n(Power×5+0)% (max 50%) of the health of all humanoids fallen this battle, on both sides, rises as Shades of Hades to fight for you until the battle ends.\n{Affinity}: cast by a hero of Demeter: +25% summoned.",
+				"cost": 20,
+				"power": 0
+			},
+			"advanced": {
+				"description": "{Advanced Underworld Invasion}\n\n(Power×5+5)% (max 50%) of the health of all humanoids fallen this battle, on both sides, rises as Shades of Hades to fight for you until the battle ends.\n{Affinity}: cast by a hero of Demeter: +25% summoned.",
+				"cost": 20,
+				"power": 5
+			},
+			"expert": {
+				"description": "{Expert Underworld Invasion}\n\n(Power×5+10)% (max 50%) of the health of all humanoids fallen this battle, on both sides, rises as Shades of Hades to fight for you until the battle ends.\n{Affinity}: cast by a hero of Demeter: +25% summoned.",
+				"cost": 20,
+				"power": 10
+			}
+		}
+	},
+	"aomGreVault": {
+		"type": "adventure",
+		"name": "Plenty Vault",
+		"targetType": "NO_TARGET",
+		"school": {
+			"air": false,
+			"earth": false,
+			"fire": true,
+			"water": false
+		},
+		"level": 5,
+		"power": 0,
+		"defaultGainChance": 0,
+		"gainChance": {},
+		"flags": {
+			"indifferent": true,
+			"special": true
+		},
+		"sounds": {
+			"cast": "aom/gre/sp_aomGreVault.wav"
+		},
+		"graphics": {
+			"iconBook": "aom/gre/spells/aomGreVault_book",
+			"iconScroll": "aom/gre/spells/aomGreVault_scroll",
+			"iconScenarioBonus": "aom/gre/spells/aomGreVault_bonus",
+			"iconEffect": "aom/gre/spells/aomGreVault_effect",
+			"iconImmune": "aom/gre/spells/aomGreVault_effect"
+		},
+		"levels": {
+			"base": {
+				"range": "0",
+				"adventureEffect": {
+					"type": "generic",
+					"castsPerDay": 1,
+					"bonuses": {
+						"vault": {
+							"type": "GENERATE_RESOURCE",
+							"subtype": "gold",
+							"val": 500,
+							"duration": "ONE_WEEK",
+							"valueType": "BASE_NUMBER"
+						}
+					}
+				}
+			},
+			"none": {
+				"adventureEffect": {
+					"type": "generic",
+					"castsPerDay": 1,
+					"bonuses": {
+						"vault": {
+							"type": "GENERATE_RESOURCE",
+							"subtype": "gold",
+							"val": 500,
+							"duration": "ONE_WEEK",
+							"valueType": "BASE_NUMBER"
+						}
+					}
+				},
+				"description": "{Plenty Vault}\n\nHephaestus forges a vault: +500 gold on every remaining day of this week. Once per day. Only Hephaestus knows this spell.",
+				"cost": 25,
+				"power": 0
+			},
+			"basic": {
+				"adventureEffect": {
+					"type": "generic",
+					"castsPerDay": 1,
+					"bonuses": {
+						"vault": {
+							"type": "GENERATE_RESOURCE",
+							"subtype": "gold",
+							"val": 500,
+							"duration": "ONE_WEEK",
+							"valueType": "BASE_NUMBER"
+						}
+					}
+				},
+				"description": "{Basic Plenty Vault}\n\nHephaestus forges a vault: +500 gold on every remaining day of this week. Once per day. Only Hephaestus knows this spell.",
+				"cost": 20,
+				"power": 0
+			},
+			"advanced": {
+				"adventureEffect": {
+					"type": "generic",
+					"castsPerDay": 1,
+					"bonuses": {
+						"vault": {
+							"type": "GENERATE_RESOURCE",
+							"subtype": "gold",
+							"val": 750,
+							"duration": "ONE_WEEK",
+							"valueType": "BASE_NUMBER"
+						}
+					}
+				},
+				"description": "{Advanced Plenty Vault}\n\nHephaestus forges a vault: +750 gold on every remaining day of this week. Once per day. Only Hephaestus knows this spell.",
+				"cost": 20,
+				"power": 0
+			},
+			"expert": {
+				"adventureEffect": {
+					"type": "generic",
+					"castsPerDay": 1,
+					"bonuses": {
+						"vault": {
+							"type": "GENERATE_RESOURCE",
+							"subtype": "gold",
+							"val": 1000,
+							"duration": "ONE_WEEK",
+							"valueType": "BASE_NUMBER"
+						}
+					}
+				},
+				"description": "{Expert Plenty Vault}\n\nHephaestus forges a vault: +1000 gold on every remaining day of this week. Once per day. Only Hephaestus knows this spell.",
+				"cost": 20,
+				"power": 0
+			}
+		}
+	},
+	"aomGreEpic": {
+		"type": "combat",
+		"name": "Epic of Heroes",
+		"targetType": "NO_TARGET",
+		"school": {
+			"air": true,
+			"earth": true,
+			"fire": true,
+			"water": true
+		},
+		"level": 5,
+		"power": 0,
+		"defaultGainChance": 0,
+		"gainChance": {},
+		"flags": {
+			"indifferent": true,
+			"special": true
+		},
+		"targetCondition": {},
+		"animation": {},
+		"graphics": {
+			"iconBook": "aom/gre/spells/aomGreEpic_book",
+			"iconScroll": "aom/gre/spells/aomGreEpic_scroll",
+			"iconScenarioBonus": "aom/gre/spells/aomGreEpic_bonus",
+			"iconEffect": "aom/gre/spells/aomGreEpic_effect",
+			"iconImmune": "aom/gre/spells/aomGreEpic_effect"
+		},
+		"levels": {
+			"base": {
+				"range": "X",
+				"battleEffects": {
+					"epic": {
+						"type": "aomGreEpic",
+						"pairs": {
+							"aomGreJason": "aom-greek:aomGreHarpy",
+							"aomGreHeracles": "aom-greek:aomGreCarcinos",
+							"aomGreIolaus": "aom-greek:aomGreHydra",
+							"aomGreOdysseus": "aom-greek:aomGreCyclops",
+							"aomGreBellerophon": "aom-greek:aomGreChimera",
+							"aomGreAchilles": "aom-greek:aomGreCentaur",
+							"aomGreAjax": "aom-greek:aomGreShade",
+							"aomGreAtalanta": "aom-greek:aomGreManticore",
+							"aomGreHippolyta": "aom-greek:aomGreLykaon",
+							"aomGrePerseus": "aom-greek:aomGreMedusa",
+							"aomGreTheseus": "aom-greek:aomGreMinotaur",
+							"aomGreIcarus": "aom-greek:aomGreHippocampus",
+							"aomGreMidas": "aom-greek:aomGreColossus",
+							"aomGreOrpheus": "aom-greek:aomGreSiren",
+							"aomGreChiron": "aom-greek:aomGrePegasus",
+							"aomGrePolyphemus": "aom-greek:aomGreScylla"
+						},
+						"perPower": 10,
+						"animation": "aom/gre/fx/spSentinel.json",
+						"screen": "aom/gre/fx/fxEpicScreen.json"
+					}
+				}
+			},
+			"none": {
+				"description": "{Epic of Heroes}\n\nThe legends come true on the battlefield: beside each of your Legend heroes a stack of the myth creatures from his legend joins the fight, leaving after the battle. Each stack has Power×10 total health; if that is less than one creature it still brings one, unless the creature has more than twice that health. A hero split into several stacks summons only once. Once per battle.\nJason - Harpies; Heracles - Carcinoi; Iolaus - Hydras; Odysseus - Cyclopes; Bellerophon - Fire Chimeras; Achilles - Centaur Archers; Ajax - Shades of Hades; Atalanta - Manticores; Hippolyta - Wolves of Lykaon; Perseus - Gorgon Medusas; Theseus - Minotaurs; Icarus - Hippocampi; Midas - Bronze Colossi; Orpheus - Sirens; Chiron - Pegasi; Polyphemus - Scyllas.",
+				"cost": 30,
+				"power": 0
+			},
+			"basic": {
+				"description": "{Basic Epic of Heroes}\n\nThe legends come true on the battlefield: beside each of your Legend heroes a stack of the myth creatures from his legend joins the fight, leaving after the battle. Each stack has Power×10 total health; if that is less than one creature it still brings one, unless the creature has more than twice that health. A hero split into several stacks summons only once. Once per battle.\nJason - Harpies; Heracles - Carcinoi; Iolaus - Hydras; Odysseus - Cyclopes; Bellerophon - Fire Chimeras; Achilles - Centaur Archers; Ajax - Shades of Hades; Atalanta - Manticores; Hippolyta - Wolves of Lykaon; Perseus - Gorgon Medusas; Theseus - Minotaurs; Icarus - Hippocampi; Midas - Bronze Colossi; Orpheus - Sirens; Chiron - Pegasi; Polyphemus - Scyllas.",
+				"cost": 25,
+				"power": 0
+			},
+			"advanced": {
+				"description": "{Advanced Epic of Heroes}\n\nThe legends come true on the battlefield: beside each of your Legend heroes a stack of the myth creatures from his legend joins the fight, leaving after the battle. Each stack has Power×15 total health; if that is less than one creature it still brings one, unless the creature has more than twice that health. A hero split into several stacks summons only once. Once per battle.\nJason - Harpies; Heracles - Carcinoi; Iolaus - Hydras; Odysseus - Cyclopes; Bellerophon - Fire Chimeras; Achilles - Centaur Archers; Ajax - Shades of Hades; Atalanta - Manticores; Hippolyta - Wolves of Lykaon; Perseus - Gorgon Medusas; Theseus - Minotaurs; Icarus - Hippocampi; Midas - Bronze Colossi; Orpheus - Sirens; Chiron - Pegasi; Polyphemus - Scyllas.",
+				"cost": 25,
+				"power": 0,
+				"battleEffects": {
+					"epic": {
+						"type": "aomGreEpic",
+						"pairs": {
+							"aomGreJason": "aom-greek:aomGreHarpy",
+							"aomGreHeracles": "aom-greek:aomGreCarcinos",
+							"aomGreIolaus": "aom-greek:aomGreHydra",
+							"aomGreOdysseus": "aom-greek:aomGreCyclops",
+							"aomGreBellerophon": "aom-greek:aomGreChimera",
+							"aomGreAchilles": "aom-greek:aomGreCentaur",
+							"aomGreAjax": "aom-greek:aomGreShade",
+							"aomGreAtalanta": "aom-greek:aomGreManticore",
+							"aomGreHippolyta": "aom-greek:aomGreLykaon",
+							"aomGrePerseus": "aom-greek:aomGreMedusa",
+							"aomGreTheseus": "aom-greek:aomGreMinotaur",
+							"aomGreIcarus": "aom-greek:aomGreHippocampus",
+							"aomGreMidas": "aom-greek:aomGreColossus",
+							"aomGreOrpheus": "aom-greek:aomGreSiren",
+							"aomGreChiron": "aom-greek:aomGrePegasus",
+							"aomGrePolyphemus": "aom-greek:aomGreScylla"
+						},
+						"perPower": 15,
+						"animation": "aom/gre/fx/spSentinel.json",
+						"screen": "aom/gre/fx/fxEpicScreen.json"
+					}
+				}
+			},
+			"expert": {
+				"description": "{Expert Epic of Heroes}\n\nThe legends come true on the battlefield: beside each of your Legend heroes a stack of the myth creatures from his legend joins the fight, leaving after the battle. Each stack has Power×20 total health; if that is less than one creature it still brings one, unless the creature has more than twice that health. A hero split into several stacks summons only once. Once per battle.\nJason - Harpies; Heracles - Carcinoi; Iolaus - Hydras; Odysseus - Cyclopes; Bellerophon - Fire Chimeras; Achilles - Centaur Archers; Ajax - Shades of Hades; Atalanta - Manticores; Hippolyta - Wolves of Lykaon; Perseus - Gorgon Medusas; Theseus - Minotaurs; Icarus - Hippocampi; Midas - Bronze Colossi; Orpheus - Sirens; Chiron - Pegasi; Polyphemus - Scyllas.",
+				"cost": 25,
+				"power": 0,
+				"battleEffects": {
+					"epic": {
+						"type": "aomGreEpic",
+						"pairs": {
+							"aomGreJason": "aom-greek:aomGreHarpy",
+							"aomGreHeracles": "aom-greek:aomGreCarcinos",
+							"aomGreIolaus": "aom-greek:aomGreHydra",
+							"aomGreOdysseus": "aom-greek:aomGreCyclops",
+							"aomGreBellerophon": "aom-greek:aomGreChimera",
+							"aomGreAchilles": "aom-greek:aomGreCentaur",
+							"aomGreAjax": "aom-greek:aomGreShade",
+							"aomGreAtalanta": "aom-greek:aomGreManticore",
+							"aomGreHippolyta": "aom-greek:aomGreLykaon",
+							"aomGrePerseus": "aom-greek:aomGreMedusa",
+							"aomGreTheseus": "aom-greek:aomGreMinotaur",
+							"aomGreIcarus": "aom-greek:aomGreHippocampus",
+							"aomGreMidas": "aom-greek:aomGreColossus",
+							"aomGreOrpheus": "aom-greek:aomGreSiren",
+							"aomGreChiron": "aom-greek:aomGrePegasus",
+							"aomGrePolyphemus": "aom-greek:aomGreScylla"
+						},
+						"perPower": 20,
+						"animation": "aom/gre/fx/spSentinel.json",
+						"screen": "aom/gre/fx/fxEpicScreen.json"
+					}
+				}
+			}
+		}
+	},
+	"aomGreWrath": {
+		"type": "combat",
+		"name": "Wrath of the Gods",
+		"targetType": "NO_TARGET",
+		"school": {
+			"air": true,
+			"earth": true,
+			"fire": true,
+			"water": true
+		},
+		"level": 5,
+		"power": 0,
+		"defaultGainChance": 0,
+		"gainChance": {},
+		"flags": {
+			"indifferent": true,
+			"special": true
+		},
+		"targetCondition": {},
+		"animation": {},
+		"graphics": {
+			"iconBook": "aom/gre/spells/aomGreWrath_book",
+			"iconScroll": "aom/gre/spells/aomGreWrath_scroll",
+			"iconScenarioBonus": "aom/gre/spells/aomGreWrath_bonus",
+			"iconEffect": "aom/gre/spells/aomGreWrath_effect",
+			"iconImmune": "aom/gre/spells/aomGreWrath_effect"
+		},
+		"levels": {
+			"base": {
+				"range": "X",
+				"battleEffects": {
+					"wrath": {
+						"type": "aomGreWrath",
+						"gods": [
+							{
+								"key": "Zeus",
+								"screen": "aom/gre/fx/fxWrathZeus.json",
+								"anim": "aom/gre/fx/spBolt.json",
+								"damage": 10,
+								"bonuses": [
+									{
+										"type": "PRIMARY_SKILL",
+										"subtype": "defence",
+										"val": -3
+									}
+								]
+							},
+							{
+								"key": "Poseidon",
+								"screen": "aom/gre/fx/fxWrathPoseidon.json",
+								"anim": "aom/gre/fx/spStormHit.json",
+								"bonuses": [
+									{
+										"type": "PRIMARY_SKILL",
+										"subtype": "attack",
+										"val": -3
+									},
+									{
+										"type": "STACKS_SPEED",
+										"val": -2
+									}
+								]
+							},
+							{
+								"key": "Hades",
+								"screen": "aom/gre/fx/fxWrathHades.json",
+								"anim": "aom/gre/fx/spShadeIn.json",
+								"bonuses": [
+									{
+										"type": "MORALE",
+										"val": -3
+									},
+									{
+										"type": "LUCK",
+										"val": -3
+									}
+								]
+							},
+							{
+								"key": "Demeter",
+								"screen": "aom/gre/fx/fxWrathDemeter.json",
+								"anim": "aom/gre/fx/spWither.json",
+								"wither": true,
+								"drain": 5
+							}
+						],
+						"turns": 3
+					}
+				}
+			},
+			"none": {
+				"description": "{Wrath of the Gods}\n\nThe four patron gods appear one by one and curse all enemies for 3 rounds:\nZeus, Judgment: Power×10 lightning damage to each stack (not to air-immune ones), -3 Defense;\nPoseidon, Raging Sea: -3 Attack, -2 Speed;\nHades, Dread: -3 Morale, -3 Luck;\nDemeter, Blight: no healing, and 5% health lost each round.\nOnce per battle.",
+				"cost": 30,
+				"power": 0
+			},
+			"basic": {
+				"description": "{Basic Wrath of the Gods}\n\nThe four patron gods appear one by one and curse all enemies for 3 rounds:\nZeus, Judgment: Power×10 lightning damage to each stack (not to air-immune ones), -3 Defense;\nPoseidon, Raging Sea: -3 Attack, -2 Speed;\nHades, Dread: -3 Morale, -3 Luck;\nDemeter, Blight: no healing, and 5% health lost each round.\nOnce per battle.",
+				"cost": 25,
+				"power": 0
+			},
+			"advanced": {
+				"description": "{Advanced Wrath of the Gods}\n\nThe four patron gods appear one by one and curse all enemies for 3 rounds:\nZeus, Judgment: Power×15 lightning damage to each stack (not to air-immune ones), -3 Defense;\nPoseidon, Raging Sea: -3 Attack, -2 Speed;\nHades, Dread: -3 Morale, -3 Luck;\nDemeter, Blight: no healing, and 5% health lost each round.\nOnce per battle.",
+				"cost": 25,
+				"power": 0,
+				"battleEffects": {
+					"wrath": {
+						"type": "aomGreWrath",
+						"gods": [
+							{
+								"key": "Zeus",
+								"screen": "aom/gre/fx/fxWrathZeus.json",
+								"anim": "aom/gre/fx/spBolt.json",
+								"damage": 15,
+								"bonuses": [
+									{
+										"type": "PRIMARY_SKILL",
+										"subtype": "defence",
+										"val": -3
+									}
+								]
+							},
+							{
+								"key": "Poseidon",
+								"screen": "aom/gre/fx/fxWrathPoseidon.json",
+								"anim": "aom/gre/fx/spStormHit.json",
+								"bonuses": [
+									{
+										"type": "PRIMARY_SKILL",
+										"subtype": "attack",
+										"val": -3
+									},
+									{
+										"type": "STACKS_SPEED",
+										"val": -2
+									}
+								]
+							},
+							{
+								"key": "Hades",
+								"screen": "aom/gre/fx/fxWrathHades.json",
+								"anim": "aom/gre/fx/spShadeIn.json",
+								"bonuses": [
+									{
+										"type": "MORALE",
+										"val": -3
+									},
+									{
+										"type": "LUCK",
+										"val": -3
+									}
+								]
+							},
+							{
+								"key": "Demeter",
+								"screen": "aom/gre/fx/fxWrathDemeter.json",
+								"anim": "aom/gre/fx/spWither.json",
+								"wither": true,
+								"drain": 5
+							}
+						],
+						"turns": 3
+					}
+				}
+			},
+			"expert": {
+				"description": "{Expert Wrath of the Gods}\n\nThe four patron gods appear one by one and curse all enemies for 3 rounds:\nZeus, Judgment: Power×20 lightning damage to each stack (not to air-immune ones), -3 Defense;\nPoseidon, Raging Sea: -3 Attack, -2 Speed;\nHades, Dread: -3 Morale, -3 Luck;\nDemeter, Blight: no healing, and 5% health lost each round.\nOnce per battle.",
+				"cost": 25,
+				"power": 0,
+				"battleEffects": {
+					"wrath": {
+						"type": "aomGreWrath",
+						"gods": [
+							{
+								"key": "Zeus",
+								"screen": "aom/gre/fx/fxWrathZeus.json",
+								"anim": "aom/gre/fx/spBolt.json",
+								"damage": 20,
+								"bonuses": [
+									{
+										"type": "PRIMARY_SKILL",
+										"subtype": "defence",
+										"val": -3
+									}
+								]
+							},
+							{
+								"key": "Poseidon",
+								"screen": "aom/gre/fx/fxWrathPoseidon.json",
+								"anim": "aom/gre/fx/spStormHit.json",
+								"bonuses": [
+									{
+										"type": "PRIMARY_SKILL",
+										"subtype": "attack",
+										"val": -3
+									},
+									{
+										"type": "STACKS_SPEED",
+										"val": -2
+									}
+								]
+							},
+							{
+								"key": "Hades",
+								"screen": "aom/gre/fx/fxWrathHades.json",
+								"anim": "aom/gre/fx/spShadeIn.json",
+								"bonuses": [
+									{
+										"type": "MORALE",
+										"val": -3
+									},
+									{
+										"type": "LUCK",
+										"val": -3
+									}
+								]
+							},
+							{
+								"key": "Demeter",
+								"screen": "aom/gre/fx/fxWrathDemeter.json",
+								"anim": "aom/gre/fx/spWither.json",
+								"wither": true,
+								"drain": 5
+							}
+						],
+						"turns": 3
+					}
+				}
+			}
+		}
+	}
+}

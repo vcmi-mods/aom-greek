@@ -1,0 +1,37 @@
+{
+	"basepath": "aom/gre/artifacts/map/",
+	"images": [
+		{
+			"frame": 0,
+			"file": "aomGreAchillesArmor_0.png"
+		},
+		{
+			"frame": 1,
+			"file": "aomGreAchillesArmor_1.png"
+		},
+		{
+			"frame": 2,
+			"file": "aomGreAchillesArmor_2.png"
+		},
+		{
+			"frame": 3,
+			"file": "aomGreAchillesArmor_3.png"
+		},
+		{
+			"frame": 4,
+			"file": "aomGreAchillesArmor_4.png"
+		},
+		{
+			"frame": 5,
+			"file": "aomGreAchillesArmor_5.png"
+		},
+		{
+			"frame": 6,
+			"file": "aomGreAchillesArmor_6.png"
+		},
+		{
+			"frame": 7,
+			"file": "aomGreAchillesArmor_7.png"
+		}
+	]
+}

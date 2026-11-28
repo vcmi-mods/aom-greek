@@ -1,0 +1,2495 @@
+{
+	"aomGreZeus": {
+		"class": "aomGreZeusClass",
+		"female": false,
+		"special": false,
+		"texts": {
+			"name": "Zeus",
+			"biography": "King of the gods of Olympus, thunderbolt in hand. He overthrew the Titans, took the sky for himself and gave the sea and the underworld to his brothers.",
+			"specialty": {
+				"name": "King of the Gods",
+				"tooltip": "King of the Gods",
+				"description": "Legend heroes +2 Attack and +1 Speed; the army gets +1 Attack for each different Legend hero on your side (max +4).\n\n{Affinity}: Zeus's god powers are stronger, see each spell."
+			}
+		},
+		"images": {
+			"large": "aom/gre/heroes/portrait/aomGreZeus_large.png",
+			"small": "aom/gre/heroes/portrait/aomGreZeus_small.png",
+			"specialtyLarge": "aom/gre/heroes/specialty/aomGreZeus_large.png",
+			"specialtySmall": "aom/gre/heroes/specialty/aomGreZeus_small.png"
+		},
+		"skills": [
+			{
+				"skill": "offence",
+				"level": "basic"
+			},
+			{
+				"skill": "leadership",
+				"level": "basic"
+			}
+		],
+		"army": [
+			{
+				"creature": "aomGreHoplite",
+				"min": 10,
+				"max": 20
+			},
+			{
+				"creature": "aomGreToxotes",
+				"min": 4,
+				"max": 7
+			},
+			{
+				"creature": "aomGrePegasus",
+				"min": 2,
+				"max": 3
+			}
+		],
+		"specialty": {
+			"bonuses": {
+				"zeus": {
+					"type": "COMBAT_EVENT_TRIGGER",
+					"subtype": "aomGreZeus",
+					"val": 2,
+					"valueType": "BASE_NUMBER",
+					"addInfo": {
+						"cap": 4
+					},
+					"icon": "aom/gre/abicons/specZeus.png",
+					"description": "{King of the Gods}\nLegends +${val} Attack, +1\nSpeed; +1 each (max 4)"
+				},
+				"aomGreGod": {
+					"type": "AOM_GRE_GOD_ZEUS",
+					"val": 1,
+					"valueType": "BASE_NUMBER"
+				},
+				"aomGreGodN": {
+					"type": "AOM_GRE_GOD",
+					"val": 1,
+					"valueType": "BASE_NUMBER",
+					"hidden": true
+				},
+				"affinity_aomGreBolt": {
+					"type": "SPECIFIC_SPELL_DAMAGE",
+					"subtype": "aomGreBolt",
+					"val": 25
+				},
+				"affinity_aomGreRestore": {
+					"type": "SPECIFIC_SPELL_DAMAGE",
+					"subtype": "aomGreRestore",
+					"val": 25
+				},
+				"affinity_aomGreStorm": {
+					"type": "SPECIFIC_SPELL_DAMAGE",
+					"subtype": "aomGreStorm",
+					"val": 25
+				}
+			}
+		}
+	},
+	"aomGreAthena": {
+		"class": "aomGreZeusClass",
+		"female": true,
+		"special": false,
+		"texts": {
+			"name": "Athena",
+			"biography": "Goddess of wisdom and war, born fully armed from the head of Zeus. The heroes she favors never run out of cunning.",
+			"specialty": {
+				"name": "Favor: Hoplites",
+				"tooltip": "Favor: Hoplites",
+				"description": "Favor +1 per round; boons at:\n{2 points}: Hoplites gain Divinity for 2 rounds.\n{3 points}: Aegis: Hoplites take 50% less ranged damage for 2 rounds.\n{5 points}: Fury of the Gods: all enemies -4 Defense for 2 rounds.\n\n{Affinity}: Zeus's god powers are stronger, see each spell."
+			}
+		},
+		"images": {
+			"large": "aom/gre/heroes/portrait/aomGreAthena_large.png",
+			"small": "aom/gre/heroes/portrait/aomGreAthena_small.png",
+			"specialtyLarge": "aom/gre/heroes/specialty/aomGreAthena_large.png",
+			"specialtySmall": "aom/gre/heroes/specialty/aomGreAthena_small.png"
+		},
+		"skills": [
+			{
+				"skill": "wisdom",
+				"level": "basic"
+			},
+			{
+				"skill": "offence",
+				"level": "basic"
+			}
+		],
+		"army": [
+			{
+				"creature": "aomGreHoplite",
+				"min": 10,
+				"max": 20
+			},
+			{
+				"creature": "aomGreToxotes",
+				"min": 4,
+				"max": 7
+			},
+			{
+				"creature": "aomGrePegasus",
+				"min": 2,
+				"max": 3
+			}
+		],
+		"specialty": {
+			"bonuses": {
+				"favor": {
+					"type": "COMBAT_EVENT_TRIGGER",
+					"subtype": "aomGreFavor",
+					"val": 1,
+					"valueType": "BASE_NUMBER",
+					"addInfo": {
+						"creatures": [
+							"aomGreHoplite",
+							"aomGreHopliteShield",
+							"aomGreHopliteSpear"
+						],
+						"patron": "athena",
+						"god": "zeus"
+					},
+					"icon": "aom/gre/abicons/specFavor.png",
+					"description": "{Favor: Hoplites}\nFavor +${val} a round; boons\nat 2, 3 and 5"
+				},
+				"aomGreGod": {
+					"type": "AOM_GRE_GOD_ZEUS",
+					"val": 1,
+					"valueType": "BASE_NUMBER"
+				},
+				"aomGreGodN": {
+					"type": "AOM_GRE_GOD",
+					"val": 1,
+					"valueType": "BASE_NUMBER",
+					"hidden": true
+				},
+				"affinity_aomGreBolt": {
+					"type": "SPECIFIC_SPELL_DAMAGE",
+					"subtype": "aomGreBolt",
+					"val": 25
+				},
+				"affinity_aomGreRestore": {
+					"type": "SPECIFIC_SPELL_DAMAGE",
+					"subtype": "aomGreRestore",
+					"val": 25
+				},
+				"affinity_aomGreStorm": {
+					"type": "SPECIFIC_SPELL_DAMAGE",
+					"subtype": "aomGreStorm",
+					"val": 25
+				}
+			}
+		}
+	},
+	"aomGreDionysus": {
+		"class": "aomGreZeusClass",
+		"female": false,
+		"special": false,
+		"texts": {
+			"name": "Dionysus",
+			"biography": "God of wine and son of Zeus. In his revels the faithful forget all pain and do not feel the swords that strike them.",
+			"specialty": {
+				"name": "Stone Skin Master",
+				"tooltip": "Stone Skin Master",
+				"description": "Stone Skin grows with hero level, more so on lower-level creatures.\n\n{Affinity}: Zeus's god powers are stronger, see each spell."
+			}
+		},
+		"images": {
+			"large": "aom/gre/heroes/portrait/aomGreDionysus_large.png",
+			"small": "aom/gre/heroes/portrait/aomGreDionysus_small.png",
+			"specialtyLarge": "aom/gre/heroes/specialty/aomGreDionysus_large.png",
+			"specialtySmall": "aom/gre/heroes/specialty/aomGreDionysus_small.png"
+		},
+		"skills": [
+			{
+				"skill": "leadership",
+				"level": "basic"
+			},
+			{
+				"skill": "wisdom",
+				"level": "basic"
+			}
+		],
+		"army": [
+			{
+				"creature": "aomGreHoplite",
+				"min": 10,
+				"max": 20
+			},
+			{
+				"creature": "aomGreToxotes",
+				"min": 4,
+				"max": 7
+			},
+			{
+				"creature": "aomGrePegasus",
+				"min": 2,
+				"max": 3
+			}
+		],
+		"specialty": {
+			"spellScalingPercentage": "stoneSkin",
+			"bonuses": {
+				"aomGreGod": {
+					"type": "AOM_GRE_GOD_ZEUS",
+					"val": 1,
+					"valueType": "BASE_NUMBER"
+				},
+				"aomGreGodN": {
+					"type": "AOM_GRE_GOD",
+					"val": 1,
+					"valueType": "BASE_NUMBER",
+					"hidden": true
+				},
+				"affinity_aomGreBolt": {
+					"type": "SPECIFIC_SPELL_DAMAGE",
+					"subtype": "aomGreBolt",
+					"val": 25
+				},
+				"affinity_aomGreRestore": {
+					"type": "SPECIFIC_SPELL_DAMAGE",
+					"subtype": "aomGreRestore",
+					"val": 25
+				},
+				"affinity_aomGreStorm": {
+					"type": "SPECIFIC_SPELL_DAMAGE",
+					"subtype": "aomGreStorm",
+					"val": 25
+				}
+			}
+		},
+		"spellbook": [
+			"stoneSkin"
+		]
+	},
+	"aomGreHera": {
+		"class": "aomGreZeusClass",
+		"female": true,
+		"special": false,
+		"texts": {
+			"name": "Hera",
+			"biography": "Queen of the gods and guardian of marriage. Her jealousy is as terrible as her husband's lightning.",
+			"specialty": {
+				"name": "Favor: Nemean Lions",
+				"tooltip": "Favor: Nemean Lions",
+				"description": "Favor +1 per round; boons at:\n{2 points}: Nemean Lions gain Divinity for 2 rounds.\n{3 points}: Hera's Wrath: Nemean Lions +25% damage for 2 rounds.\n{5 points}: Fury of the Gods: all enemies -4 Defense for 2 rounds.\n\n{Affinity}: Zeus's god powers are stronger, see each spell."
+			}
+		},
+		"images": {
+			"large": "aom/gre/heroes/portrait/aomGreHera_large.png",
+			"small": "aom/gre/heroes/portrait/aomGreHera_small.png",
+			"specialtyLarge": "aom/gre/heroes/specialty/aomGreHera_large.png",
+			"specialtySmall": "aom/gre/heroes/specialty/aomGreHera_small.png"
+		},
+		"skills": [
+			{
+				"skill": "wisdom",
+				"level": "basic"
+			},
+			{
+				"skill": "airMagic",
+				"level": "basic"
+			}
+		],
+		"army": [
+			{
+				"creature": "aomGreHoplite",
+				"min": 10,
+				"max": 20
+			},
+			{
+				"creature": "aomGreToxotes",
+				"min": 4,
+				"max": 7
+			},
+			{
+				"creature": "aomGrePegasus",
+				"min": 2,
+				"max": 3
+			}
+		],
+		"specialty": {
+			"bonuses": {
+				"favor": {
+					"type": "COMBAT_EVENT_TRIGGER",
+					"subtype": "aomGreFavor",
+					"val": 1,
+					"valueType": "BASE_NUMBER",
+					"addInfo": {
+						"creatures": [
+							"aomGreLion",
+							"aomGreLionGold",
+							"aomGreLionRoar"
+						],
+						"patron": "hera",
+						"god": "zeus"
+					},
+					"icon": "aom/gre/abicons/specFavor.png",
+					"description": "{Favor: Nemean Lions}\nFavor +${val} a round; boons\nat 2, 3 and 5"
+				},
+				"aomGreGod": {
+					"type": "AOM_GRE_GOD_ZEUS",
+					"val": 1,
+					"valueType": "BASE_NUMBER"
+				},
+				"aomGreGodN": {
+					"type": "AOM_GRE_GOD",
+					"val": 1,
+					"valueType": "BASE_NUMBER",
+					"hidden": true
+				},
+				"affinity_aomGreBolt": {
+					"type": "SPECIFIC_SPELL_DAMAGE",
+					"subtype": "aomGreBolt",
+					"val": 25
+				},
+				"affinity_aomGreRestore": {
+					"type": "SPECIFIC_SPELL_DAMAGE",
+					"subtype": "aomGreRestore",
+					"val": 25
+				},
+				"affinity_aomGreStorm": {
+					"type": "SPECIFIC_SPELL_DAMAGE",
+					"subtype": "aomGreStorm",
+					"val": 25
+				}
+			}
+		}
+	},
+	"aomGreAgamemnon": {
+		"class": "aomGreZeusClass",
+		"female": false,
+		"special": false,
+		"texts": {
+			"name": "Agamemnon",
+			"biography": "King of Mycenae, who led the thousand ships of the Greeks against Troy. His phalanx held before its walls for ten years.",
+			"specialty": {
+				"name": "Hoplites",
+				"tooltip": "Creature bonus: Hoplites",
+				"description": "Increases the Attack and Defense of Hoplites and their upgrades by 20% for every 1 level, and their Speed by 1.\n\n{Affinity}: Zeus's god powers are stronger, see each spell."
+			}
+		},
+		"images": {
+			"large": "aom/gre/heroes/portrait/aomGreAgamemnon_large.png",
+			"small": "aom/gre/heroes/portrait/aomGreAgamemnon_small.png",
+			"specialtyLarge": "aom/gre/heroes/specialty/aomGreAgamemnon_large.png",
+			"specialtySmall": "aom/gre/heroes/specialty/aomGreAgamemnon_small.png"
+		},
+		"skills": [
+			{
+				"skill": "leadership",
+				"level": "basic"
+			},
+			{
+				"skill": "offence",
+				"level": "basic"
+			}
+		],
+		"army": [
+			{
+				"creature": "aomGreHoplite",
+				"min": 10,
+				"max": 20
+			},
+			{
+				"creature": "aomGreToxotes",
+				"min": 4,
+				"max": 7
+			},
+			{
+				"creature": "aomGrePegasus",
+				"min": 2,
+				"max": 3
+			}
+		],
+		"specialty": {
+			"creature": "aomGreHoplite",
+			"bonuses": {
+				"aomGreGod": {
+					"type": "AOM_GRE_GOD_ZEUS",
+					"val": 1,
+					"valueType": "BASE_NUMBER"
+				},
+				"aomGreGodN": {
+					"type": "AOM_GRE_GOD",
+					"val": 1,
+					"valueType": "BASE_NUMBER",
+					"hidden": true
+				},
+				"affinity_aomGreBolt": {
+					"type": "SPECIFIC_SPELL_DAMAGE",
+					"subtype": "aomGreBolt",
+					"val": 25
+				},
+				"affinity_aomGreRestore": {
+					"type": "SPECIFIC_SPELL_DAMAGE",
+					"subtype": "aomGreRestore",
+					"val": 25
+				},
+				"affinity_aomGreStorm": {
+					"type": "SPECIFIC_SPELL_DAMAGE",
+					"subtype": "aomGreStorm",
+					"val": 25
+				}
+			}
+		}
+	},
+	"aomGreMenelaus": {
+		"class": "aomGreZeusClass",
+		"female": false,
+		"special": false,
+		"texts": {
+			"name": "Menelaus",
+			"biography": "King of Sparta and husband of Helen. To win back his wife he drew all of Greece into war.",
+			"specialty": {
+				"name": "Offense",
+				"tooltip": "Secondary skill bonus: Offense",
+				"description": "Receives a 5% per level bonus to Offense skill percentage.\n\n{Affinity}: Zeus's god powers are stronger, see each spell."
+			}
+		},
+		"images": {
+			"large": "aom/gre/heroes/portrait/aomGreMenelaus_large.png",
+			"small": "aom/gre/heroes/portrait/aomGreMenelaus_small.png",
+			"specialtyLarge": "aom/gre/heroes/specialty/aomGreMenelaus_large.png",
+			"specialtySmall": "aom/gre/heroes/specialty/aomGreMenelaus_small.png"
+		},
+		"skills": [
+			{
+				"skill": "offence",
+				"level": "basic"
+			},
+			{
+				"skill": "armorer",
+				"level": "basic"
+			}
+		],
+		"army": [
+			{
+				"creature": "aomGreHoplite",
+				"min": 10,
+				"max": 20
+			},
+			{
+				"creature": "aomGreToxotes",
+				"min": 4,
+				"max": 7
+			},
+			{
+				"creature": "aomGrePegasus",
+				"min": 2,
+				"max": 3
+			}
+		],
+		"specialty": {
+			"secondary": "offence",
+			"bonuses": {
+				"aomGreGod": {
+					"type": "AOM_GRE_GOD_ZEUS",
+					"val": 1,
+					"valueType": "BASE_NUMBER"
+				},
+				"aomGreGodN": {
+					"type": "AOM_GRE_GOD",
+					"val": 1,
+					"valueType": "BASE_NUMBER",
+					"hidden": true
+				},
+				"affinity_aomGreBolt": {
+					"type": "SPECIFIC_SPELL_DAMAGE",
+					"subtype": "aomGreBolt",
+					"val": 25
+				},
+				"affinity_aomGreRestore": {
+					"type": "SPECIFIC_SPELL_DAMAGE",
+					"subtype": "aomGreRestore",
+					"val": 25
+				},
+				"affinity_aomGreStorm": {
+					"type": "SPECIFIC_SPELL_DAMAGE",
+					"subtype": "aomGreStorm",
+					"val": 25
+				}
+			}
+		}
+	},
+	"aomGreHelen": {
+		"class": "aomGreZeusClass",
+		"female": true,
+		"special": false,
+		"texts": {
+			"name": "Helen",
+			"biography": "Daughter of Zeus and the most beautiful woman in the world. For her a thousand ships set sail.",
+			"specialty": {
+				"name": "Diplomacy",
+				"tooltip": "Secondary skill bonus: Diplomacy",
+				"description": "Receives a 5% per level bonus to Diplomacy skill percentage.\n\n{Affinity}: Zeus's god powers are stronger, see each spell."
+			}
+		},
+		"images": {
+			"large": "aom/gre/heroes/portrait/aomGreHelen_large.png",
+			"small": "aom/gre/heroes/portrait/aomGreHelen_small.png",
+			"specialtyLarge": "aom/gre/heroes/specialty/aomGreHelen_large.png",
+			"specialtySmall": "aom/gre/heroes/specialty/aomGreHelen_small.png"
+		},
+		"skills": [
+			{
+				"skill": "diplomacy",
+				"level": "basic"
+			},
+			{
+				"skill": "leadership",
+				"level": "basic"
+			}
+		],
+		"army": [
+			{
+				"creature": "aomGreHoplite",
+				"min": 10,
+				"max": 20
+			},
+			{
+				"creature": "aomGreToxotes",
+				"min": 4,
+				"max": 7
+			},
+			{
+				"creature": "aomGrePegasus",
+				"min": 2,
+				"max": 3
+			}
+		],
+		"specialty": {
+			"secondary": "diplomacy",
+			"bonuses": {
+				"aomGreGod": {
+					"type": "AOM_GRE_GOD_ZEUS",
+					"val": 1,
+					"valueType": "BASE_NUMBER"
+				},
+				"aomGreGodN": {
+					"type": "AOM_GRE_GOD",
+					"val": 1,
+					"valueType": "BASE_NUMBER",
+					"hidden": true
+				},
+				"affinity_aomGreBolt": {
+					"type": "SPECIFIC_SPELL_DAMAGE",
+					"subtype": "aomGreBolt",
+					"val": 25
+				},
+				"affinity_aomGreRestore": {
+					"type": "SPECIFIC_SPELL_DAMAGE",
+					"subtype": "aomGreRestore",
+					"val": 25
+				},
+				"affinity_aomGreStorm": {
+					"type": "SPECIFIC_SPELL_DAMAGE",
+					"subtype": "aomGreStorm",
+					"val": 25
+				}
+			}
+		}
+	},
+	"aomGrePoseidon": {
+		"class": "aomGrePoseidonClass",
+		"female": false,
+		"special": false,
+		"texts": {
+			"name": "Poseidon",
+			"biography": "God of the sea and earthquakes, trident in hand. When he rages, the waves swallow cities.",
+			"specialty": {
+				"name": "Lord of the Seas",
+				"tooltip": "Lord of the Seas",
+				"description": "At the start of battle a wave pushes enemy ground troops back 1 hex and deals 10 damage per hero level; your army +1 Speed.\n\n{Affinity}: Poseidon's god powers are stronger, see each spell."
+			}
+		},
+		"images": {
+			"large": "aom/gre/heroes/portrait/aomGrePoseidon_large.png",
+			"small": "aom/gre/heroes/portrait/aomGrePoseidon_small.png",
+			"specialtyLarge": "aom/gre/heroes/specialty/aomGrePoseidon_large.png",
+			"specialtySmall": "aom/gre/heroes/specialty/aomGrePoseidon_small.png"
+		},
+		"skills": [
+			{
+				"skill": "offence",
+				"level": "basic"
+			},
+			{
+				"skill": "navigation",
+				"level": "basic"
+			}
+		],
+		"army": [
+			{
+				"creature": "aomGreHoplite",
+				"min": 10,
+				"max": 20
+			},
+			{
+				"creature": "aomGreToxotes",
+				"min": 4,
+				"max": 7
+			},
+			{
+				"creature": "aomGrePegasus",
+				"min": 2,
+				"max": 3
+			}
+		],
+		"specialty": {
+			"bonuses": {
+				"tide": {
+					"type": "COMBAT_EVENT_TRIGGER",
+					"subtype": "aomGreTide",
+					"val": 10,
+					"valueType": "BASE_NUMBER",
+					"icon": "aom/gre/abicons/specTide.png",
+					"description": "{Lord of the Seas}\nWave pushes foes 1 hex,\n${val} dmg per level"
+				},
+				"herolv": {
+					"type": "AOM_GRE_HEROLV",
+					"val": 1,
+					"valueType": "BASE_NUMBER",
+					"updater": "TIMES_HERO_LEVEL"
+				},
+				"speed": {
+					"type": "STACKS_SPEED",
+					"val": 1,
+					"valueType": "BASE_NUMBER"
+				},
+				"aomGreGod": {
+					"type": "AOM_GRE_GOD_POSEIDON",
+					"val": 1,
+					"valueType": "BASE_NUMBER"
+				},
+				"aomGreGodN": {
+					"type": "AOM_GRE_GOD",
+					"val": 2,
+					"valueType": "BASE_NUMBER",
+					"hidden": true
+				},
+				"affinity_aomGrePig": {
+					"type": "SPECIFIC_SPELL_DAMAGE",
+					"subtype": "aomGrePig",
+					"val": 25
+				},
+				"affinity_aomGreQuake": {
+					"type": "SPECIFIC_SPELL_DAMAGE",
+					"subtype": "aomGreQuake",
+					"val": 25
+				}
+			}
+		}
+	},
+	"aomGreHermes": {
+		"class": "aomGrePoseidonClass",
+		"female": false,
+		"special": false,
+		"texts": {
+			"name": "Hermes",
+			"biography": "Messenger of the gods in winged sandals, patron of travelers, merchants and thieves. No one runs faster.",
+			"specialty": {
+				"name": "Favor: Pegasi",
+				"tooltip": "Favor: Pegasi",
+				"description": "Favor +1 per round; boons at:\n{2 points}: Pegasi gain Divinity for 2 rounds.\n{3 points}: Divine Speed: Pegasi +3 Speed for 2 rounds.\n{5 points}: Raging Sea: all enemies -3 Attack for 2 rounds.\n\n{Affinity}: Poseidon's god powers are stronger, see each spell."
+			}
+		},
+		"images": {
+			"large": "aom/gre/heroes/portrait/aomGreHermes_large.png",
+			"small": "aom/gre/heroes/portrait/aomGreHermes_small.png",
+			"specialtyLarge": "aom/gre/heroes/specialty/aomGreHermes_large.png",
+			"specialtySmall": "aom/gre/heroes/specialty/aomGreHermes_small.png"
+		},
+		"skills": [
+			{
+				"skill": "logistics",
+				"level": "basic"
+			},
+			{
+				"skill": "offence",
+				"level": "basic"
+			}
+		],
+		"army": [
+			{
+				"creature": "aomGreHoplite",
+				"min": 10,
+				"max": 20
+			},
+			{
+				"creature": "aomGreToxotes",
+				"min": 4,
+				"max": 7
+			},
+			{
+				"creature": "aomGrePegasus",
+				"min": 2,
+				"max": 3
+			}
+		],
+		"specialty": {
+			"bonuses": {
+				"favor": {
+					"type": "COMBAT_EVENT_TRIGGER",
+					"subtype": "aomGreFavor",
+					"val": 1,
+					"valueType": "BASE_NUMBER",
+					"addInfo": {
+						"creatures": [
+							"aomGrePegasus",
+							"aomGrePegasusMessenger",
+							"aomGrePegasusBridle"
+						],
+						"patron": "hermes",
+						"god": "poseidon"
+					},
+					"icon": "aom/gre/abicons/specFavor.png",
+					"description": "{Favor: Pegasi}\nFavor +${val} a round; boons\nat 2, 3 and 5"
+				},
+				"aomGreGod": {
+					"type": "AOM_GRE_GOD_POSEIDON",
+					"val": 1,
+					"valueType": "BASE_NUMBER"
+				},
+				"aomGreGodN": {
+					"type": "AOM_GRE_GOD",
+					"val": 2,
+					"valueType": "BASE_NUMBER",
+					"hidden": true
+				},
+				"affinity_aomGrePig": {
+					"type": "SPECIFIC_SPELL_DAMAGE",
+					"subtype": "aomGrePig",
+					"val": 25
+				},
+				"affinity_aomGreQuake": {
+					"type": "SPECIFIC_SPELL_DAMAGE",
+					"subtype": "aomGreQuake",
+					"val": 25
+				}
+			}
+		}
+	},
+	"aomGreAphrodite": {
+		"class": "aomGrePoseidonClass",
+		"female": true,
+		"special": false,
+		"texts": {
+			"name": "Aphrodite",
+			"biography": "Goddess of love and beauty, born from the foam of the waves. Those who anger her may find themselves turned into pigs.",
+			"specialty": {
+				"name": "Favor: Sirens",
+				"tooltip": "Favor: Sirens",
+				"description": "Favor +1 per round; boons at:\n{2 points}: Sirens gain Divinity for 2 rounds.\n{3 points}: Aphrodite's Favor: Sirens +4 Attack and Defense for 2 rounds.\n{5 points}: Raging Sea: all enemies -3 Attack for 2 rounds.\n\n{Affinity}: Poseidon's god powers are stronger, see each spell."
+			}
+		},
+		"images": {
+			"large": "aom/gre/heroes/portrait/aomGreAphrodite_large.png",
+			"small": "aom/gre/heroes/portrait/aomGreAphrodite_small.png",
+			"specialtyLarge": "aom/gre/heroes/specialty/aomGreAphrodite_large.png",
+			"specialtySmall": "aom/gre/heroes/specialty/aomGreAphrodite_small.png"
+		},
+		"skills": [
+			{
+				"skill": "diplomacy",
+				"level": "basic"
+			},
+			{
+				"skill": "wisdom",
+				"level": "basic"
+			}
+		],
+		"army": [
+			{
+				"creature": "aomGreHoplite",
+				"min": 10,
+				"max": 20
+			},
+			{
+				"creature": "aomGreToxotes",
+				"min": 4,
+				"max": 7
+			},
+			{
+				"creature": "aomGrePegasus",
+				"min": 2,
+				"max": 3
+			}
+		],
+		"specialty": {
+			"bonuses": {
+				"favor": {
+					"type": "COMBAT_EVENT_TRIGGER",
+					"subtype": "aomGreFavor",
+					"val": 1,
+					"valueType": "BASE_NUMBER",
+					"addInfo": {
+						"creatures": [
+							"aomGreSiren",
+							"aomGreSirenSong",
+							"aomGreSirenFang"
+						],
+						"patron": "aphrodite",
+						"god": "poseidon"
+					},
+					"icon": "aom/gre/abicons/specFavor.png",
+					"description": "{Favor: Sirens}\nFavor +${val} a round; boons\nat 2, 3 and 5"
+				},
+				"aomGreGod": {
+					"type": "AOM_GRE_GOD_POSEIDON",
+					"val": 1,
+					"valueType": "BASE_NUMBER"
+				},
+				"aomGreGodN": {
+					"type": "AOM_GRE_GOD",
+					"val": 2,
+					"valueType": "BASE_NUMBER",
+					"hidden": true
+				},
+				"affinity_aomGrePig": {
+					"type": "SPECIFIC_SPELL_DAMAGE",
+					"subtype": "aomGrePig",
+					"val": 25
+				},
+				"affinity_aomGreQuake": {
+					"type": "SPECIFIC_SPELL_DAMAGE",
+					"subtype": "aomGreQuake",
+					"val": 25
+				}
+			}
+		}
+	},
+	"aomGreHephaestus": {
+		"class": "aomGrePoseidonClass",
+		"female": false,
+		"special": false,
+		"texts": {
+			"name": "Hephaestus",
+			"biography": "God of fire and the forge, who makes weapons and armor for the gods. The shield of Achilles came from his furnace.",
+			"specialty": {
+				"name": "Favor: Scyllas",
+				"tooltip": "Favor: Scyllas",
+				"description": "Favor +1 per round; boons at:\n{2 points}: Scyllas gain Divinity for 2 rounds.\n{3 points}: Smith-God's Armor: Scyllas take 50% less damage this round.\n{5 points}: Raging Sea: all enemies -3 Attack for 2 rounds.\n\n{Affinity}: Poseidon's god powers are stronger, see each spell."
+			}
+		},
+		"images": {
+			"large": "aom/gre/heroes/portrait/aomGreHephaestus_large.png",
+			"small": "aom/gre/heroes/portrait/aomGreHephaestus_small.png",
+			"specialtyLarge": "aom/gre/heroes/specialty/aomGreHephaestus_large.png",
+			"specialtySmall": "aom/gre/heroes/specialty/aomGreHephaestus_small.png"
+		},
+		"skills": [
+			{
+				"skill": "armorer",
+				"level": "basic"
+			},
+			{
+				"skill": "artillery",
+				"level": "basic"
+			}
+		],
+		"army": [
+			{
+				"creature": "aomGreHoplite",
+				"min": 10,
+				"max": 20
+			},
+			{
+				"creature": "aomGreToxotes",
+				"min": 4,
+				"max": 7
+			},
+			{
+				"creature": "aomGrePegasus",
+				"min": 2,
+				"max": 3
+			}
+		],
+		"specialty": {
+			"bonuses": {
+				"favor": {
+					"type": "COMBAT_EVENT_TRIGGER",
+					"subtype": "aomGreFavor",
+					"val": 1,
+					"valueType": "BASE_NUMBER",
+					"addInfo": {
+						"creatures": [
+							"aomGreScylla",
+							"aomGreScyllaSix",
+							"aomGreScyllaReef"
+						],
+						"patron": "hephaestus",
+						"god": "poseidon"
+					},
+					"icon": "aom/gre/abicons/specFavor.png",
+					"description": "{Favor: Scyllas}\nFavor +${val} a round; boons\nat 2, 3 and 5"
+				},
+				"aomGreGod": {
+					"type": "AOM_GRE_GOD_POSEIDON",
+					"val": 1,
+					"valueType": "BASE_NUMBER"
+				},
+				"aomGreGodN": {
+					"type": "AOM_GRE_GOD",
+					"val": 2,
+					"valueType": "BASE_NUMBER",
+					"hidden": true
+				},
+				"affinity_aomGrePig": {
+					"type": "SPECIFIC_SPELL_DAMAGE",
+					"subtype": "aomGrePig",
+					"val": 25
+				},
+				"affinity_aomGreQuake": {
+					"type": "SPECIFIC_SPELL_DAMAGE",
+					"subtype": "aomGreQuake",
+					"val": 25
+				},
+				"vault": {
+					"type": "SPELL",
+					"subtype": "aomGreVault",
+					"val": 0,
+					"hidden": true
+				}
+			}
+		},
+		"spellbook": []
+	},
+	"aomGreArkantos": {
+		"class": "aomGrePoseidonClass",
+		"female": false,
+		"special": false,
+		"texts": {
+			"name": "Arkantos",
+			"biography": "An admiral favored by Poseidon. Following the trail of the Cyclopes he sailed from Troy all the way to the depths of the underworld.",
+			"specialty": {
+				"name": "Pegasi",
+				"tooltip": "Creature bonus: Pegasi",
+				"description": "Increases the Attack and Defense of Pegasi and their upgrades by 20% for every 3 levels, and their Speed by 1.\n\n{Affinity}: Poseidon's god powers are stronger, see each spell."
+			}
+		},
+		"images": {
+			"large": "aom/gre/heroes/portrait/aomGreArkantos_large.png",
+			"small": "aom/gre/heroes/portrait/aomGreArkantos_small.png",
+			"specialtyLarge": "aom/gre/heroes/specialty/aomGreArkantos_large.png",
+			"specialtySmall": "aom/gre/heroes/specialty/aomGreArkantos_small.png"
+		},
+		"skills": [
+			{
+				"skill": "offence",
+				"level": "basic"
+			},
+			{
+				"skill": "tactics",
+				"level": "basic"
+			}
+		],
+		"army": [
+			{
+				"creature": "aomGreHoplite",
+				"min": 10,
+				"max": 20
+			},
+			{
+				"creature": "aomGreToxotes",
+				"min": 4,
+				"max": 7
+			},
+			{
+				"creature": "aomGrePegasus",
+				"min": 2,
+				"max": 3
+			}
+		],
+		"specialty": {
+			"creature": "aomGrePegasus",
+			"bonuses": {
+				"aomGreGod": {
+					"type": "AOM_GRE_GOD_POSEIDON",
+					"val": 1,
+					"valueType": "BASE_NUMBER"
+				},
+				"aomGreGodN": {
+					"type": "AOM_GRE_GOD",
+					"val": 2,
+					"valueType": "BASE_NUMBER",
+					"hidden": true
+				},
+				"affinity_aomGrePig": {
+					"type": "SPECIFIC_SPELL_DAMAGE",
+					"subtype": "aomGrePig",
+					"val": 25
+				},
+				"affinity_aomGreQuake": {
+					"type": "SPECIFIC_SPELL_DAMAGE",
+					"subtype": "aomGreQuake",
+					"val": 25
+				}
+			}
+		}
+	},
+	"aomGrePelops": {
+		"class": "aomGrePoseidonClass",
+		"female": false,
+		"special": false,
+		"texts": {
+			"name": "Pelops",
+			"biography": "A charioteer loved by Poseidon, who won his race with the golden chariot the sea god gave him. The Peloponnese is named after him.",
+			"specialty": {
+				"name": "Logistics",
+				"tooltip": "Secondary skill bonus: Logistics",
+				"description": "Receives a 5% per level bonus to Logistics skill percentage.\n\n{Affinity}: Poseidon's god powers are stronger, see each spell."
+			}
+		},
+		"images": {
+			"large": "aom/gre/heroes/portrait/aomGrePelops_large.png",
+			"small": "aom/gre/heroes/portrait/aomGrePelops_small.png",
+			"specialtyLarge": "aom/gre/heroes/specialty/aomGrePelops_large.png",
+			"specialtySmall": "aom/gre/heroes/specialty/aomGrePelops_small.png"
+		},
+		"skills": [
+			{
+				"skill": "logistics",
+				"level": "basic"
+			},
+			{
+				"skill": "offence",
+				"level": "basic"
+			}
+		],
+		"army": [
+			{
+				"creature": "aomGreHoplite",
+				"min": 10,
+				"max": 20
+			},
+			{
+				"creature": "aomGreToxotes",
+				"min": 4,
+				"max": 7
+			},
+			{
+				"creature": "aomGrePegasus",
+				"min": 2,
+				"max": 3
+			}
+		],
+		"specialty": {
+			"secondary": "logistics",
+			"bonuses": {
+				"aomGreGod": {
+					"type": "AOM_GRE_GOD_POSEIDON",
+					"val": 1,
+					"valueType": "BASE_NUMBER"
+				},
+				"aomGreGodN": {
+					"type": "AOM_GRE_GOD",
+					"val": 2,
+					"valueType": "BASE_NUMBER",
+					"hidden": true
+				},
+				"affinity_aomGrePig": {
+					"type": "SPECIFIC_SPELL_DAMAGE",
+					"subtype": "aomGrePig",
+					"val": 25
+				},
+				"affinity_aomGreQuake": {
+					"type": "SPECIFIC_SPELL_DAMAGE",
+					"subtype": "aomGreQuake",
+					"val": 25
+				}
+			}
+		}
+	},
+	"aomGreDiomedes": {
+		"class": "aomGrePoseidonClass",
+		"female": false,
+		"special": false,
+		"texts": {
+			"name": "Diomedes",
+			"biography": "One of the boldest Greek captains of the Trojan War. With the help of Athena he wounded Ares himself.",
+			"specialty": {
+				"name": "Toxotai",
+				"tooltip": "Creature bonus: Toxotai",
+				"description": "Increases the Attack and Defense of Toxotai and their upgrades by 20% for every 2 levels, and their Speed by 1.\n\n{Affinity}: Poseidon's god powers are stronger, see each spell."
+			}
+		},
+		"images": {
+			"large": "aom/gre/heroes/portrait/aomGreDiomedes_large.png",
+			"small": "aom/gre/heroes/portrait/aomGreDiomedes_small.png",
+			"specialtyLarge": "aom/gre/heroes/specialty/aomGreDiomedes_large.png",
+			"specialtySmall": "aom/gre/heroes/specialty/aomGreDiomedes_small.png"
+		},
+		"skills": [
+			{
+				"skill": "archery",
+				"level": "basic"
+			},
+			{
+				"skill": "offence",
+				"level": "basic"
+			}
+		],
+		"army": [
+			{
+				"creature": "aomGreHoplite",
+				"min": 10,
+				"max": 20
+			},
+			{
+				"creature": "aomGreToxotes",
+				"min": 4,
+				"max": 7
+			},
+			{
+				"creature": "aomGrePegasus",
+				"min": 2,
+				"max": 3
+			}
+		],
+		"specialty": {
+			"creature": "aomGreToxotes",
+			"bonuses": {
+				"aomGreGod": {
+					"type": "AOM_GRE_GOD_POSEIDON",
+					"val": 1,
+					"valueType": "BASE_NUMBER"
+				},
+				"aomGreGodN": {
+					"type": "AOM_GRE_GOD",
+					"val": 2,
+					"valueType": "BASE_NUMBER",
+					"hidden": true
+				},
+				"affinity_aomGrePig": {
+					"type": "SPECIFIC_SPELL_DAMAGE",
+					"subtype": "aomGrePig",
+					"val": 25
+				},
+				"affinity_aomGreQuake": {
+					"type": "SPECIFIC_SPELL_DAMAGE",
+					"subtype": "aomGreQuake",
+					"val": 25
+				}
+			}
+		}
+	},
+	"aomGreHades": {
+		"class": "aomGreHadesClass",
+		"female": false,
+		"special": false,
+		"texts": {
+			"name": "Hades",
+			"biography": "King of the underworld and elder brother of Zeus and Poseidon. He rules all the dead, and none who enter his realm come out again.",
+			"specialty": {
+				"name": "Lord of the Underworld",
+				"tooltip": "Lord of the Underworld",
+				"description": "20% of the health of fallen friendly humanoids rises as Shades of Hades.\n\n{Affinity}: Hades's god powers are stronger, see each spell."
+			}
+		},
+		"images": {
+			"large": "aom/gre/heroes/portrait/aomGreHades_large.png",
+			"small": "aom/gre/heroes/portrait/aomGreHades_small.png",
+			"specialtyLarge": "aom/gre/heroes/specialty/aomGreHades_large.png",
+			"specialtySmall": "aom/gre/heroes/specialty/aomGreHades_small.png"
+		},
+		"skills": [
+			{
+				"skill": "necromancy",
+				"level": "basic"
+			},
+			{
+				"skill": "wisdom",
+				"level": "basic"
+			}
+		],
+		"army": [
+			{
+				"creature": "aomGreHoplite",
+				"min": 10,
+				"max": 20
+			},
+			{
+				"creature": "aomGreToxotes",
+				"min": 4,
+				"max": 7
+			},
+			{
+				"creature": "aomGrePegasus",
+				"min": 2,
+				"max": 3
+			}
+		],
+		"specialty": {
+			"bonuses": {
+				"hades": {
+					"type": "COMBAT_EVENT_TRIGGER",
+					"subtype": "aomGreRise",
+					"val": 20,
+					"valueType": "BASE_NUMBER",
+					"addInfo": {
+						"hades": true
+					},
+					"icon": "aom/gre/abicons/specHades.png",
+					"description": "{Lord of the Underworld}\n${val}% of fallen humanoids\nrise as Shades"
+				},
+				"aomGreGod": {
+					"type": "AOM_GRE_GOD_HADES",
+					"val": 1,
+					"valueType": "BASE_NUMBER"
+				},
+				"aomGreGodN": {
+					"type": "AOM_GRE_GOD",
+					"val": 3,
+					"valueType": "BASE_NUMBER",
+					"hidden": true
+				},
+				"affinity_aomGreSentinel": {
+					"type": "SPECIFIC_SPELL_DAMAGE",
+					"subtype": "aomGreSentinel",
+					"val": 25
+				},
+				"affinity_aomGreRestore": {
+					"type": "SPECIFIC_SPELL_DAMAGE",
+					"subtype": "aomGreRestore",
+					"val": 25
+				},
+				"affinity_aomGrePig": {
+					"type": "SPECIFIC_SPELL_DAMAGE",
+					"subtype": "aomGrePig",
+					"val": 25
+				},
+				"affinity_aomGreQuake": {
+					"type": "SPECIFIC_SPELL_DAMAGE",
+					"subtype": "aomGreQuake",
+					"val": 25
+				}
+			}
+		},
+		"spellbook": [
+			"slow"
+		]
+	},
+	"aomGreAres": {
+		"class": "aomGreHadesClass",
+		"female": false,
+		"special": false,
+		"texts": {
+			"name": "Ares",
+			"biography": "The bloodthirsty, violent god of war. Plague and terror follow wherever he goes.",
+			"specialty": {
+				"name": "Favor: Kerberoi",
+				"tooltip": "Favor: Kerberoi",
+				"description": "Favor +1 per round; boons at:\n{2 points}: Kerberoi gain Divinity for 2 rounds.\n{3 points}: Ares' Valor: Kerberoi attack once more this round.\n{5 points}: Dread of Hades: all enemies -2 Morale for 2 rounds.\n\n{Affinity}: Hades's god powers are stronger, see each spell."
+			}
+		},
+		"images": {
+			"large": "aom/gre/heroes/portrait/aomGreAres_large.png",
+			"small": "aom/gre/heroes/portrait/aomGreAres_small.png",
+			"specialtyLarge": "aom/gre/heroes/specialty/aomGreAres_large.png",
+			"specialtySmall": "aom/gre/heroes/specialty/aomGreAres_small.png"
+		},
+		"skills": [
+			{
+				"skill": "offence",
+				"level": "basic"
+			},
+			{
+				"skill": "wisdom",
+				"level": "basic"
+			}
+		],
+		"army": [
+			{
+				"creature": "aomGreHoplite",
+				"min": 10,
+				"max": 20
+			},
+			{
+				"creature": "aomGreToxotes",
+				"min": 4,
+				"max": 7
+			},
+			{
+				"creature": "aomGrePegasus",
+				"min": 2,
+				"max": 3
+			}
+		],
+		"specialty": {
+			"bonuses": {
+				"favor": {
+					"type": "COMBAT_EVENT_TRIGGER",
+					"subtype": "aomGreFavor",
+					"val": 1,
+					"valueType": "BASE_NUMBER",
+					"addInfo": {
+						"creatures": [
+							"aomGreCerberus",
+							"aomGreCerberusFire",
+							"aomGreCerberusGate"
+						],
+						"patron": "ares",
+						"god": "hades"
+					},
+					"icon": "aom/gre/abicons/specFavor.png",
+					"description": "{Favor: Kerberoi}\nFavor +${val} a round; boons\nat 2, 3 and 5"
+				},
+				"aomGreGod": {
+					"type": "AOM_GRE_GOD_HADES",
+					"val": 1,
+					"valueType": "BASE_NUMBER"
+				},
+				"aomGreGodN": {
+					"type": "AOM_GRE_GOD",
+					"val": 3,
+					"valueType": "BASE_NUMBER",
+					"hidden": true
+				},
+				"affinity_aomGreSentinel": {
+					"type": "SPECIFIC_SPELL_DAMAGE",
+					"subtype": "aomGreSentinel",
+					"val": 25
+				},
+				"affinity_aomGreRestore": {
+					"type": "SPECIFIC_SPELL_DAMAGE",
+					"subtype": "aomGreRestore",
+					"val": 25
+				},
+				"affinity_aomGrePig": {
+					"type": "SPECIFIC_SPELL_DAMAGE",
+					"subtype": "aomGrePig",
+					"val": 25
+				},
+				"affinity_aomGreQuake": {
+					"type": "SPECIFIC_SPELL_DAMAGE",
+					"subtype": "aomGreQuake",
+					"val": 25
+				}
+			}
+		},
+		"spellbook": [
+			"bloodlust"
+		]
+	},
+	"aomGreApollo": {
+		"class": "aomGreHadesClass",
+		"female": false,
+		"special": false,
+		"texts": {
+			"name": "Apollo",
+			"biography": "God of light, music and prophecy, and an archer without equal. The oracle of Delphi speaks with his voice.",
+			"specialty": {
+				"name": "Precision Master",
+				"tooltip": "Precision Master",
+				"description": "Precision grows with hero level, more so on lower-level creatures.\n\n{Affinity}: Hades's god powers are stronger, see each spell."
+			}
+		},
+		"images": {
+			"large": "aom/gre/heroes/portrait/aomGreApollo_large.png",
+			"small": "aom/gre/heroes/portrait/aomGreApollo_small.png",
+			"specialtyLarge": "aom/gre/heroes/specialty/aomGreApollo_large.png",
+			"specialtySmall": "aom/gre/heroes/specialty/aomGreApollo_small.png"
+		},
+		"skills": [
+			{
+				"skill": "archery",
+				"level": "basic"
+			},
+			{
+				"skill": "wisdom",
+				"level": "basic"
+			}
+		],
+		"army": [
+			{
+				"creature": "aomGreHoplite",
+				"min": 10,
+				"max": 20
+			},
+			{
+				"creature": "aomGreToxotes",
+				"min": 4,
+				"max": 7
+			},
+			{
+				"creature": "aomGrePegasus",
+				"min": 2,
+				"max": 3
+			}
+		],
+		"specialty": {
+			"spellScalingPercentage": "precision",
+			"bonuses": {
+				"aomGreGod": {
+					"type": "AOM_GRE_GOD_HADES",
+					"val": 1,
+					"valueType": "BASE_NUMBER"
+				},
+				"aomGreGodN": {
+					"type": "AOM_GRE_GOD",
+					"val": 3,
+					"valueType": "BASE_NUMBER",
+					"hidden": true
+				},
+				"affinity_aomGreSentinel": {
+					"type": "SPECIFIC_SPELL_DAMAGE",
+					"subtype": "aomGreSentinel",
+					"val": 25
+				},
+				"affinity_aomGreRestore": {
+					"type": "SPECIFIC_SPELL_DAMAGE",
+					"subtype": "aomGreRestore",
+					"val": 25
+				},
+				"affinity_aomGrePig": {
+					"type": "SPECIFIC_SPELL_DAMAGE",
+					"subtype": "aomGrePig",
+					"val": 25
+				},
+				"affinity_aomGreQuake": {
+					"type": "SPECIFIC_SPELL_DAMAGE",
+					"subtype": "aomGreQuake",
+					"val": 25
+				}
+			}
+		},
+		"spellbook": [
+			"precision"
+		]
+	},
+	"aomGreArtemis": {
+		"class": "aomGreHadesClass",
+		"female": true,
+		"special": false,
+		"texts": {
+			"name": "Artemis",
+			"biography": "Goddess of the hunt and twin sister of Apollo. She hunts the moonlit forests and never misses.",
+			"specialty": {
+				"name": "Favor: Toxotai",
+				"tooltip": "Favor: Toxotai",
+				"description": "Favor +1 per round; boons at:\n{2 points}: Toxotai gain Divinity for 2 rounds.\n{3 points}: Moon Arrows: Toxotai +30% ranged damage for 2 rounds.\n{5 points}: Dread of Hades: all enemies -2 Morale for 2 rounds.\n\n{Affinity}: Hades's god powers are stronger, see each spell."
+			}
+		},
+		"images": {
+			"large": "aom/gre/heroes/portrait/aomGreArtemis_large.png",
+			"small": "aom/gre/heroes/portrait/aomGreArtemis_small.png",
+			"specialtyLarge": "aom/gre/heroes/specialty/aomGreArtemis_large.png",
+			"specialtySmall": "aom/gre/heroes/specialty/aomGreArtemis_small.png"
+		},
+		"skills": [
+			{
+				"skill": "archery",
+				"level": "basic"
+			},
+			{
+				"skill": "wisdom",
+				"level": "basic"
+			}
+		],
+		"army": [
+			{
+				"creature": "aomGreHoplite",
+				"min": 10,
+				"max": 20
+			},
+			{
+				"creature": "aomGreToxotes",
+				"min": 4,
+				"max": 7
+			},
+			{
+				"creature": "aomGrePegasus",
+				"min": 2,
+				"max": 3
+			}
+		],
+		"specialty": {
+			"bonuses": {
+				"favor": {
+					"type": "COMBAT_EVENT_TRIGGER",
+					"subtype": "aomGreFavor",
+					"val": 1,
+					"valueType": "BASE_NUMBER",
+					"addInfo": {
+						"creatures": [
+							"aomGreToxotes",
+							"aomGreToxotesBolt",
+							"aomGreToxotesScout"
+						],
+						"patron": "artemis",
+						"god": "hades"
+					},
+					"icon": "aom/gre/abicons/specFavor.png",
+					"description": "{Favor: Toxotai}\nFavor +${val} a round; boons\nat 2, 3 and 5"
+				},
+				"aomGreGod": {
+					"type": "AOM_GRE_GOD_HADES",
+					"val": 1,
+					"valueType": "BASE_NUMBER"
+				},
+				"aomGreGodN": {
+					"type": "AOM_GRE_GOD",
+					"val": 3,
+					"valueType": "BASE_NUMBER",
+					"hidden": true
+				},
+				"affinity_aomGreSentinel": {
+					"type": "SPECIFIC_SPELL_DAMAGE",
+					"subtype": "aomGreSentinel",
+					"val": 25
+				},
+				"affinity_aomGreRestore": {
+					"type": "SPECIFIC_SPELL_DAMAGE",
+					"subtype": "aomGreRestore",
+					"val": 25
+				},
+				"affinity_aomGrePig": {
+					"type": "SPECIFIC_SPELL_DAMAGE",
+					"subtype": "aomGrePig",
+					"val": 25
+				},
+				"affinity_aomGreQuake": {
+					"type": "SPECIFIC_SPELL_DAMAGE",
+					"subtype": "aomGreQuake",
+					"val": 25
+				}
+			}
+		},
+		"spellbook": [
+			"magicArrow"
+		]
+	},
+	"aomGreTiresias": {
+		"class": "aomGreHadesClass",
+		"female": false,
+		"special": false,
+		"texts": {
+			"name": "Tiresias",
+			"biography": "The blind seer of Thebes, who kept his gift of prophecy even in the underworld. Odysseus went down there to ask him the way.",
+			"specialty": {
+				"name": "Mysticism",
+				"tooltip": "Secondary skill bonus: Mysticism",
+				"description": "Receives a 5% per level bonus to Mysticism skill percentage.\n\n{Affinity}: Hades's god powers are stronger, see each spell."
+			}
+		},
+		"images": {
+			"large": "aom/gre/heroes/portrait/aomGreTiresias_large.png",
+			"small": "aom/gre/heroes/portrait/aomGreTiresias_small.png",
+			"specialtyLarge": "aom/gre/heroes/specialty/aomGreTiresias_large.png",
+			"specialtySmall": "aom/gre/heroes/specialty/aomGreTiresias_small.png"
+		},
+		"skills": [
+			{
+				"skill": "mysticism",
+				"level": "basic"
+			},
+			{
+				"skill": "wisdom",
+				"level": "basic"
+			}
+		],
+		"army": [
+			{
+				"creature": "aomGreHoplite",
+				"min": 10,
+				"max": 20
+			},
+			{
+				"creature": "aomGreToxotes",
+				"min": 4,
+				"max": 7
+			},
+			{
+				"creature": "aomGrePegasus",
+				"min": 2,
+				"max": 3
+			}
+		],
+		"specialty": {
+			"secondary": "mysticism",
+			"bonuses": {
+				"aomGreGod": {
+					"type": "AOM_GRE_GOD_HADES",
+					"val": 1,
+					"valueType": "BASE_NUMBER"
+				},
+				"aomGreGodN": {
+					"type": "AOM_GRE_GOD",
+					"val": 3,
+					"valueType": "BASE_NUMBER",
+					"hidden": true
+				},
+				"affinity_aomGreSentinel": {
+					"type": "SPECIFIC_SPELL_DAMAGE",
+					"subtype": "aomGreSentinel",
+					"val": 25
+				},
+				"affinity_aomGreRestore": {
+					"type": "SPECIFIC_SPELL_DAMAGE",
+					"subtype": "aomGreRestore",
+					"val": 25
+				},
+				"affinity_aomGrePig": {
+					"type": "SPECIFIC_SPELL_DAMAGE",
+					"subtype": "aomGrePig",
+					"val": 25
+				},
+				"affinity_aomGreQuake": {
+					"type": "SPECIFIC_SPELL_DAMAGE",
+					"subtype": "aomGreQuake",
+					"val": 25
+				}
+			}
+		},
+		"spellbook": [
+			"dispel"
+		]
+	},
+	"aomGreMedea": {
+		"class": "aomGreHadesClass",
+		"female": true,
+		"special": false,
+		"texts": {
+			"name": "Medea",
+			"biography": "Princess and witch of Colchis, whose potions won Jason the Golden Fleece. Those who betray her come to a bad end.",
+			"specialty": {
+				"name": "Weakness Master",
+				"tooltip": "Weakness Master",
+				"description": "Weakness grows with hero level, more so on lower-level creatures.\n\n{Affinity}: Hades's god powers are stronger, see each spell."
+			}
+		},
+		"images": {
+			"large": "aom/gre/heroes/portrait/aomGreMedea_large.png",
+			"small": "aom/gre/heroes/portrait/aomGreMedea_small.png",
+			"specialtyLarge": "aom/gre/heroes/specialty/aomGreMedea_large.png",
+			"specialtySmall": "aom/gre/heroes/specialty/aomGreMedea_small.png"
+		},
+		"skills": [
+			{
+				"skill": "sorcery",
+				"level": "basic"
+			},
+			{
+				"skill": "wisdom",
+				"level": "basic"
+			}
+		],
+		"army": [
+			{
+				"creature": "aomGreHoplite",
+				"min": 10,
+				"max": 20
+			},
+			{
+				"creature": "aomGreToxotes",
+				"min": 4,
+				"max": 7
+			},
+			{
+				"creature": "aomGrePegasus",
+				"min": 2,
+				"max": 3
+			}
+		],
+		"specialty": {
+			"spellScalingPercentage": "weakness",
+			"bonuses": {
+				"aomGreGod": {
+					"type": "AOM_GRE_GOD_HADES",
+					"val": 1,
+					"valueType": "BASE_NUMBER"
+				},
+				"aomGreGodN": {
+					"type": "AOM_GRE_GOD",
+					"val": 3,
+					"valueType": "BASE_NUMBER",
+					"hidden": true
+				},
+				"affinity_aomGreSentinel": {
+					"type": "SPECIFIC_SPELL_DAMAGE",
+					"subtype": "aomGreSentinel",
+					"val": 25
+				},
+				"affinity_aomGreRestore": {
+					"type": "SPECIFIC_SPELL_DAMAGE",
+					"subtype": "aomGreRestore",
+					"val": 25
+				},
+				"affinity_aomGrePig": {
+					"type": "SPECIFIC_SPELL_DAMAGE",
+					"subtype": "aomGrePig",
+					"val": 25
+				},
+				"affinity_aomGreQuake": {
+					"type": "SPECIFIC_SPELL_DAMAGE",
+					"subtype": "aomGreQuake",
+					"val": 25
+				}
+			}
+		},
+		"spellbook": [
+			"weakness"
+		]
+	},
+	"aomGreEurydice": {
+		"class": "aomGreHadesClass",
+		"female": true,
+		"special": false,
+		"texts": {
+			"name": "Eurydice",
+			"biography": "Wife of Orpheus, who died of a snakebite and went down to the underworld. Her husband's lyre almost brought her back.",
+			"specialty": {
+				"name": "Sirens",
+				"tooltip": "Creature bonus: Sirens",
+				"description": "Increases the Attack and Defense of Sirens and their upgrades by 20% for every 5 levels, and their Speed by 1.\n\n{Affinity}: Hades's god powers are stronger, see each spell."
+			}
+		},
+		"images": {
+			"large": "aom/gre/heroes/portrait/aomGreEurydice_large.png",
+			"small": "aom/gre/heroes/portrait/aomGreEurydice_small.png",
+			"specialtyLarge": "aom/gre/heroes/specialty/aomGreEurydice_large.png",
+			"specialtySmall": "aom/gre/heroes/specialty/aomGreEurydice_small.png"
+		},
+		"skills": [
+			{
+				"skill": "wisdom",
+				"level": "basic"
+			},
+			{
+				"skill": "mysticism",
+				"level": "basic"
+			}
+		],
+		"army": [
+			{
+				"creature": "aomGreHoplite",
+				"min": 10,
+				"max": 20
+			},
+			{
+				"creature": "aomGreToxotes",
+				"min": 4,
+				"max": 7
+			},
+			{
+				"creature": "aomGrePegasus",
+				"min": 2,
+				"max": 3
+			}
+		],
+		"specialty": {
+			"creature": "aomGreSiren",
+			"bonuses": {
+				"aomGreGod": {
+					"type": "AOM_GRE_GOD_HADES",
+					"val": 1,
+					"valueType": "BASE_NUMBER"
+				},
+				"aomGreGodN": {
+					"type": "AOM_GRE_GOD",
+					"val": 3,
+					"valueType": "BASE_NUMBER",
+					"hidden": true
+				},
+				"affinity_aomGreSentinel": {
+					"type": "SPECIFIC_SPELL_DAMAGE",
+					"subtype": "aomGreSentinel",
+					"val": 25
+				},
+				"affinity_aomGreRestore": {
+					"type": "SPECIFIC_SPELL_DAMAGE",
+					"subtype": "aomGreRestore",
+					"val": 25
+				},
+				"affinity_aomGrePig": {
+					"type": "SPECIFIC_SPELL_DAMAGE",
+					"subtype": "aomGrePig",
+					"val": 25
+				},
+				"affinity_aomGreQuake": {
+					"type": "SPECIFIC_SPELL_DAMAGE",
+					"subtype": "aomGreQuake",
+					"val": 25
+				}
+			}
+		},
+		"spellbook": [
+			"shield"
+		]
+	},
+	"aomGreDemeter": {
+		"class": "aomGreDemeterClass",
+		"female": true,
+		"special": false,
+		"texts": {
+			"name": "Demeter",
+			"biography": "Goddess of farming and the harvest. When Hades took her daughter, her grief brought the first winter to the earth.",
+			"specialty": {
+				"name": "Harvest Goddess",
+				"tooltip": "Harvest Goddess",
+				"description": "At the start of each round the army heals 5% of its maximum health, raising fallen troops.\n\n{Affinity}: Demeter's god powers are stronger, see each spell."
+			}
+		},
+		"images": {
+			"large": "aom/gre/heroes/portrait/aomGreDemeter_large.png",
+			"small": "aom/gre/heroes/portrait/aomGreDemeter_small.png",
+			"specialtyLarge": "aom/gre/heroes/specialty/aomGreDemeter_large.png",
+			"specialtySmall": "aom/gre/heroes/specialty/aomGreDemeter_small.png"
+		},
+		"skills": [
+			{
+				"skill": "estates",
+				"level": "basic"
+			},
+			{
+				"skill": "wisdom",
+				"level": "basic"
+			}
+		],
+		"army": [
+			{
+				"creature": "aomGreHoplite",
+				"min": 10,
+				"max": 20
+			},
+			{
+				"creature": "aomGreToxotes",
+				"min": 4,
+				"max": 7
+			},
+			{
+				"creature": "firstAidTent",
+				"min": 1,
+				"max": 1
+			}
+		],
+		"specialty": {
+			"bonuses": {
+				"harvest": {
+					"type": "COMBAT_EVENT_TRIGGER",
+					"subtype": "aomGreHarvest",
+					"val": 5,
+					"valueType": "BASE_NUMBER",
+					"icon": "aom/gre/abicons/specHarvest.png",
+					"description": "{Harvest Goddess}\nEach round the army heals\n${val}% health, revives dead"
+				},
+				"aomGreGod": {
+					"type": "AOM_GRE_GOD_DEMETER",
+					"val": 1,
+					"valueType": "BASE_NUMBER"
+				},
+				"aomGreGodN": {
+					"type": "AOM_GRE_GOD",
+					"val": 4,
+					"valueType": "BASE_NUMBER",
+					"hidden": true
+				},
+				"affinity_aomGreWither": {
+					"type": "SPECIFIC_SPELL_DAMAGE",
+					"subtype": "aomGreWither",
+					"val": 25
+				},
+				"affinity_aomGrePig": {
+					"type": "SPECIFIC_SPELL_DAMAGE",
+					"subtype": "aomGrePig",
+					"val": 25
+				},
+				"affinity_aomGreHearth": {
+					"type": "SPECIFIC_SPELL_DAMAGE",
+					"subtype": "aomGreHearth",
+					"val": 25
+				},
+				"affinity_aomGreStorm": {
+					"type": "SPECIFIC_SPELL_DAMAGE",
+					"subtype": "aomGreStorm",
+					"val": 25
+				},
+				"affinity_aomGreInvasion": {
+					"type": "SPECIFIC_SPELL_DAMAGE",
+					"subtype": "aomGreInvasion",
+					"val": 25
+				}
+			}
+		},
+		"spellbook": [
+			"cure"
+		]
+	},
+	"aomGrePan": {
+		"class": "aomGreDemeterClass",
+		"female": false,
+		"special": false,
+		"texts": {
+			"name": "Pan",
+			"biography": "The goat-footed god of the wilds, who roams with his pipes. One shout from him can throw a whole army into panic.",
+			"specialty": {
+				"name": "Favor: Hamadryads",
+				"tooltip": "Favor: Hamadryads",
+				"description": "Favor +1 per round; boons at:\n{2 points}: Hamadryads gain Divinity for 2 rounds.\n{3 points}: Wild Renewal: Hamadryads heal 30% of their health.\n{5 points}: Plenty: all living troops heal 30% of their health.\n\n{Affinity}: Demeter's god powers are stronger, see each spell."
+			}
+		},
+		"images": {
+			"large": "aom/gre/heroes/portrait/aomGrePan_large.png",
+			"small": "aom/gre/heroes/portrait/aomGrePan_small.png",
+			"specialtyLarge": "aom/gre/heroes/specialty/aomGrePan_large.png",
+			"specialtySmall": "aom/gre/heroes/specialty/aomGrePan_small.png"
+		},
+		"skills": [
+			{
+				"skill": "pathfinding",
+				"level": "basic"
+			},
+			{
+				"skill": "wisdom",
+				"level": "basic"
+			}
+		],
+		"army": [
+			{
+				"creature": "aomGreHoplite",
+				"min": 10,
+				"max": 20
+			},
+			{
+				"creature": "aomGreToxotes",
+				"min": 4,
+				"max": 7
+			},
+			{
+				"creature": "aomGrePegasus",
+				"min": 2,
+				"max": 3
+			}
+		],
+		"specialty": {
+			"bonuses": {
+				"favor": {
+					"type": "COMBAT_EVENT_TRIGGER",
+					"subtype": "aomGreFavor",
+					"val": 1,
+					"valueType": "BASE_NUMBER",
+					"addInfo": {
+						"creatures": [
+							"aomGreDryad",
+							"aomGreDryadOak",
+							"aomGreDryadLaurel"
+						],
+						"patron": "pan",
+						"god": "demeter"
+					},
+					"icon": "aom/gre/abicons/specFavor.png",
+					"description": "{Favor: Hamadryads}\nFavor +${val} a round; boons\nat 2, 3 and 5"
+				},
+				"aomGreGod": {
+					"type": "AOM_GRE_GOD_DEMETER",
+					"val": 1,
+					"valueType": "BASE_NUMBER"
+				},
+				"aomGreGodN": {
+					"type": "AOM_GRE_GOD",
+					"val": 4,
+					"valueType": "BASE_NUMBER",
+					"hidden": true
+				},
+				"affinity_aomGreWither": {
+					"type": "SPECIFIC_SPELL_DAMAGE",
+					"subtype": "aomGreWither",
+					"val": 25
+				},
+				"affinity_aomGrePig": {
+					"type": "SPECIFIC_SPELL_DAMAGE",
+					"subtype": "aomGrePig",
+					"val": 25
+				},
+				"affinity_aomGreHearth": {
+					"type": "SPECIFIC_SPELL_DAMAGE",
+					"subtype": "aomGreHearth",
+					"val": 25
+				},
+				"affinity_aomGreStorm": {
+					"type": "SPECIFIC_SPELL_DAMAGE",
+					"subtype": "aomGreStorm",
+					"val": 25
+				},
+				"affinity_aomGreInvasion": {
+					"type": "SPECIFIC_SPELL_DAMAGE",
+					"subtype": "aomGreInvasion",
+					"val": 25
+				}
+			}
+		},
+		"spellbook": [
+			"forgetfulness"
+		]
+	},
+	"aomGreHestia": {
+		"class": "aomGreDemeterClass",
+		"female": true,
+		"special": false,
+		"texts": {
+			"name": "Hestia",
+			"biography": "Goddess of the hearth, who guards the fire of every home. Whoever remembers her on campaign remembers the way home.",
+			"specialty": {
+				"name": "First Aid",
+				"tooltip": "Secondary skill bonus: First Aid",
+				"description": "Receives a 5% per level bonus to First Aid skill percentage.\n\n{Affinity}: Demeter's god powers are stronger, see each spell."
+			}
+		},
+		"images": {
+			"large": "aom/gre/heroes/portrait/aomGreHestia_large.png",
+			"small": "aom/gre/heroes/portrait/aomGreHestia_small.png",
+			"specialtyLarge": "aom/gre/heroes/specialty/aomGreHestia_large.png",
+			"specialtySmall": "aom/gre/heroes/specialty/aomGreHestia_small.png"
+		},
+		"skills": [
+			{
+				"skill": "firstAid",
+				"level": "basic"
+			},
+			{
+				"skill": "wisdom",
+				"level": "basic"
+			}
+		],
+		"army": [
+			{
+				"creature": "aomGreHoplite",
+				"min": 10,
+				"max": 20
+			},
+			{
+				"creature": "aomGreToxotes",
+				"min": 4,
+				"max": 7
+			},
+			{
+				"creature": "firstAidTent",
+				"min": 1,
+				"max": 1
+			}
+		],
+		"specialty": {
+			"secondary": "firstAid",
+			"bonuses": {
+				"aomGreGod": {
+					"type": "AOM_GRE_GOD_DEMETER",
+					"val": 1,
+					"valueType": "BASE_NUMBER"
+				},
+				"aomGreGodN": {
+					"type": "AOM_GRE_GOD",
+					"val": 4,
+					"valueType": "BASE_NUMBER",
+					"hidden": true
+				},
+				"affinity_aomGreWither": {
+					"type": "SPECIFIC_SPELL_DAMAGE",
+					"subtype": "aomGreWither",
+					"val": 25
+				},
+				"affinity_aomGrePig": {
+					"type": "SPECIFIC_SPELL_DAMAGE",
+					"subtype": "aomGrePig",
+					"val": 25
+				},
+				"affinity_aomGreHearth": {
+					"type": "SPECIFIC_SPELL_DAMAGE",
+					"subtype": "aomGreHearth",
+					"val": 25
+				},
+				"affinity_aomGreStorm": {
+					"type": "SPECIFIC_SPELL_DAMAGE",
+					"subtype": "aomGreStorm",
+					"val": 25
+				},
+				"affinity_aomGreInvasion": {
+					"type": "SPECIFIC_SPELL_DAMAGE",
+					"subtype": "aomGreInvasion",
+					"val": 25
+				}
+			}
+		},
+		"spellbook": [
+			"protectFire"
+		]
+	},
+	"aomGrePersephone": {
+		"class": "aomGreDemeterClass",
+		"female": true,
+		"special": false,
+		"texts": {
+			"name": "Persephone",
+			"biography": "Daughter of Demeter and queen of the underworld. Each year she spends some months below, and then it is winter on earth.",
+			"specialty": {
+				"name": "Death Ripple Master",
+				"tooltip": "Death Ripple Master",
+				"description": "Death Ripple grows with hero level, more so on lower-level creatures.\n\n{Affinity}: Demeter's god powers are stronger, see each spell."
+			}
+		},
+		"images": {
+			"large": "aom/gre/heroes/portrait/aomGrePersephone_large.png",
+			"small": "aom/gre/heroes/portrait/aomGrePersephone_small.png",
+			"specialtyLarge": "aom/gre/heroes/specialty/aomGrePersephone_large.png",
+			"specialtySmall": "aom/gre/heroes/specialty/aomGrePersephone_small.png"
+		},
+		"skills": [
+			{
+				"skill": "necromancy",
+				"level": "basic"
+			},
+			{
+				"skill": "wisdom",
+				"level": "basic"
+			}
+		],
+		"army": [
+			{
+				"creature": "aomGreHoplite",
+				"min": 10,
+				"max": 20
+			},
+			{
+				"creature": "aomGreToxotes",
+				"min": 4,
+				"max": 7
+			},
+			{
+				"creature": "aomGrePegasus",
+				"min": 2,
+				"max": 3
+			}
+		],
+		"specialty": {
+			"spellScalingPercentage": "deathRipple",
+			"bonuses": {
+				"aomGreGod": {
+					"type": "AOM_GRE_GOD_DEMETER",
+					"val": 1,
+					"valueType": "BASE_NUMBER"
+				},
+				"aomGreGodN": {
+					"type": "AOM_GRE_GOD",
+					"val": 4,
+					"valueType": "BASE_NUMBER",
+					"hidden": true
+				},
+				"affinity_aomGreWither": {
+					"type": "SPECIFIC_SPELL_DAMAGE",
+					"subtype": "aomGreWither",
+					"val": 25
+				},
+				"affinity_aomGrePig": {
+					"type": "SPECIFIC_SPELL_DAMAGE",
+					"subtype": "aomGrePig",
+					"val": 25
+				},
+				"affinity_aomGreHearth": {
+					"type": "SPECIFIC_SPELL_DAMAGE",
+					"subtype": "aomGreHearth",
+					"val": 25
+				},
+				"affinity_aomGreStorm": {
+					"type": "SPECIFIC_SPELL_DAMAGE",
+					"subtype": "aomGreStorm",
+					"val": 25
+				},
+				"affinity_aomGreInvasion": {
+					"type": "SPECIFIC_SPELL_DAMAGE",
+					"subtype": "aomGreInvasion",
+					"val": 25
+				}
+			}
+		},
+		"spellbook": [
+			"deathRipple"
+		]
+	},
+	"aomGreTriptolemus": {
+		"class": "aomGreDemeterClass",
+		"female": false,
+		"special": false,
+		"texts": {
+			"name": "Triptolemus",
+			"biography": "The hero whom Demeter herself taught to farm. From his dragon chariot he sowed wheat across all of Greece.",
+			"specialty": {
+				"name": "+350 Gold",
+				"tooltip": "Resource bonus: +350 gold per day",
+				"description": "Provides the kingdom with an extra 350 gold per day.\n\n{Affinity}: Demeter's god powers are stronger, see each spell."
+			}
+		},
+		"images": {
+			"large": "aom/gre/heroes/portrait/aomGreTriptolemus_large.png",
+			"small": "aom/gre/heroes/portrait/aomGreTriptolemus_small.png",
+			"specialtyLarge": "aom/gre/heroes/specialty/aomGreTriptolemus_large.png",
+			"specialtySmall": "aom/gre/heroes/specialty/aomGreTriptolemus_small.png"
+		},
+		"skills": [
+			{
+				"skill": "estates",
+				"level": "basic"
+			},
+			{
+				"skill": "wisdom",
+				"level": "basic"
+			}
+		],
+		"army": [
+			{
+				"creature": "aomGreHoplite",
+				"min": 10,
+				"max": 20
+			},
+			{
+				"creature": "aomGreToxotes",
+				"min": 4,
+				"max": 7
+			},
+			{
+				"creature": "aomGrePegasus",
+				"min": 2,
+				"max": 3
+			}
+		],
+		"specialty": {
+			"bonuses": {
+				"gold": {
+					"type": "GENERATE_RESOURCE",
+					"subtype": "gold",
+					"val": 350,
+					"valueType": "BASE_NUMBER"
+				},
+				"aomGreGod": {
+					"type": "AOM_GRE_GOD_DEMETER",
+					"val": 1,
+					"valueType": "BASE_NUMBER"
+				},
+				"aomGreGodN": {
+					"type": "AOM_GRE_GOD",
+					"val": 4,
+					"valueType": "BASE_NUMBER",
+					"hidden": true
+				},
+				"affinity_aomGreWither": {
+					"type": "SPECIFIC_SPELL_DAMAGE",
+					"subtype": "aomGreWither",
+					"val": 25
+				},
+				"affinity_aomGrePig": {
+					"type": "SPECIFIC_SPELL_DAMAGE",
+					"subtype": "aomGrePig",
+					"val": 25
+				},
+				"affinity_aomGreHearth": {
+					"type": "SPECIFIC_SPELL_DAMAGE",
+					"subtype": "aomGreHearth",
+					"val": 25
+				},
+				"affinity_aomGreStorm": {
+					"type": "SPECIFIC_SPELL_DAMAGE",
+					"subtype": "aomGreStorm",
+					"val": 25
+				},
+				"affinity_aomGreInvasion": {
+					"type": "SPECIFIC_SPELL_DAMAGE",
+					"subtype": "aomGreInvasion",
+					"val": 25
+				}
+			}
+		},
+		"spellbook": [
+			"bless"
+		]
+	},
+	"aomGrePenelope": {
+		"class": "aomGreDemeterClass",
+		"female": true,
+		"special": false,
+		"texts": {
+			"name": "Penelope",
+			"biography": "Wife of Odysseus, who wove by day and unpicked by night, holding off a hundred suitors with a shroud that was never finished.",
+			"specialty": {
+				"name": "Hamadryads",
+				"tooltip": "Creature bonus: Hamadryads",
+				"description": "Increases the Attack and Defense of Hamadryads and their upgrades by 20% for every 4 levels, and their Speed by 1.\n\n{Affinity}: Demeter's god powers are stronger, see each spell."
+			}
+		},
+		"images": {
+			"large": "aom/gre/heroes/portrait/aomGrePenelope_large.png",
+			"small": "aom/gre/heroes/portrait/aomGrePenelope_small.png",
+			"specialtyLarge": "aom/gre/heroes/specialty/aomGrePenelope_large.png",
+			"specialtySmall": "aom/gre/heroes/specialty/aomGrePenelope_small.png"
+		},
+		"skills": [
+			{
+				"skill": "wisdom",
+				"level": "basic"
+			},
+			{
+				"skill": "leadership",
+				"level": "basic"
+			}
+		],
+		"army": [
+			{
+				"creature": "aomGreHoplite",
+				"min": 10,
+				"max": 20
+			},
+			{
+				"creature": "aomGreToxotes",
+				"min": 4,
+				"max": 7
+			},
+			{
+				"creature": "aomGrePegasus",
+				"min": 2,
+				"max": 3
+			}
+		],
+		"specialty": {
+			"creature": "aomGreDryad",
+			"bonuses": {
+				"aomGreGod": {
+					"type": "AOM_GRE_GOD_DEMETER",
+					"val": 1,
+					"valueType": "BASE_NUMBER"
+				},
+				"aomGreGodN": {
+					"type": "AOM_GRE_GOD",
+					"val": 4,
+					"valueType": "BASE_NUMBER",
+					"hidden": true
+				},
+				"affinity_aomGreWither": {
+					"type": "SPECIFIC_SPELL_DAMAGE",
+					"subtype": "aomGreWither",
+					"val": 25
+				},
+				"affinity_aomGrePig": {
+					"type": "SPECIFIC_SPELL_DAMAGE",
+					"subtype": "aomGrePig",
+					"val": 25
+				},
+				"affinity_aomGreHearth": {
+					"type": "SPECIFIC_SPELL_DAMAGE",
+					"subtype": "aomGreHearth",
+					"val": 25
+				},
+				"affinity_aomGreStorm": {
+					"type": "SPECIFIC_SPELL_DAMAGE",
+					"subtype": "aomGreStorm",
+					"val": 25
+				},
+				"affinity_aomGreInvasion": {
+					"type": "SPECIFIC_SPELL_DAMAGE",
+					"subtype": "aomGreInvasion",
+					"val": 25
+				}
+			}
+		},
+		"spellbook": [
+			"shield"
+		]
+	},
+	"aomGreAriadne": {
+		"class": "aomGreDemeterClass",
+		"female": true,
+		"special": false,
+		"texts": {
+			"name": "Ariadne",
+			"biography": "Princess of Crete, who gave Theseus the thread that led him out of the labyrinth of Minos.",
+			"specialty": {
+				"name": "Scouting",
+				"tooltip": "Special bonus: scouting radius grows with level",
+				"description": "Scouting radius grows with level: +1 at level 2, +2 at level 8, +3 at level 14, then +1 about every 6-7 levels.\n\n{Affinity}: Demeter's god powers are stronger, see each spell."
+			}
+		},
+		"images": {
+			"large": "aom/gre/heroes/portrait/aomGreAriadne_large.png",
+			"small": "aom/gre/heroes/portrait/aomGreAriadne_small.png",
+			"specialtyLarge": "aom/gre/heroes/specialty/aomGreAriadne_large.png",
+			"specialtySmall": "aom/gre/heroes/specialty/aomGreAriadne_small.png"
+		},
+		"skills": [
+			{
+				"skill": "scouting",
+				"level": "basic"
+			},
+			{
+				"skill": "wisdom",
+				"level": "basic"
+			}
+		],
+		"army": [
+			{
+				"creature": "aomGreHoplite",
+				"min": 10,
+				"max": 20
+			},
+			{
+				"creature": "aomGreToxotes",
+				"min": 4,
+				"max": 7
+			},
+			{
+				"creature": "aomGrePegasus",
+				"min": 2,
+				"max": 3
+			}
+		],
+		"specialty": {
+			"bonuses": {
+				"aomGreGod": {
+					"type": "AOM_GRE_GOD_DEMETER",
+					"val": 1,
+					"valueType": "BASE_NUMBER"
+				},
+				"aomGreGodN": {
+					"type": "AOM_GRE_GOD",
+					"val": 4,
+					"valueType": "BASE_NUMBER",
+					"hidden": true
+				},
+				"affinity_aomGreWither": {
+					"type": "SPECIFIC_SPELL_DAMAGE",
+					"subtype": "aomGreWither",
+					"val": 25
+				},
+				"affinity_aomGrePig": {
+					"type": "SPECIFIC_SPELL_DAMAGE",
+					"subtype": "aomGrePig",
+					"val": 25
+				},
+				"affinity_aomGreHearth": {
+					"type": "SPECIFIC_SPELL_DAMAGE",
+					"subtype": "aomGreHearth",
+					"val": 25
+				},
+				"affinity_aomGreStorm": {
+					"type": "SPECIFIC_SPELL_DAMAGE",
+					"subtype": "aomGreStorm",
+					"val": 25
+				},
+				"affinity_aomGreInvasion": {
+					"type": "SPECIFIC_SPELL_DAMAGE",
+					"subtype": "aomGreInvasion",
+					"val": 25
+				},
+				"sight": {
+					"type": "SIGHT_RADIUS",
+					"valueType": "BASE_NUMBER",
+					"val": 0,
+					"updater": {
+						"type": "GROWS_WITH_LEVEL",
+						"valPer20": 6,
+						"stepSize": 2
+					}
+				}
+			}
+		},
+		"spellbook": [
+			"haste"
+		]
+	}
+}

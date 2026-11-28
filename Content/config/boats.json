@@ -1,0 +1,32 @@
+{
+	"core:boat": {
+		"types": {
+			"boatAomGreek": {
+				"actualAnimation": "aom/gre/boat/aomGreBoat.def",
+				"overlayAnimation": "ABM01_.def",
+				"flagAnimations": [
+					"aom/gre/boat/aomGreBoatFL",
+					"aom/gre/boat/aomGreBoatFG",
+					"aom/gre/boat/aomGreBoatFR",
+					"aom/gre/boat/aomGreBoatFD",
+					"aom/gre/boat/aomGreBoatFB",
+					"aom/gre/boat/aomGreBoatFP",
+					"aom/gre/boat/aomGreBoatFW",
+					"aom/gre/boat/aomGreBoatFK"
+				],
+				"templates": {
+					"default": {
+						"animation": "aom/gre/boat/aomGreBoatMap",
+						"mask": [
+							"VVV",
+							"VAV"
+						],
+						"allowedTerrains": [
+							"water"
+						]
+					}
+				}
+			}
+		}
+	}
+}

@@ -1,0 +1,435 @@
+{
+	"aomGreTrophyHorn": {
+		"type": [
+			"HERO"
+		],
+		"class": "SPECIAL",
+		"slot": "MISC",
+		"value": 3000,
+		"text": {
+			"name": "Minotaur's Horn",
+			"description": "{Minotaur's Horn}\n\nA trophy of the trial of Theseus, with no power of its own. Offer it at the Hero Shrine of a Greek town (the artifact is taken) and the kingdom gains for good: Greek troops +1 Attack.\nWith all four trophies offered the Trials of the Heroes are complete: +1 weekly growth for level 5-7 dwellings in every Greek town, and Greek-class heroes learn {Epic of Heroes}.",
+			"event": "From the huge body at the heart of the labyrinth you wrench a horn. Its root is still bloody, its tip polished by all the intruders it has gored."
+		},
+		"graphics": {
+			"image": "aom/gre/artifacts/backpack/aomGreTrophyHorn.png",
+			"scenarioBonus": "aom/gre/artifacts/bonus/aomGreTrophyHorn.png",
+			"map": "aom/gre/artifacts/map/aomGreTrophyHorn.json"
+		}
+	},
+	"aomGreTrophyBlood": {
+		"type": [
+			"HERO"
+		],
+		"class": "SPECIAL",
+		"slot": "MISC",
+		"value": 3000,
+		"text": {
+			"name": "Hydra's Venom",
+			"description": "{Hydra's Venom}\n\nA trophy of the trial of Heracles, with no power of its own. Offer it at the Hero Shrine of a Greek town (the artifact is taken) and the kingdom gains for good: Greek troops +10% ranged damage.\nWith all four trophies offered the Trials of the Heroes are complete: +1 weekly growth for level 5-7 dwellings in every Greek town, and Greek-class heroes learn {Epic of Heroes}.",
+			"event": "You carefully catch the black blood from the Hydra's severed necks in a clay jar. Where it touches, even the clay smokes."
+		},
+		"graphics": {
+			"image": "aom/gre/artifacts/backpack/aomGreTrophyBlood.png",
+			"scenarioBonus": "aom/gre/artifacts/bonus/aomGreTrophyBlood.png",
+			"map": "aom/gre/artifacts/map/aomGreTrophyBlood.json"
+		}
+	},
+	"aomGreTrophyHammer": {
+		"type": [
+			"HERO"
+		],
+		"class": "SPECIAL",
+		"slot": "MISC",
+		"value": 3000,
+		"text": {
+			"name": "Cyclops' Hammer",
+			"description": "{Cyclops' Hammer}\n\nA trophy of the trial of Odysseus, with no power of its own. Offer it at the Hero Shrine of a Greek town (the artifact is taken) and the kingdom gains for good: Greek troops +1 Defense.\nWith all four trophies offered the Trials of the Heroes are complete: +1 weekly growth for level 5-7 dwellings in every Greek town, and Greek-class heroes learn {Epic of Heroes}.",
+			"event": "By the furnace lies a hammer taller than a man, its face still scorched by thunderbolts. It takes three of you to lift it."
+		},
+		"graphics": {
+			"image": "aom/gre/artifacts/backpack/aomGreTrophyHammer.png",
+			"scenarioBonus": "aom/gre/artifacts/bonus/aomGreTrophyHammer.png",
+			"map": "aom/gre/artifacts/map/aomGreTrophyHammer.json"
+		}
+	},
+	"aomGreTrophyHead": {
+		"type": [
+			"HERO"
+		],
+		"class": "SPECIAL",
+		"slot": "MISC",
+		"value": 3000,
+		"text": {
+			"name": "Head of Medusa",
+			"description": "{Head of Medusa}\n\nA trophy of the trial of Perseus, with no power of its own. Offer it at the Hero Shrine of a Greek town (the artifact is taken) and the kingdom gains for good: Greek troops +1 Speed.\nWith all four trophies offered the Trials of the Heroes are complete: +1 weekly growth for level 5-7 dwellings in every Greek town, and Greek-class heroes learn {Epic of Heroes}.",
+			"event": "Looking away, you stuff the snake-haired head into a leather bag and tie it tight. Something inside still rustles."
+		},
+		"graphics": {
+			"image": "aom/gre/artifacts/backpack/aomGreTrophyHead.png",
+			"scenarioBonus": "aom/gre/artifacts/bonus/aomGreTrophyHead.png",
+			"map": "aom/gre/artifacts/map/aomGreTrophyHead.json"
+		}
+	},
+	"aomGreZeusBolts": {
+		"text": {
+			"name": "Bolts of Zeus",
+			"description": "{Bolts of Zeus}\n\n+3 Attack; air spells +10% damage.\n\nPart of the Gifts of Olympus.",
+			"event": "A sheaf of golden thunderbolts stuck in a scorched rock, still crackling with blue sparks. The Cyclopes forged them for Zeus; holding them numbs your whole arm."
+		},
+		"type": [
+			"HERO"
+		],
+		"slot": "RIGHT_HAND",
+		"class": "MAJOR",
+		"value": 9000,
+		"bonuses": {
+			"attack": {
+				"type": "PRIMARY_SKILL",
+				"val": 3,
+				"valueType": "BASE_NUMBER",
+				"subtype": "attack"
+			},
+			"air": {
+				"type": "SPELL_DAMAGE",
+				"val": 10,
+				"valueType": "BASE_NUMBER",
+				"subtype": "air"
+			}
+		},
+		"graphics": {
+			"image": "aom/gre/artifacts/backpack/aomGreZeusBolts.png",
+			"map": "aom/gre/artifacts/map/aomGreZeusBolts.json",
+			"scenarioBonus": "aom/gre/artifacts/bonus/aomGreZeusBolts.png"
+		}
+	},
+	"aomGreAthenaShield": {
+		"text": {
+			"name": "Shield of Athena",
+			"description": "{Shield of Athena}\n\n+3 Defense; your troops take 10% less ranged damage.\n\nPart of the Gifts of Olympus.",
+			"event": "A round bronze shield with Medusa's face at its center and an owl on the rim. This is Athena's aegis; arrows glance off it."
+		},
+		"type": [
+			"HERO"
+		],
+		"slot": "LEFT_HAND",
+		"class": "MAJOR",
+		"value": 8000,
+		"bonuses": {
+			"defence": {
+				"type": "PRIMARY_SKILL",
+				"val": 3,
+				"valueType": "BASE_NUMBER",
+				"subtype": "defence"
+			},
+			"aegis": {
+				"type": "GENERAL_DAMAGE_REDUCTION",
+				"val": 10,
+				"valueType": "BASE_NUMBER",
+				"subtype": "damageTypeRanged"
+			}
+		},
+		"graphics": {
+			"image": "aom/gre/artifacts/backpack/aomGreAthenaShield.png",
+			"map": "aom/gre/artifacts/map/aomGreAthenaShield.json",
+			"scenarioBonus": "aom/gre/artifacts/bonus/aomGreAthenaShield.png"
+		}
+	},
+	"aomGreHeraCrown": {
+		"text": {
+			"name": "Crown of Hera",
+			"description": "{Crown of Hera}\n\n+2 Spell Power, +1 Knowledge.\n\nPart of the Gifts of Olympus.",
+			"event": "A golden crown set with peacock feathers, an eye on every feather watching you. Wearing it, Hera misses nothing on Olympus."
+		},
+		"type": [
+			"HERO"
+		],
+		"slot": "HEAD",
+		"class": "MAJOR",
+		"value": 8000,
+		"bonuses": {
+			"power": {
+				"type": "PRIMARY_SKILL",
+				"val": 2,
+				"valueType": "BASE_NUMBER",
+				"subtype": "spellpower"
+			},
+			"knowledge": {
+				"type": "PRIMARY_SKILL",
+				"val": 1,
+				"valueType": "BASE_NUMBER",
+				"subtype": "knowledge"
+			}
+		},
+		"graphics": {
+			"image": "aom/gre/artifacts/backpack/aomGreHeraCrown.png",
+			"map": "aom/gre/artifacts/map/aomGreHeraCrown.json",
+			"scenarioBonus": "aom/gre/artifacts/bonus/aomGreHeraCrown.png"
+		}
+	},
+	"aomGreAchillesArmor": {
+		"text": {
+			"name": "Armor of Achilles",
+			"description": "{Armor of Achilles}\n\n+2 Defense; your troops take 10% less melee damage.\n\nPart of the Gifts of Olympus.",
+			"event": "A golden breastplate embossed with the whole world: cities, fields, weddings and wars. Hephaestus forged it for Achilles in a single night."
+		},
+		"type": [
+			"HERO"
+		],
+		"slot": "TORSO",
+		"class": "MAJOR",
+		"value": 8000,
+		"bonuses": {
+			"defence": {
+				"type": "PRIMARY_SKILL",
+				"val": 2,
+				"valueType": "BASE_NUMBER",
+				"subtype": "defence"
+			},
+			"melee": {
+				"type": "GENERAL_DAMAGE_REDUCTION",
+				"val": 10,
+				"valueType": "BASE_NUMBER",
+				"subtype": "damageTypeMelee"
+			}
+		},
+		"graphics": {
+			"image": "aom/gre/artifacts/backpack/aomGreAchillesArmor.png",
+			"map": "aom/gre/artifacts/map/aomGreAchillesArmor.json",
+			"scenarioBonus": "aom/gre/artifacts/bonus/aomGreAchillesArmor.png"
+		}
+	},
+	"aomGreHermesSandals": {
+		"text": {
+			"name": "Sandals of Hermes",
+			"description": "{Sandals of Hermes}\n\nYour troops +1 Speed.\n\nPart of the Gifts of Olympus.",
+			"event": "Leather sandals with little white wings at the ankles that flutter even on the ground. In them Hermes runs across all of Greece in a day."
+		},
+		"type": [
+			"HERO"
+		],
+		"slot": "FEET",
+		"class": "MAJOR",
+		"value": 7000,
+		"bonuses": {
+			"speed": {
+				"type": "STACKS_SPEED",
+				"val": 1,
+				"valueType": "BASE_NUMBER"
+			}
+		},
+		"graphics": {
+			"image": "aom/gre/artifacts/backpack/aomGreHermesSandals.png",
+			"map": "aom/gre/artifacts/map/aomGreHermesSandals.json",
+			"scenarioBonus": "aom/gre/artifacts/bonus/aomGreHermesSandals.png"
+		}
+	},
+	"aomGreHippolytaGirdle": {
+		"text": {
+			"name": "Girdle of Hippolyta",
+			"description": "{Girdle of Hippolyta}\n\nYour shooters +3 health.\n\nPart of the Gifts of Olympus.",
+			"event": "A golden girdle set with rubies, a gift of Ares to his daughter Hippolyta. Even Heracles had to ask the Amazon queen to give it up."
+		},
+		"type": [
+			"HERO"
+		],
+		"slot": "SHOULDERS",
+		"class": "MAJOR",
+		"value": 7000,
+		"bonuses": {
+			"hp": {
+				"type": "STACK_HEALTH",
+				"val": 3,
+				"valueType": "BASE_NUMBER",
+				"limiters": [
+					"SHOOTER_ONLY"
+				]
+			}
+		},
+		"graphics": {
+			"image": "aom/gre/artifacts/backpack/aomGreHippolytaGirdle.png",
+			"map": "aom/gre/artifacts/map/aomGreHippolytaGirdle.json",
+			"scenarioBonus": "aom/gre/artifacts/bonus/aomGreHippolytaGirdle.png"
+		}
+	},
+	"aomGreHeraclesArrows": {
+		"text": {
+			"name": "Arrows of Heracles",
+			"description": "{Arrows of Heracles}\n\nYour troops deal 10% more ranged damage.\n\nPart of the Gifts of Olympus.",
+			"event": "A lion-skin quiver of arrows glowing green. Heracles dipped them in the Hydra's venom, and the wounds they make never heal."
+		},
+		"type": [
+			"HERO"
+		],
+		"slot": "MISC",
+		"class": "MINOR",
+		"value": 5000,
+		"bonuses": {
+			"ranged": {
+				"type": "PERCENTAGE_DAMAGE_BOOST",
+				"val": 10,
+				"valueType": "BASE_NUMBER",
+				"subtype": "damageTypeRanged"
+			}
+		},
+		"graphics": {
+			"image": "aom/gre/artifacts/backpack/aomGreHeraclesArrows.png",
+			"map": "aom/gre/artifacts/map/aomGreHeraclesArrows.json",
+			"scenarioBonus": "aom/gre/artifacts/bonus/aomGreHeraclesArrows.png"
+		}
+	},
+	"aomGrePegasusBridle": {
+		"text": {
+			"name": "Bridle of Pegasus",
+			"description": "{Bridle of Pegasus}\n\nYour troops +1 Morale.\n\nPart of the Gifts of Olympus.",
+			"event": "A golden bridle hung with white feathers. Athena gave it to Bellerophon, and with it he caught Pegasus. Whoever holds it feels he could fly."
+		},
+		"type": [
+			"HERO"
+		],
+		"slot": "MISC",
+		"class": "MINOR",
+		"value": 4000,
+		"bonuses": {
+			"morale": {
+				"type": "MORALE",
+				"val": 1,
+				"valueType": "BASE_NUMBER"
+			}
+		},
+		"graphics": {
+			"image": "aom/gre/artifacts/backpack/aomGrePegasusBridle.png",
+			"map": "aom/gre/artifacts/map/aomGrePegasusBridle.json",
+			"scenarioBonus": "aom/gre/artifacts/bonus/aomGrePegasusBridle.png"
+		}
+	},
+	"aomGreOlympusGifts": {
+		"text": {
+			"name": "Gifts of Olympus",
+			"description": "{Gifts of Olympus}\n\n+3 Attack, +5 Defense, +2 Spell Power, +1 Knowledge; your troops +1 Speed, +1 Morale, +10% ranged damage, 10% less melee and ranged damage taken; shooters +3 health; air spells +10% damage.\nFavored of the gods: Legend heroes a further +2 Attack and Defense.\n\nCombined from the Bolts of Zeus, Shield of Athena, Crown of Hera, Armor of Achilles, Sandals of Hermes, Girdle of Hippolyta, Arrows of Heracles and Bridle of Pegasus.\n(The parts are used up)",
+			"event": "The eight relics form a circle before you; thunder rolls overhead and a golden light falls from the clouds, melting them into a shining crown of golden laurel. You seem to hear the gods laughing on Olympus. You receive the Gifts of Olympus."
+		},
+		"type": [
+			"HERO"
+		],
+		"slot": "MISC",
+		"class": "RELIC",
+		"value": 70000,
+		"components": [
+			"aomGreZeusBolts",
+			"aomGreAthenaShield",
+			"aomGreHeraCrown",
+			"aomGreAchillesArmor",
+			"aomGreHermesSandals",
+			"aomGreHippolytaGirdle",
+			"aomGreHeraclesArrows",
+			"aomGrePegasusBridle"
+		],
+		"fusedComponents": true,
+		"bonuses": {
+			"ZeusBolts_attack": {
+				"type": "PRIMARY_SKILL",
+				"val": 3,
+				"valueType": "BASE_NUMBER",
+				"subtype": "attack"
+			},
+			"ZeusBolts_air": {
+				"type": "SPELL_DAMAGE",
+				"val": 10,
+				"valueType": "BASE_NUMBER",
+				"subtype": "air"
+			},
+			"AthenaShield_defence": {
+				"type": "PRIMARY_SKILL",
+				"val": 3,
+				"valueType": "BASE_NUMBER",
+				"subtype": "defence"
+			},
+			"AthenaShield_aegis": {
+				"type": "GENERAL_DAMAGE_REDUCTION",
+				"val": 10,
+				"valueType": "BASE_NUMBER",
+				"subtype": "damageTypeRanged"
+			},
+			"HeraCrown_power": {
+				"type": "PRIMARY_SKILL",
+				"val": 2,
+				"valueType": "BASE_NUMBER",
+				"subtype": "spellpower"
+			},
+			"HeraCrown_knowledge": {
+				"type": "PRIMARY_SKILL",
+				"val": 1,
+				"valueType": "BASE_NUMBER",
+				"subtype": "knowledge"
+			},
+			"AchillesArmor_defence": {
+				"type": "PRIMARY_SKILL",
+				"val": 2,
+				"valueType": "BASE_NUMBER",
+				"subtype": "defence"
+			},
+			"AchillesArmor_melee": {
+				"type": "GENERAL_DAMAGE_REDUCTION",
+				"val": 10,
+				"valueType": "BASE_NUMBER",
+				"subtype": "damageTypeMelee"
+			},
+			"HermesSandals_speed": {
+				"type": "STACKS_SPEED",
+				"val": 1,
+				"valueType": "BASE_NUMBER"
+			},
+			"HippolytaGirdle_hp": {
+				"type": "STACK_HEALTH",
+				"val": 3,
+				"valueType": "BASE_NUMBER",
+				"limiters": [
+					"SHOOTER_ONLY"
+				]
+			},
+			"HeraclesArrows_ranged": {
+				"type": "PERCENTAGE_DAMAGE_BOOST",
+				"val": 10,
+				"valueType": "BASE_NUMBER",
+				"subtype": "damageTypeRanged"
+			},
+			"PegasusBridle_morale": {
+				"type": "MORALE",
+				"val": 1,
+				"valueType": "BASE_NUMBER"
+			},
+			"heroAtk": {
+				"type": "PRIMARY_SKILL",
+				"val": 2,
+				"valueType": "BASE_NUMBER",
+				"subtype": "attack",
+				"limiters": [
+					{
+						"type": "HAS_ANOTHER_BONUS_LIMITER",
+						"bonusType": "AOM_GRE_HERO"
+					}
+				],
+				"stacking": "aomGreOlympusHero"
+			},
+			"heroDef": {
+				"type": "PRIMARY_SKILL",
+				"val": 2,
+				"valueType": "BASE_NUMBER",
+				"subtype": "defence",
+				"limiters": [
+					{
+						"type": "HAS_ANOTHER_BONUS_LIMITER",
+						"bonusType": "AOM_GRE_HERO"
+					}
+				],
+				"stacking": "aomGreOlympusHeroD"
+			}
+		},
+		"graphics": {
+			"image": "aom/gre/artifacts/backpack/aomGreOlympusGifts.png",
+			"map": "aom/gre/artifacts/map/aomGreOlympusGifts.json",
+			"scenarioBonus": "aom/gre/artifacts/bonus/aomGreOlympusGifts.png"
+		}
+	}
+}

@@ -1,0 +1,37 @@
+{
+	"basepath": "aom/gre/artifacts/map/",
+	"images": [
+		{
+			"frame": 0,
+			"file": "aomGrePegasusBridle_0.png"
+		},
+		{
+			"frame": 1,
+			"file": "aomGrePegasusBridle_1.png"
+		},
+		{
+			"frame": 2,
+			"file": "aomGrePegasusBridle_2.png"
+		},
+		{
+			"frame": 3,
+			"file": "aomGrePegasusBridle_3.png"
+		},
+		{
+			"frame": 4,
+			"file": "aomGrePegasusBridle_4.png"
+		},
+		{
+			"frame": 5,
+			"file": "aomGrePegasusBridle_5.png"
+		},
+		{
+			"frame": 6,
+			"file": "aomGrePegasusBridle_6.png"
+		},
+		{
+			"frame": 7,
+			"file": "aomGrePegasusBridle_7.png"
+		}
+	]
+}

@@ -1,0 +1,362 @@
+{
+	"aomGreZeusClass": {
+		"name": "Thunder Knight",
+		"faction": "aomGreek",
+		"affinity": "might",
+		"commander": "aomGreCommander",
+		"primarySkills": {
+			"attack": 2,
+			"defence": 2,
+			"spellpower": 1,
+			"knowledge": 1
+		},
+		"lowLevelChance": {
+			"attack": 40,
+			"defence": 35,
+			"spellpower": 12,
+			"knowledge": 13
+		},
+		"highLevelChance": {
+			"attack": 30,
+			"defence": 30,
+			"spellpower": 20,
+			"knowledge": 20
+		},
+		"secondarySkills": {
+			"pathfinding": 4,
+			"archery": 5,
+			"logistics": 5,
+			"scouting": 4,
+			"diplomacy": 4,
+			"navigation": 8,
+			"leadership": 10,
+			"wisdom": 3,
+			"mysticism": 2,
+			"luck": 3,
+			"ballistics": 8,
+			"eagleEye": 2,
+			"necromancy": 0,
+			"estates": 6,
+			"fireMagic": 1,
+			"airMagic": 3,
+			"waterMagic": 4,
+			"earthMagic": 2,
+			"scholar": 1,
+			"tactics": 7,
+			"artillery": 5,
+			"learning": 4,
+			"offence": 7,
+			"armorer": 5,
+			"intelligence": 1,
+			"sorcery": 1,
+			"resistance": 5,
+			"firstAid": 2,
+			"aomGreLegend": 10,
+			"aomGrePray": 10
+		},
+		"defaultTavern": 5,
+		"tavern": {
+			"castle": 4,
+			"rampart": 4,
+			"tower": 4,
+			"inferno": 4,
+			"necropolis": 4,
+			"dungeon": 4,
+			"stronghold": 4,
+			"fortress": 4,
+			"conflux": 4,
+			"aomGreek": 6
+		},
+		"animation": {
+			"battle": {
+				"male": "aom/gre/heroes/zeus/battle.json",
+				"female": "aom/gre/heroes/zeus_x/battle.json"
+			}
+		},
+		"mapObject": {
+			"templates": {
+				"normal": {
+					"animation": "aom/gre/heroes/zeus/map.json"
+				},
+				"female": {
+					"animation": "aom/gre/heroes/zeus_x/map.json"
+				}
+			},
+			"filters": {
+				"female": {
+					"female": true
+				}
+			}
+		}
+	},
+	"aomGrePoseidonClass": {
+		"name": "Sea Rider",
+		"faction": "aomGreek",
+		"affinity": "might",
+		"commander": "aomGreCommander",
+		"primarySkills": {
+			"attack": 2,
+			"defence": 1,
+			"spellpower": 1,
+			"knowledge": 2
+		},
+		"lowLevelChance": {
+			"attack": 35,
+			"defence": 35,
+			"spellpower": 15,
+			"knowledge": 15
+		},
+		"highLevelChance": {
+			"attack": 30,
+			"defence": 30,
+			"spellpower": 20,
+			"knowledge": 20
+		},
+		"secondarySkills": {
+			"pathfinding": 7,
+			"archery": 8,
+			"logistics": 5,
+			"scouting": 7,
+			"diplomacy": 4,
+			"navigation": 3,
+			"leadership": 6,
+			"wisdom": 3,
+			"mysticism": 3,
+			"luck": 6,
+			"ballistics": 4,
+			"eagleEye": 2,
+			"necromancy": 0,
+			"estates": 2,
+			"fireMagic": 0,
+			"airMagic": 1,
+			"waterMagic": 3,
+			"earthMagic": 3,
+			"scholar": 1,
+			"tactics": 5,
+			"artillery": 6,
+			"learning": 4,
+			"offence": 5,
+			"armorer": 8,
+			"intelligence": 2,
+			"sorcery": 2,
+			"resistance": 9,
+			"firstAid": 3,
+			"aomGreLegend": 10,
+			"aomGrePray": 10
+		},
+		"defaultTavern": 5,
+		"tavern": {
+			"castle": 4,
+			"rampart": 4,
+			"tower": 4,
+			"inferno": 4,
+			"necropolis": 4,
+			"dungeon": 4,
+			"stronghold": 4,
+			"fortress": 4,
+			"conflux": 4,
+			"aomGreek": 6
+		},
+		"animation": {
+			"battle": {
+				"male": "aom/gre/heroes/poseidon/battle.json",
+				"female": "aom/gre/heroes/poseidon_x/battle.json"
+			}
+		},
+		"mapObject": {
+			"templates": {
+				"normal": {
+					"animation": "aom/gre/heroes/poseidon/map.json"
+				},
+				"female": {
+					"animation": "aom/gre/heroes/poseidon_x/map.json"
+				}
+			},
+			"filters": {
+				"female": {
+					"female": true
+				}
+			}
+		}
+	},
+	"aomGreHadesClass": {
+		"name": "Priest of Hades",
+		"faction": "aomGreek",
+		"affinity": "magic",
+		"commander": "aomGreCommander",
+		"primarySkills": {
+			"attack": 0,
+			"defence": 1,
+			"spellpower": 2,
+			"knowledge": 2
+		},
+		"lowLevelChance": {
+			"attack": 10,
+			"defence": 15,
+			"spellpower": 45,
+			"knowledge": 30
+		},
+		"highLevelChance": {
+			"attack": 20,
+			"defence": 20,
+			"spellpower": 30,
+			"knowledge": 30
+		},
+		"secondarySkills": {
+			"pathfinding": 5,
+			"archery": 5,
+			"logistics": 5,
+			"scouting": 2,
+			"diplomacy": 4,
+			"navigation": 2,
+			"leadership": 2,
+			"wisdom": 8,
+			"mysticism": 6,
+			"luck": 9,
+			"ballistics": 4,
+			"eagleEye": 7,
+			"necromancy": 0,
+			"estates": 3,
+			"fireMagic": 1,
+			"airMagic": 2,
+			"waterMagic": 4,
+			"earthMagic": 4,
+			"scholar": 8,
+			"tactics": 1,
+			"artillery": 1,
+			"learning": 4,
+			"offence": 1,
+			"armorer": 3,
+			"intelligence": 7,
+			"sorcery": 6,
+			"resistance": 1,
+			"firstAid": 7,
+			"aomGreLegend": 10,
+			"aomGrePray": 10
+		},
+		"defaultTavern": 5,
+		"tavern": {
+			"castle": 4,
+			"rampart": 4,
+			"tower": 4,
+			"inferno": 4,
+			"necropolis": 4,
+			"dungeon": 4,
+			"stronghold": 4,
+			"fortress": 4,
+			"conflux": 4,
+			"aomGreek": 6
+		},
+		"animation": {
+			"battle": {
+				"male": "aom/gre/heroes/hades/battle.json",
+				"female": "aom/gre/heroes/hades_x/battle.json"
+			}
+		},
+		"mapObject": {
+			"templates": {
+				"normal": {
+					"animation": "aom/gre/heroes/hades/map.json"
+				},
+				"female": {
+					"animation": "aom/gre/heroes/hades_x/map.json"
+				}
+			},
+			"filters": {
+				"female": {
+					"female": true
+				}
+			}
+		}
+	},
+	"aomGreDemeterClass": {
+		"name": "Harvest Priestess",
+		"faction": "aomGreek",
+		"affinity": "magic",
+		"commander": "aomGreCommander",
+		"primarySkills": {
+			"attack": 1,
+			"defence": 0,
+			"spellpower": 2,
+			"knowledge": 2
+		},
+		"lowLevelChance": {
+			"attack": 15,
+			"defence": 15,
+			"spellpower": 35,
+			"knowledge": 35
+		},
+		"highLevelChance": {
+			"attack": 20,
+			"defence": 20,
+			"spellpower": 30,
+			"knowledge": 30
+		},
+		"secondarySkills": {
+			"pathfinding": 2,
+			"archery": 3,
+			"logistics": 4,
+			"scouting": 3,
+			"diplomacy": 7,
+			"navigation": 5,
+			"leadership": 2,
+			"wisdom": 7,
+			"mysticism": 4,
+			"luck": 5,
+			"ballistics": 4,
+			"eagleEye": 6,
+			"necromancy": 0,
+			"estates": 3,
+			"fireMagic": 2,
+			"airMagic": 4,
+			"waterMagic": 4,
+			"earthMagic": 3,
+			"scholar": 6,
+			"tactics": 2,
+			"artillery": 2,
+			"learning": 4,
+			"offence": 4,
+			"armorer": 3,
+			"intelligence": 6,
+			"sorcery": 5,
+			"resistance": 2,
+			"firstAid": 10,
+			"aomGreLegend": 10,
+			"aomGrePray": 10
+		},
+		"defaultTavern": 5,
+		"tavern": {
+			"castle": 4,
+			"rampart": 4,
+			"tower": 4,
+			"inferno": 4,
+			"necropolis": 4,
+			"dungeon": 4,
+			"stronghold": 4,
+			"fortress": 4,
+			"conflux": 4,
+			"aomGreek": 6
+		},
+		"animation": {
+			"battle": {
+				"male": "aom/gre/heroes/demeter_x/battle.json",
+				"female": "aom/gre/heroes/demeter/battle.json"
+			}
+		},
+		"mapObject": {
+			"templates": {
+				"normal": {
+					"animation": "aom/gre/heroes/demeter_x/map.json"
+				},
+				"female": {
+					"animation": "aom/gre/heroes/demeter/map.json"
+				}
+			},
+			"filters": {
+				"female": {
+					"female": true
+				}
+			}
+		}
+	}
+}

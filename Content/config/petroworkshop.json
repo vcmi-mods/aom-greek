@@ -1,0 +1,159 @@
+{
+	"aomGrePetroWorkshop": {
+		"name": "Siege Engineers",
+		"handler": "configurable",
+		"base": {
+			"sounds": {
+				"ambient": [
+					"LOOPFACT"
+				],
+				"visit": [
+					"MILITARY"
+				]
+			}
+		},
+		"types": {
+			"aomGrePetroWorkshop": {
+				"name": "Siege Engineers",
+				"aiValue": 1500,
+				"rmg": {
+					"value": 1500,
+					"rarity": 60,
+					"zoneLimit": 1
+				},
+				"templates": {
+					"default": {
+						"animation": "aom/gre/map/aomGrePetroWorkshop.def",
+						"mask": [
+							"VVV",
+							"VVV",
+							"VAB"
+						],
+						"visitableFrom": [
+							"---",
+							"+++",
+							"+++"
+						]
+					}
+				},
+				"visitMode": "once",
+				"selectMode": "selectPlayer",
+				"resetParameters": {
+					"weeks": 1,
+					"visitors": true,
+					"rewards": true
+				},
+				"onSelectMessage": "Craftsmen hammer at a stone thrower in a yard piled with rounded shot. The Greek siege engineers build a few Petroboloi every week.",
+				"onVisitedMessage": "This week's Petroboloi are gone. Come back next week.",
+				"onEmptyMessage": "You do not have enough gold, or your army has no free slot.",
+				"rewards": [
+					{
+						"limiter": {
+							"resources": {
+								"gold": 1500
+							},
+							"canReceiveCreatures": [
+								{
+									"type": "aomGrePetrobolos",
+									"amount": 1
+								}
+							],
+							"heroClasses": [
+								"aomGreZeusClass",
+								"aomGrePoseidonClass",
+								"aomGreHadesClass",
+								"aomGreDemeterClass"
+							],
+							"secondary": {
+								"ballistics": 1
+							}
+						},
+						"description": "Recruit 5 Greek Petroboloi (1500 gold)",
+						"message": "5 Greek Petroboloi join your army. The craftsmen teach your soldiers to set up the Petrobolos: from now on it replaces the catapult in sieges and one joins your field battles.",
+						"resources": {
+							"gold": -1500
+						},
+						"creatures": [
+							{
+								"type": "aomGrePetrobolos",
+								"amount": 5
+							}
+						],
+						"bonuses": [
+							{
+								"type": "COMBAT_EVENT_TRIGGER",
+								"subtype": "aomGrePetro",
+								"val": 1,
+								"duration": "PERMANENT",
+								"hidden": true,
+								"stacking": "aomGrePetro"
+							}
+						]
+					},
+					{
+						"limiter": {
+							"heroClasses": [
+								"aomGreZeusClass",
+								"aomGrePoseidonClass",
+								"aomGreHadesClass",
+								"aomGreDemeterClass"
+							],
+							"secondary": {
+								"ballistics": 1
+							}
+						},
+						"description": "Only learn to set up the Petrobolos",
+						"message": "The craftsmen teach your soldiers to set up the Petrobolos: from now on it replaces the catapult in sieges and one joins your field battles.",
+						"bonuses": [
+							{
+								"type": "COMBAT_EVENT_TRIGGER",
+								"subtype": "aomGrePetro",
+								"val": 1,
+								"duration": "PERMANENT",
+								"hidden": true,
+								"stacking": "aomGrePetro"
+							}
+						]
+					},
+					{
+						"limiter": {
+							"resources": {
+								"gold": 1500
+							},
+							"canReceiveCreatures": [
+								{
+									"type": "aomGrePetrobolos",
+									"amount": 1
+								}
+							],
+							"noneOf": [
+								{
+									"heroClasses": [
+										"aomGreZeusClass",
+										"aomGrePoseidonClass",
+										"aomGreHadesClass",
+										"aomGreDemeterClass"
+									],
+									"secondary": {
+										"ballistics": 1
+									}
+								}
+							]
+						},
+						"description": "Recruit 5 Greek Petroboloi (1500 gold)",
+						"message": "5 Greek Petroboloi join your army.",
+						"resources": {
+							"gold": -1500
+						},
+						"creatures": [
+							{
+								"type": "aomGrePetrobolos",
+								"amount": 5
+							}
+						]
+					}
+				]
+			}
+		}
+	}
+}

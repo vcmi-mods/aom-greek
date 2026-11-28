@@ -1,0 +1,61 @@
+{
+	"language": "english",
+	"name": "Age of Mythology: Greek",
+	"description": "The Greek town of Age of Mythology: Retold: 8 dwellings (the Nemean Lion and the Siren share level 5) with 24 unit forms, 4 hero classes (one each for Zeus, Poseidon, Hades and Demeter) and 28 heroes. Battle-hardened human veterans can enlist in the Roll of Heroes and become one of 16 legendary heroes such as Jason, Heracles and Achilles; two faction skills (Legends and Temple Prayer) and 16 god powers. The town passes through five ages and has the Temple of the Patrons, the Oracle, the Siege Workshop, the Common Hearth and the Temple of Olympus grail (Mountain of the Gods, which teaches Wrath of the Gods). Also: the Helepolis and the Greek Petrobolos, the commander Eudoros and the Ant Myrmidons he summons, the combined artifact Gifts of Olympus, the Argo, outside units with their dwellings, and the four Trials of the Heroes banks: bring all four trophies home and Greek heroes learn the Epic of Heroes. Optional submods: Greek Wiki Page (a page explaining the mechanics in the in-game wiki), and three compatibility submods that load only when Atlantis, Norse or Aztec is enabled and make their myth units count as myth units for the Greek heroes.\n\nCredits: the models, textures and animations of creatures, heroes, buildings and effects, as well as sounds and music, come from Age of Mythology: Retold (© Microsoft / World's Edge) and were rendered for VCMI by the author; the town screen, buildings, portraits and icons were repainted with AI (OpenArt) on top of those renders. This is a non-commercial fan-made mod, not affiliated with or endorsed by Microsoft or World's Edge.",
+	"chinese": {
+		"name": "神话时代：希腊",
+		"description": "《神话时代：重述版》里希腊人的城镇：8座巢穴（涅墨亚狮子和塞壬同为5级）、24种兵种形态，4个英雄职业（宙斯、波塞冬、哈迪斯、德墨忒尔各一）、28位英雄。身经百战的人类老兵可以入英雄谱，成为伊阿宋、赫拉克勒斯、阿喀琉斯等16位传说英雄之一；种族技能英雄传说和神庙祈祷，16个神力法术。城镇有五个时代、主神神殿、神谕所、攻城工坊、公共火炉和圣杯奥林匹斯圣殿（众神之山，学会众神灾厄）。另有破城者和希腊投石车、指挥官欧多罗斯和他召来的蚁人、组合宝物奥林匹斯之赐、阿尔戈号、城外兵和它们的巢穴，以及英雄的试炼四座宝屋：集齐四件战利品，希腊英雄学会英雄史诗。子模组：希腊百科（游戏百科里的机制讲解页），以及三个兼容子模组：启用大西洲、北欧或阿兹特克时才加载，让它们的神话兵也算作希腊英雄眼里的神话单位。\n\n素材来源：兵种、英雄、建筑和特效的模型、贴图、动作，以及音效和音乐，取自《神话时代：重述版》（Age of Mythology: Retold，© Microsoft / World's Edge），由作者渲染转换到 VCMI；城镇画面、建筑、头像和图标在这些渲染图的基础上用 AI（OpenArt）重绘。本 mod 是非商业的同人作品，与 Microsoft、World's Edge 无关，也未获其认可。",
+		"translations": [
+			"config/translations/chinese.json"
+		]
+	},
+	"version": "0.1.1",
+	"author": "yche2990",
+	"contact": "https://github.com/yche2990/aom-greek",
+	"modType": "Town",
+	"compatibility": {
+		"min": "1.8.0"
+	},
+	"changelog": {
+		"0.1.1": [
+			"First public release"
+		]
+	},
+	"creatures": [
+		"config/creatures.json"
+	],
+	"scripts": [
+		"config/scripts.json"
+	],
+	"bonuses": [
+		"config/bonuses.json"
+	],
+	"heroClasses": [
+		"config/heroClasses.json"
+	],
+	"heroes": [
+		"config/heroes.json"
+	],
+	"spells": [
+		"config/spells.json"
+	],
+	"skills": [
+		"config/skills.json"
+	],
+	"factions": [
+		"config/faction.json"
+	],
+	"objects": [
+		"config/boats.json",
+		"config/dwellings.json",
+		"config/banks.json",
+		"config/petroworkshop.json"
+	],
+	"artifacts": [
+		"config/artifacts.json"
+	],
+	"rumors": [
+		"config/rumors/aomGreekRumors.json",
+		"config/rumors.json"
+	]
+}

@@ -1,0 +1,37 @@
+{
+	"basepath": "aom/gre/artifacts/map/",
+	"images": [
+		{
+			"frame": 0,
+			"file": "aomGreHermesSandals_0.png"
+		},
+		{
+			"frame": 1,
+			"file": "aomGreHermesSandals_1.png"
+		},
+		{
+			"frame": 2,
+			"file": "aomGreHermesSandals_2.png"
+		},
+		{
+			"frame": 3,
+			"file": "aomGreHermesSandals_3.png"
+		},
+		{
+			"frame": 4,
+			"file": "aomGreHermesSandals_4.png"
+		},
+		{
+			"frame": 5,
+			"file": "aomGreHermesSandals_5.png"
+		},
+		{
+			"frame": 6,
+			"file": "aomGreHermesSandals_6.png"
+		},
+		{
+			"frame": 7,
+			"file": "aomGreHermesSandals_7.png"
+		}
+	]
+}

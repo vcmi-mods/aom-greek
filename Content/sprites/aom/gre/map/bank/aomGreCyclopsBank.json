@@ -1,0 +1,9 @@
+{
+	"basepath": "aom/gre/map/bank/",
+	"images": [
+		{
+			"frame": 0,
+			"file": "aomGreCyclopsBank.png"
+		}
+	]
+}

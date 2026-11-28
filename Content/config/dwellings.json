@@ -1,0 +1,473 @@
+{
+	"core:creatureGeneratorCommon": {
+		"types": {
+			"aomGreDwell1": {
+				"name": "Phalanx Camp",
+				"creatures": [
+					[
+						"aomGreHoplite"
+					]
+				],
+				"guards": true,
+				"kingdomOverviewImage": "icons/kingdomOverview/aom-greek/aomGreDwell1",
+				"sounds": {
+					"ambient": [
+						"LOOPARCH"
+					],
+					"visit": [
+						"MILITARY"
+					]
+				},
+				"templates": {
+					"default": {
+						"animation": "aom/gre/map/aomGreDwell1.def",
+						"mask": [
+							"VVV",
+							"VVV",
+							"VAB"
+						],
+						"visitableFrom": [
+							"---",
+							"+++",
+							"+++"
+						]
+					}
+				}
+			},
+			"aomGreDwell2": {
+				"name": "Archery Range",
+				"creatures": [
+					[
+						"aomGreToxotes"
+					]
+				],
+				"guards": true,
+				"kingdomOverviewImage": "icons/kingdomOverview/aom-greek/aomGreDwell2",
+				"sounds": {
+					"ambient": [
+						"LOOPARCH"
+					],
+					"visit": [
+						"MILITARY"
+					]
+				},
+				"templates": {
+					"default": {
+						"animation": "aom/gre/map/aomGreDwell2.def",
+						"mask": [
+							"VVV",
+							"VVV",
+							"VAB"
+						],
+						"visitableFrom": [
+							"---",
+							"+++",
+							"+++"
+						]
+					}
+				}
+			},
+			"aomGreDwell3": {
+				"name": "Pegasus Stable",
+				"creatures": [
+					[
+						"aomGrePegasus"
+					]
+				],
+				"guards": true,
+				"kingdomOverviewImage": "icons/kingdomOverview/aom-greek/aomGreDwell3",
+				"sounds": {
+					"ambient": [
+						"LOOPHORS"
+					],
+					"visit": [
+						"MILITARY"
+					]
+				},
+				"templates": {
+					"default": {
+						"animation": "aom/gre/map/aomGreDwell3.def",
+						"mask": [
+							"VVV",
+							"VVV",
+							"VAB"
+						],
+						"visitableFrom": [
+							"---",
+							"+++",
+							"+++"
+						]
+					}
+				}
+			},
+			"aomGreDwell4": {
+				"name": "Sacred Grove",
+				"creatures": [
+					[
+						"aomGreDryad"
+					]
+				],
+				"guards": true,
+				"kingdomOverviewImage": "icons/kingdomOverview/aom-greek/aomGreDwell4",
+				"sounds": {
+					"ambient": [
+						"LOOPFAER"
+					],
+					"visit": [
+						"MILITARY"
+					]
+				},
+				"templates": {
+					"default": {
+						"animation": "aom/gre/map/aomGreDwell4.def",
+						"mask": [
+							"VVV",
+							"VVV",
+							"VAB"
+						],
+						"visitableFrom": [
+							"---",
+							"+++",
+							"+++"
+						]
+					}
+				}
+			},
+			"aomGreDwell5": {
+				"name": "Lion Den",
+				"creatures": [
+					[
+						"aomGreLion"
+					]
+				],
+				"guards": true,
+				"kingdomOverviewImage": "icons/kingdomOverview/aom-greek/aomGreDwell5",
+				"sounds": {
+					"ambient": [
+						"LOOPCAVE"
+					],
+					"visit": [
+						"MILITARY"
+					]
+				},
+				"templates": {
+					"default": {
+						"animation": "aom/gre/map/aomGreDwell5.def",
+						"mask": [
+							"VVV",
+							"VVB",
+							"VAB"
+						],
+						"visitableFrom": [
+							"---",
+							"+++",
+							"+++"
+						]
+					}
+				}
+			},
+			"aomGreDwell6": {
+				"name": "Sirens' Reef",
+				"creatures": [
+					[
+						"aomGreSiren"
+					]
+				],
+				"guards": true,
+				"kingdomOverviewImage": "icons/kingdomOverview/aom-greek/aomGreDwell6",
+				"sounds": {
+					"ambient": [
+						"LOOPOCEA"
+					],
+					"visit": [
+						"MILITARY"
+					]
+				},
+				"templates": {
+					"default": {
+						"animation": "aom/gre/map/aomGreDwell6.def",
+						"mask": [
+							"VVV",
+							"VVV",
+							"VAB"
+						],
+						"visitableFrom": [
+							"---",
+							"+++",
+							"+++"
+						]
+					}
+				}
+			},
+			"aomGreDwell7": {
+				"name": "Scylla's Grotto",
+				"creatures": [
+					[
+						"aomGreScylla"
+					]
+				],
+				"guards": true,
+				"kingdomOverviewImage": "icons/kingdomOverview/aom-greek/aomGreDwell7",
+				"sounds": {
+					"ambient": [
+						"LOOPOCEA"
+					],
+					"visit": [
+						"MILITARY"
+					]
+				},
+				"templates": {
+					"default": {
+						"animation": "aom/gre/map/aomGreDwell7.def",
+						"mask": [
+							"VVV",
+							"VVB",
+							"VAB"
+						],
+						"visitableFrom": [
+							"---",
+							"+++",
+							"+++"
+						]
+					}
+				}
+			},
+			"aomGreDwell8": {
+				"name": "Gate of Hades",
+				"creatures": [
+					[
+						"aomGreCerberus"
+					]
+				],
+				"guards": true,
+				"kingdomOverviewImage": "icons/kingdomOverview/aom-greek/aomGreDwell8",
+				"sounds": {
+					"ambient": [
+						"LOOPDEAD"
+					],
+					"visit": [
+						"MILITARY"
+					]
+				},
+				"templates": {
+					"default": {
+						"animation": "aom/gre/map/aomGreDwell8.def",
+						"mask": [
+							"VVV",
+							"VVB",
+							"VAB"
+						],
+						"visitableFrom": [
+							"---",
+							"+++",
+							"+++"
+						]
+					}
+				}
+			},
+			"aomGreDwellCavalry": {
+				"name": "Cavalry Camp",
+				"creatures": [
+					[
+						"aomGreHippeus"
+					],
+					[
+						"aomGreProdromos"
+					],
+					[
+						"aomGreHetairos"
+					]
+				],
+				"guards": true,
+				"kingdomOverviewImage": "icons/kingdomOverview/aom-greek/aomGreDwellCavalry",
+				"sounds": {
+					"ambient": [
+						"LOOPHORS"
+					],
+					"visit": [
+						"MILITARY"
+					]
+				},
+				"templates": {
+					"default": {
+						"animation": "aom/gre/map/aomGreDwellCavalry.def",
+						"mask": [
+							"VVV",
+							"VVV",
+							"VAB"
+						],
+						"visitableFrom": [
+							"---",
+							"+++",
+							"+++"
+						]
+					}
+				},
+				"bannedForRandomDwelling": true
+			},
+			"aomGreDwellRift": {
+				"name": "Rift of Hades",
+				"creatures": [
+					[
+						"aomGreShade"
+					],
+					[
+						"aomGreLykaon"
+					],
+					[
+						"aomGreMedusa"
+					]
+				],
+				"guards": true,
+				"kingdomOverviewImage": "icons/kingdomOverview/aom-greek/aomGreDwellRift",
+				"sounds": {
+					"ambient": [
+						"LOOPDEAD"
+					],
+					"visit": [
+						"MILITARY"
+					]
+				},
+				"templates": {
+					"default": {
+						"animation": "aom/gre/map/aomGreDwellRift.def",
+						"mask": [
+							"VVV",
+							"VVV",
+							"VAB"
+						],
+						"visitableFrom": [
+							"---",
+							"+++",
+							"+++"
+						]
+					}
+				},
+				"bannedForRandomDwelling": true
+			},
+			"aomGreDwellCave": {
+				"name": "Mountain Cave",
+				"creatures": [
+					[
+						"aomGreHarpy"
+					],
+					[
+						"aomGreMinotaur"
+					],
+					[
+						"aomGreCentaur"
+					],
+					[
+						"aomGreManticore"
+					],
+					[
+						"aomGreChimera"
+					],
+					[
+						"aomGreCyclops"
+					]
+				],
+				"guards": true,
+				"kingdomOverviewImage": "icons/kingdomOverview/aom-greek/aomGreDwellCave",
+				"sounds": {
+					"ambient": [
+						"LOOPCAVE"
+					],
+					"visit": [
+						"MILITARY"
+					]
+				},
+				"templates": {
+					"default": {
+						"animation": "aom/gre/map/aomGreDwellCave.def",
+						"mask": [
+							"VVV",
+							"VVB",
+							"VAB"
+						],
+						"visitableFrom": [
+							"---",
+							"+++",
+							"+++"
+						]
+					}
+				},
+				"bannedForRandomDwelling": true
+			},
+			"aomGreDwellSeaCave": {
+				"name": "Sea Cave",
+				"creatures": [
+					[
+						"aomGreHydra"
+					],
+					[
+						"aomGreCarcinos"
+					],
+					[
+						"aomGreHippocampus"
+					]
+				],
+				"guards": true,
+				"kingdomOverviewImage": "icons/kingdomOverview/aom-greek/aomGreDwellSeaCave",
+				"sounds": {
+					"ambient": [
+						"LOOPOCEA"
+					],
+					"visit": [
+						"MILITARY"
+					]
+				},
+				"templates": {
+					"default": {
+						"animation": "aom/gre/map/aomGreDwellSeaCave.def",
+						"mask": [
+							"VVV",
+							"VBB",
+							"VAB"
+						],
+						"visitableFrom": [
+							"---",
+							"+++",
+							"+++"
+						]
+					}
+				},
+				"bannedForRandomDwelling": true
+			},
+			"aomGreDwellColossus": {
+				"name": "Pedestal of the Colossus",
+				"creatures": [
+					[
+						"aomGreColossus"
+					]
+				],
+				"guards": true,
+				"kingdomOverviewImage": "icons/kingdomOverview/aom-greek/aomGreDwellColossus",
+				"sounds": {
+					"ambient": [
+						"LOOPTITA"
+					],
+					"visit": [
+						"MILITARY"
+					]
+				},
+				"templates": {
+					"default": {
+						"animation": "aom/gre/map/aomGreDwellColossus.def",
+						"mask": [
+							"VVV",
+							"VVB",
+							"VAB"
+						],
+						"visitableFrom": [
+							"---",
+							"+++",
+							"+++"
+						]
+					}
+				},
+				"bannedForRandomDwelling": true
+			}
+		}
+	}
+}
