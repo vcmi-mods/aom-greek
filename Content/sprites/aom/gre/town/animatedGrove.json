@@ -1,0 +1,69 @@
+{
+	"basepath": "aom/gre/town/frames/",
+	"images": [
+		{
+			"frame": 0,
+			"file": "animatedGrove_00.png"
+		},
+		{
+			"frame": 1,
+			"file": "animatedGrove_01.png"
+		},
+		{
+			"frame": 2,
+			"file": "animatedGrove_02.png"
+		},
+		{
+			"frame": 3,
+			"file": "animatedGrove_03.png"
+		},
+		{
+			"frame": 4,
+			"file": "animatedGrove_04.png"
+		},
+		{
+			"frame": 5,
+			"file": "animatedGrove_05.png"
+		},
+		{
+			"frame": 6,
+			"file": "animatedGrove_06.png"
+		},
+		{
+			"frame": 7,
+			"file": "animatedGrove_07.png"
+		},
+		{
+			"frame": 8,
+			"file": "animatedGrove_08.png"
+		},
+		{
+			"frame": 9,
+			"file": "animatedGrove_09.png"
+		},
+		{
+			"frame": 10,
+			"file": "animatedGrove_10.png"
+		},
+		{
+			"frame": 11,
+			"file": "animatedGrove_11.png"
+		},
+		{
+			"frame": 12,
+			"file": "animatedGrove_12.png"
+		},
+		{
+			"frame": 13,
+			"file": "animatedGrove_13.png"
+		},
+		{
+			"frame": 14,
+			"file": "animatedGrove_14.png"
+		},
+		{
+			"frame": 15,
+			"file": "animatedGrove_15.png"
+		}
+	]
+}

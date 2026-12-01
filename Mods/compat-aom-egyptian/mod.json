@@ -1,0 +1,21 @@
+{
+	"language": "english",
+	"name": "Greek: Egyptian myth units",
+	"description": "The Egyptian myth units count as myth units for the Greek legend heroes (Myth Slayer, Twelve Labours, Gorgon Head and so on). Loads only when the Egyptian town is enabled.",
+	"version": "0.1.0",
+	"author": "yche2990",
+	"modType": "Compatibility",
+	"depends": [
+		"aom-egyptian"
+	],
+	"creatures": [
+		"config/creatures.json"
+	],
+	"chinese": {
+		"name": "希腊：埃及的神话单位",
+		"description": "埃及的神话兵也算“神话单位”：谱上英雄的神话克星、赫拉克勒斯的十二试炼、珀耳修斯的蛇发之首等对它们生效。埃及启用时才加载。"
+	},
+	"compatibility": {
+		"min": "1.8.0"
+	}
+}
