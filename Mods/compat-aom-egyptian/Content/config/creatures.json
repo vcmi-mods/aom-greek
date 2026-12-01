@@ -1,0 +1,242 @@
+{
+	"aom-egyptian:aomEgyAnubite": {
+		"abilities": {
+			"aomGreMyth": {
+				"type": "AOM_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-egyptian:aomEgyAnubiteNight": {
+		"abilities": {
+			"aomGreMyth": {
+				"type": "AOM_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-egyptian:aomEgyAnubiteObsidian": {
+		"abilities": {
+			"aomGreMyth": {
+				"type": "AOM_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-egyptian:aomEgyScorpionMan": {
+		"abilities": {
+			"aomGreMyth": {
+				"type": "AOM_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-egyptian:aomEgyScorpionVenom": {
+		"abilities": {
+			"aomGreMyth": {
+				"type": "AOM_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-egyptian:aomEgyScorpionCarapace": {
+		"abilities": {
+			"aomGreMyth": {
+				"type": "AOM_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-egyptian:aomEgyRoc": {
+		"abilities": {
+			"aomGreMyth": {
+				"type": "AOM_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-egyptian:aomEgyRocStorm": {
+		"abilities": {
+			"aomGreMyth": {
+				"type": "AOM_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-egyptian:aomEgyRocOracle": {
+		"abilities": {
+			"aomGreMyth": {
+				"type": "AOM_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-egyptian:aomEgyScarab": {
+		"abilities": {
+			"aomGreMyth": {
+				"type": "AOM_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-egyptian:aomEgyScarabGold": {
+		"abilities": {
+			"aomGreMyth": {
+				"type": "AOM_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-egyptian:aomEgyScarabCrusher": {
+		"abilities": {
+			"aomGreMyth": {
+				"type": "AOM_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-egyptian:aomEgyAvenger": {
+		"abilities": {
+			"aomGreMyth": {
+				"type": "AOM_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-egyptian:aomEgyAvengerBlade": {
+		"abilities": {
+			"aomGreMyth": {
+				"type": "AOM_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-egyptian:aomEgyAvengerFalcon": {
+		"abilities": {
+			"aomGreMyth": {
+				"type": "AOM_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-egyptian:aomEgyRaHorus": {
+		"abilities": {
+			"aomGreMyth": {
+				"type": "AOM_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-egyptian:aomEgyRaHorusNoon": {
+		"abilities": {
+			"aomGreMyth": {
+				"type": "AOM_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-egyptian:aomEgyRaHorusDusk": {
+		"abilities": {
+			"aomGreMyth": {
+				"type": "AOM_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-egyptian:aomEgyMinion": {
+		"abilities": {
+			"aomGreMyth": {
+				"type": "AOM_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-egyptian:aomEgySphinx": {
+		"abilities": {
+			"aomGreMyth": {
+				"type": "AOM_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-egyptian:aomEgyPetsuchos": {
+		"abilities": {
+			"aomGreMyth": {
+				"type": "AOM_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-egyptian:aomEgyMummy": {
+		"abilities": {
+			"aomGreMyth": {
+				"type": "AOM_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-egyptian:aomEgyPhoenix": {
+		"abilities": {
+			"aomGreMyth": {
+				"type": "AOM_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-egyptian:aomEgyLeviathan": {
+		"abilities": {
+			"aomGreMyth": {
+				"type": "AOM_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-egyptian:aomEgyLeviathanBoss": {
+		"abilities": {
+			"aomGreMyth": {
+				"type": "AOM_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-egyptian:aomEgySphinxBoss": {
+		"abilities": {
+			"aomGreMyth": {
+				"type": "AOM_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-egyptian:aomEgyPetsuchosBoss": {
+		"abilities": {
+			"aomGreMyth": {
+				"type": "AOM_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-egyptian:aomEgyMummyBoss": {
+		"abilities": {
+			"aomGreMyth": {
+				"type": "AOM_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-egyptian:aomEgyWadjet": {
+		"abilities": {
+			"aomGreMyth": {
+				"type": "AOM_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-egyptian:aomEgyWarTurtle": {
+		"abilities": {
+			"aomGreMyth": {
+				"type": "AOM_MYTH",
+				"hidden": true
+			}
+		}
+	}
+}
