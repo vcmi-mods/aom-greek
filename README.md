@@ -20,7 +20,7 @@
 Submods (optional, enabled by default):
 
 - **Greek Wiki Page** (希腊百科): adds a glossary page to the in-game wiki explaining the Roll of Heroes and enlisting, patron gods and Favor, god powers, Temple Prayer, Ages, the Trials of the Heroes and the Temple of Olympus.
-- **Compatibility with Atlantis, Norse, Aztec and Egypt** (four submods): load only when [Age of Mythology: Atlantis](https://github.com/vcmi-mods/aom-atlantean), [Norse](https://github.com/vcmi-mods/aom-norse), [Aztec](https://github.com/vcmi-mods/aom-aztec) or [Egyptian](https://github.com/yche2990/aom-egyptian) is enabled, and make their myth units count as myth units for the Greek Legend heroes (Myth Slayer and similar abilities).
+- **Compatibility with Atlantis, Norse, Aztec and Egypt** (four submods): load only when [Age of Mythology: Atlantis](https://github.com/vcmi-mods/aom-atlantean), [Norse](https://github.com/vcmi-mods/aom-norse), [Aztec](https://github.com/vcmi-mods/aom-aztec) or [Egyptian](https://github.com/vcmi-mods/aom-egyptian) is enabled, and make their myth units count as myth units for the Greek Legend heroes (Myth Slayer and similar abilities).
 
 Languages: English (base) and Chinese. Players using any other game language get English.
 
