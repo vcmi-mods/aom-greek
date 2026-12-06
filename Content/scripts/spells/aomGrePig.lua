@@ -47,7 +47,7 @@ function Script:apply(mechanics, server, target)
 					local missing = nu:getMaxHealth() * count - nu:getAvailableHealth()
 					if missing > 0 then server:healUnit(battle, nu, missing, ENUM.HealLevel.heal, ENUM.HealPower.permanent) end
 				end
-				server:addUnitBonus(battle, nu, { type = "COMBAT_EVENT_TRIGGER", subtype = "aomGrePigBack", val = total, duration = ENUM.BonusDuration.oneBattle, hidden = true,
+				server:addUnitBonus(battle, nu, { type = "BATTLE_EVENT_TRIGGER", subtype = "aomGrePigBack", val = total, duration = ENUM.BonusDuration.oneBattle, hidden = true,
 					sourceType = ENUM.BonusSource.other, valueType = ENUM.BonusValueType.baseNumber, stacking = "aomGrePigBack", addInfo = { creature = key, left = turns } }, false)
 				server:addUnitBonus(battle, nu, { type = "AOM_GRE_PIG_BACK", val = turns, duration = ENUM.BonusDuration.oneBattle,
 					sourceType = ENUM.BonusSource.other, valueType = ENUM.BonusValueType.baseNumber }, false)

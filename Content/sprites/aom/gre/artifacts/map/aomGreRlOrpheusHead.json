@@ -1,0 +1,37 @@
+{
+	"basepath": "aom/gre/artifacts/map/",
+	"images": [
+		{
+			"frame": 0,
+			"file": "aomGreRlOrpheusHead_0.png"
+		},
+		{
+			"frame": 1,
+			"file": "aomGreRlOrpheusHead_1.png"
+		},
+		{
+			"frame": 2,
+			"file": "aomGreRlOrpheusHead_2.png"
+		},
+		{
+			"frame": 3,
+			"file": "aomGreRlOrpheusHead_3.png"
+		},
+		{
+			"frame": 4,
+			"file": "aomGreRlOrpheusHead_4.png"
+		},
+		{
+			"frame": 5,
+			"file": "aomGreRlOrpheusHead_5.png"
+		},
+		{
+			"frame": 6,
+			"file": "aomGreRlOrpheusHead_6.png"
+		},
+		{
+			"frame": 7,
+			"file": "aomGreRlOrpheusHead_7.png"
+		}
+	]
+}

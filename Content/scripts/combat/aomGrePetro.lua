@@ -5,7 +5,7 @@
 ---   * Field battle (the engine places no catapult in field battles; Yu: "it also takes the field"): a Greek Petrobolos is placed at the catapult position (summoned, not lost as a war machine when killed).
 --- Condition: the hero still knows Ballistics (no swap if forgotten before the battle). Level: Basic 2, Advanced 3, Expert 4; 5 with all of Artillery, Ballistics and First Aid.
 --- Level differences (health, defense) as the H7 catapult slot; field throw damage uses the ballista formula: 3-5 per unit x (hero attack + ballista factor).
-local Base = require("combat/combatScript")
+local Base = require("battleEvent/battleEvent")
 local G = require("aom-greek:combat/aomGreLib")
 local P = require("aom-greek:combat/aomGrePetroLib")
 local Script = setmetatable({}, {__index = Base})

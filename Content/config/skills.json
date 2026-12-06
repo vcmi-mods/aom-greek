@@ -50,7 +50,7 @@
 					"val": 0
 				},
 				"legend": {
-					"type": "COMBAT_EVENT_TRIGGER",
+					"type": "BATTLE_EVENT_TRIGGER",
 					"subtype": "aomGreLegend",
 					"val": 1,
 					"valueType": "BASE_NUMBER",
@@ -225,7 +225,7 @@
 					"val": 0
 				},
 				"pray": {
-					"type": "COMBAT_EVENT_TRIGGER",
+					"type": "BATTLE_EVENT_TRIGGER",
 					"subtype": "aomGrePray",
 					"val": 1,
 					"valueType": "BASE_NUMBER",

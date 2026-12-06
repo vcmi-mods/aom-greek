@@ -1,5 +1,5 @@
 -- Volley (Centaur archers): once per battle, when other enemies stand around the target of a shot, they also take val% of this arrow's damage (not used up if no one is around the target).
-local Base = require("combat/combatScript")
+local Base = require("battleEvent/battleEvent")
 local G = require("aom-greek:combat/aomGreLib")
 local Script = setmetatable({}, {__index = Base})
 Script.__index = Script

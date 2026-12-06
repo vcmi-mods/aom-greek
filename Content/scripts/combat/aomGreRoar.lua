@@ -1,5 +1,5 @@
 -- Roar (three Nemean Lion forms): on the first active attack of each battle, enemies within 2 hexes of the lion that were not hit by this blow take val% of its damage.
-local Base = require("combat/combatScript")
+local Base = require("battleEvent/battleEvent")
 local G = require("aom-greek:combat/aomGreLib")
 local Script = setmetatable({}, {__index = Base})
 Script.__index = Script

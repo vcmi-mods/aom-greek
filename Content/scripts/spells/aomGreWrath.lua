@@ -55,12 +55,12 @@ function Script:apply(mechanics, server, target)
 				for _, t in ipairs({ "AOM_GRE_WITHER_HP", "AOM_GRE_WITHERED" }) do
 					local old = u:getBonuses({ type = t }); if old:size() > 0 then server:removeUnitBonuses(battle, u, old) end
 				end
-				local old = u:getBonuses({ type = "COMBAT_EVENT_TRIGGER" }):filter(function(b) return b:getStacking() == "aomGreWithered" end)
+				local old = u:getBonuses({ type = "BATTLE_EVENT_TRIGGER" }):filter(function(b) return b:getStacking() == "aomGreWithered" end)
 				if old:size() > 0 then server:removeUnitBonuses(battle, u, old) end
 				local d = { sourceType = base.sourceType, valueType = base.valueType, duration = ENUM.BonusDuration.oneBattle }
 				server:addUnitBonus(battle, u, { type = "AOM_GRE_WITHER_HP", val = u:getAvailableHealth(), hidden = true, sourceType = d.sourceType, valueType = d.valueType, duration = d.duration }, false)
 				server:addUnitBonus(battle, u, { type = "AOM_GRE_WITHERED", val = turns, sourceType = d.sourceType, valueType = d.valueType, duration = d.duration }, false)
-				server:addUnitBonus(battle, u, { type = "COMBAT_EVENT_TRIGGER", subtype = "aomGreWithered", val = 1, hidden = true, stacking = "aomGreWithered",
+				server:addUnitBonus(battle, u, { type = "BATTLE_EVENT_TRIGGER", subtype = "aomGreWithered", val = 1, hidden = true, stacking = "aomGreWithered",
 					sourceType = d.sourceType, valueType = d.valueType, duration = d.duration, addInfo = { left = turns, drain = g.drain or 5 } }, false)
 			end
 		end

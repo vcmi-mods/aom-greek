@@ -1,5 +1,5 @@
 -- Seared neck (Iolaus): after hitting a head-growing creature (Scylla, Hydra, with AOM_GRE_HEADGROWER), it grows no head next round (the +100% damage comes from HATES_TRAIT).
-local Base = require("combat/combatScript")
+local Base = require("battleEvent/battleEvent")
 local G = require("aom-greek:combat/aomGreLib")
 local Script = setmetatable({}, {__index = Base})
 Script.__index = Script

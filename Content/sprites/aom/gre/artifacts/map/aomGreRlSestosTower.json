@@ -1,0 +1,37 @@
+{
+	"basepath": "aom/gre/artifacts/map/",
+	"images": [
+		{
+			"frame": 0,
+			"file": "aomGreRlSestosTower_0.png"
+		},
+		{
+			"frame": 1,
+			"file": "aomGreRlSestosTower_1.png"
+		},
+		{
+			"frame": 2,
+			"file": "aomGreRlSestosTower_2.png"
+		},
+		{
+			"frame": 3,
+			"file": "aomGreRlSestosTower_3.png"
+		},
+		{
+			"frame": 4,
+			"file": "aomGreRlSestosTower_4.png"
+		},
+		{
+			"frame": 5,
+			"file": "aomGreRlSestosTower_5.png"
+		},
+		{
+			"frame": 6,
+			"file": "aomGreRlSestosTower_6.png"
+		},
+		{
+			"frame": 7,
+			"file": "aomGreRlSestosTower_7.png"
+		}
+	]
+}

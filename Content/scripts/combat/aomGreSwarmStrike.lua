@@ -1,6 +1,6 @@
 -- Swarm Strike (Ant Myrmidons, summoned by the Greek commander, Yu 2026-11-28): after attacking, for each other allied stack (not itself) adjacent to the enemy hit,
 --   it takes another val% of this blow's damage (written like the Dryad ambush extra damage in aomGreExtra.lua). Retaliations count too.
-local Base = require("combat/combatScript")
+local Base = require("battleEvent/battleEvent")
 local G = require("aom-greek:combat/aomGreLib")
 local Script = setmetatable({}, {__index = Base})
 Script.__index = Script

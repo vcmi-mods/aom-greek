@@ -1,6 +1,6 @@
 --- King of the Gods (Zeus' hero specialty, on the hero and carried by the whole army): at battle start, Legend hero units get attack +val and speed +1;
 --- for each different Legend hero (AOM_GRE_HERO marker) on your side, the whole army gets another attack +1, up to +cap.
-local Base = require("combat/combatScript")
+local Base = require("battleEvent/battleEvent")
 local G = require("aom-greek:combat/aomGreLib")
 local Script = setmetatable({}, {__index = Base})
 Script.__index = Script

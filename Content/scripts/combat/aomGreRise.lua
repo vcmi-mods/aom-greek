@@ -1,8 +1,8 @@
 -- Underworld rebirth (Shades of Hades): while the side has Shades on the field, when a humanoid unit of that side is killed, val% of the health lost is stored as "shade essence";
 -- at the end of the action one Shade is summoned for every full Shade's health (merged into the summoned stack on the field, or a new summoned stack; summoned, gone after the battle).
--- Setup: the Shades carry a COMBAT_EVENT_TRIGGER spread to the whole field with BATTLE_WIDE; the script checks whether the side of the dead unit has Shades.
+-- Setup: the Shades carry a BATTLE_EVENT_TRIGGER spread to the whole field with BATTLE_WIDE; the script checks whether the side of the dead unit has Shades.
 -- hades = true (Hades' "Lord of the Underworld", on the hero and carried by the whole army): rises as Shades even with no Shades on the field; when there are Shades the Shades' entry handles it, not counted twice.
-local Base = require("combat/combatScript")
+local Base = require("battleEvent/battleEvent")
 local G = require("aom-greek:combat/aomGreLib")
 local Script = setmetatable({}, {__index = Base})
 Script.__index = Script

@@ -1,6 +1,6 @@
 -- Extra damage (ambush of the three Dryad forms, Icarus' sun flight): after an attack, each enemy hit takes another val% of this damage.
 -- addInfo: school element (targets immune to that school are not hit); once only on the first active attack of each battle (ambush); log battle log line (1 ambush, 2 sun flight)
-local Base = require("combat/combatScript")
+local Base = require("battleEvent/battleEvent")
 local G = require("aom-greek:combat/aomGreLib")
 local Script = setmetatable({}, {__index = Base})
 Script.__index = Script

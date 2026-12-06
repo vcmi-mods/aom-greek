@@ -48,7 +48,7 @@
 		"specialty": {
 			"bonuses": {
 				"zeus": {
-					"type": "COMBAT_EVENT_TRIGGER",
+					"type": "BATTLE_EVENT_TRIGGER",
 					"subtype": "aomGreZeus",
 					"val": 2,
 					"valueType": "BASE_NUMBER",
@@ -136,7 +136,7 @@
 		"specialty": {
 			"bonuses": {
 				"favor": {
-					"type": "COMBAT_EVENT_TRIGGER",
+					"type": "BATTLE_EVENT_TRIGGER",
 					"subtype": "aomGreFavor",
 					"val": 1,
 					"valueType": "BASE_NUMBER",
@@ -311,7 +311,7 @@
 		"specialty": {
 			"bonuses": {
 				"favor": {
-					"type": "COMBAT_EVENT_TRIGGER",
+					"type": "BATTLE_EVENT_TRIGGER",
 					"subtype": "aomGreFavor",
 					"val": 1,
 					"valueType": "BASE_NUMBER",
@@ -639,7 +639,7 @@
 		"specialty": {
 			"bonuses": {
 				"tide": {
-					"type": "COMBAT_EVENT_TRIGGER",
+					"type": "BATTLE_EVENT_TRIGGER",
 					"subtype": "aomGreTide",
 					"val": 10,
 					"valueType": "BASE_NUMBER",
@@ -730,7 +730,7 @@
 		"specialty": {
 			"bonuses": {
 				"favor": {
-					"type": "COMBAT_EVENT_TRIGGER",
+					"type": "BATTLE_EVENT_TRIGGER",
 					"subtype": "aomGreFavor",
 					"val": 1,
 					"valueType": "BASE_NUMBER",
@@ -819,7 +819,7 @@
 		"specialty": {
 			"bonuses": {
 				"favor": {
-					"type": "COMBAT_EVENT_TRIGGER",
+					"type": "BATTLE_EVENT_TRIGGER",
 					"subtype": "aomGreFavor",
 					"val": 1,
 					"valueType": "BASE_NUMBER",
@@ -908,7 +908,7 @@
 		"specialty": {
 			"bonuses": {
 				"favor": {
-					"type": "COMBAT_EVENT_TRIGGER",
+					"type": "BATTLE_EVENT_TRIGGER",
 					"subtype": "aomGreFavor",
 					"val": 1,
 					"valueType": "BASE_NUMBER",
@@ -1223,7 +1223,7 @@
 		"specialty": {
 			"bonuses": {
 				"hades": {
-					"type": "COMBAT_EVENT_TRIGGER",
+					"type": "BATTLE_EVENT_TRIGGER",
 					"subtype": "aomGreRise",
 					"val": 20,
 					"valueType": "BASE_NUMBER",
@@ -1319,7 +1319,7 @@
 		"specialty": {
 			"bonuses": {
 				"favor": {
-					"type": "COMBAT_EVENT_TRIGGER",
+					"type": "BATTLE_EVENT_TRIGGER",
 					"subtype": "aomGreFavor",
 					"val": 1,
 					"valueType": "BASE_NUMBER",
@@ -1507,7 +1507,7 @@
 		"specialty": {
 			"bonuses": {
 				"favor": {
-					"type": "COMBAT_EVENT_TRIGGER",
+					"type": "BATTLE_EVENT_TRIGGER",
 					"subtype": "aomGreFavor",
 					"val": 1,
 					"valueType": "BASE_NUMBER",
@@ -1867,7 +1867,7 @@
 		"specialty": {
 			"bonuses": {
 				"harvest": {
-					"type": "COMBAT_EVENT_TRIGGER",
+					"type": "BATTLE_EVENT_TRIGGER",
 					"subtype": "aomGreHarvest",
 					"val": 5,
 					"valueType": "BASE_NUMBER",
@@ -1965,7 +1965,7 @@
 		"specialty": {
 			"bonuses": {
 				"favor": {
-					"type": "COMBAT_EVENT_TRIGGER",
+					"type": "BATTLE_EVENT_TRIGGER",
 					"subtype": "aomGreFavor",
 					"val": 1,
 					"valueType": "BASE_NUMBER",

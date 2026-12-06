@@ -1,6 +1,6 @@
 -- Lure (three Siren forms): at the start of each round, pulls the nearest enemy ground stack within val hexes next to the Siren (except mind-immune, double-wide, mechanical, flying units and towers),
 -- the pulled stack cannot retaliate this round.
-local Base = require("combat/combatScript")
+local Base = require("battleEvent/battleEvent")
 local G = require("aom-greek:combat/aomGreLib")
 local Script = setmetatable({}, {__index = Base})
 Script.__index = Script

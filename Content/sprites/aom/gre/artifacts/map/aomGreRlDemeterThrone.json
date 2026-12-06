@@ -1,0 +1,37 @@
+{
+	"basepath": "aom/gre/artifacts/map/",
+	"images": [
+		{
+			"frame": 0,
+			"file": "aomGreRlDemeterThrone_0.png"
+		},
+		{
+			"frame": 1,
+			"file": "aomGreRlDemeterThrone_1.png"
+		},
+		{
+			"frame": 2,
+			"file": "aomGreRlDemeterThrone_2.png"
+		},
+		{
+			"frame": 3,
+			"file": "aomGreRlDemeterThrone_3.png"
+		},
+		{
+			"frame": 4,
+			"file": "aomGreRlDemeterThrone_4.png"
+		},
+		{
+			"frame": 5,
+			"file": "aomGreRlDemeterThrone_5.png"
+		},
+		{
+			"frame": 6,
+			"file": "aomGreRlDemeterThrone_6.png"
+		},
+		{
+			"frame": 7,
+			"file": "aomGreRlDemeterThrone_7.png"
+		}
+	]
+}

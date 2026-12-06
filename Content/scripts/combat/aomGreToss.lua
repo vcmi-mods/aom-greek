@@ -3,7 +3,7 @@
 --   throw (Cyclops): val% chance to be thrown 3 hexes away, taking another 50% of this blow's damage on landing;
 --   abduct (Harpy): val% chance to be carried 3 hexes away.
 -- Double-wide units, towers, machines and invincible units are not moved.
-local Base = require("combat/combatScript")
+local Base = require("battleEvent/battleEvent")
 local G = require("aom-greek:combat/aomGreLib")
 local Script = setmetatable({}, {__index = Base})
 Script.__index = Script

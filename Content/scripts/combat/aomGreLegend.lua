@@ -1,6 +1,6 @@
 -- Legends (racial skill 1): at battle start, for each different Legend hero (AOM_GRE_HERO) on your side, Legend heroes get attack and defense +1, up to +2 / +3 / +4.
--- Setup: COMBAT_EVENT_TRIGGER in the skill (on the hero, inherited by the whole army); skill level read from hidden AOM_GRE_LEGEND 1-3. The reduced veteran rank for enlisting is handled in town (S8).
-local Base = require("combat/combatScript")
+-- Setup: BATTLE_EVENT_TRIGGER in the skill (on the hero, inherited by the whole army); skill level read from hidden AOM_GRE_LEGEND 1-3. The reduced veteran rank for enlisting is handled in town (S8).
+local Base = require("battleEvent/battleEvent")
 local G = require("aom-greek:combat/aomGreLib")
 local Script = setmetatable({}, {__index = Base})
 Script.__index = Script

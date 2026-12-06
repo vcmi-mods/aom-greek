@@ -72,12 +72,12 @@ function Script:apply(mechanics, server, target)
 				for _, t in ipairs({ "AOM_GRE_WITHER_HP", "AOM_GRE_WITHERED" }) do
 					local old = u:getBonuses({ type = t }); if old:size() > 0 then server:removeUnitBonuses(battle, u, old) end
 				end
-				local old = u:getBonuses({ type = "COMBAT_EVENT_TRIGGER" }):filter(function(b) return b:getStacking() == "aomGreWithered" end)
+				local old = u:getBonuses({ type = "BATTLE_EVENT_TRIGGER" }):filter(function(b) return b:getStacking() == "aomGreWithered" end)
 				if old:size() > 0 then server:removeUnitBonuses(battle, u, old) end
 				local base = { sourceType = ENUM.BonusSource.other, valueType = ENUM.BonusValueType.baseNumber, duration = ENUM.BonusDuration.oneBattle }
 				server:addUnitBonus(battle, u, { type = "AOM_GRE_WITHER_HP", val = u:getAvailableHealth(), hidden = true, sourceType = base.sourceType, valueType = base.valueType, duration = base.duration }, false)
 				server:addUnitBonus(battle, u, { type = "AOM_GRE_WITHERED", val = self.wither, sourceType = base.sourceType, valueType = base.valueType, duration = base.duration }, false)
-				server:addUnitBonus(battle, u, { type = "COMBAT_EVENT_TRIGGER", subtype = "aomGreWithered", val = 1, hidden = true, stacking = "aomGreWithered",
+				server:addUnitBonus(battle, u, { type = "BATTLE_EVENT_TRIGGER", subtype = "aomGreWithered", val = 1, hidden = true, stacking = "aomGreWithered",
 					sourceType = base.sourceType, valueType = base.valueType, duration = base.duration, addInfo = { left = self.wither } }, false)
 			end
 		end

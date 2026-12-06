@@ -9,7 +9,7 @@
 			"config/translations/chinese.json"
 		]
 	},
-	"version": "0.1.2",
+	"version": "0.1.4",
 	"author": "yche2990",
 	"contact": "https://github.com/yche2990/aom-greek",
 	"modType": "Town",
@@ -24,6 +24,12 @@
 			"New optional compatibility submod for Egypt (Age of Mythology: Egyptian): its myth units count as myth units for the Greek heroes",
 			"Town screen: the Sacred Grove is animated, and an animated grove was added beside it",
 			"Shade of Hades: death animation redrawn"
+		],
+		"0.1.4": [
+			"New: 21 Greek relics from Age of Mythology: Retold in three sets, each combining into an artifact: Altar of Olympus, Golden Fleece and Nest of Echidna; the Skull of the Kerkopes and the Chariot of Cybele bring Kerkopes Monkeys and Lions of Cybele into battle",
+			"Adventure map town images redrawn without the round island base",
+			"Town screen: the level 4 dwelling animation fixed",
+			"Updated for the current VCMI 1.8 development builds (December 2026): battle scripts and bonuses use the renamed battle event API (BATTLE_EVENT_TRIGGER, battleEvent); please update VCMI"
 		]
 	},
 	"creatures": [

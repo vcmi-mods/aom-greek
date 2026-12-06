@@ -1,5 +1,5 @@
 --- Favor (Greek version, rewritten from Norse aomNorFavor.lua; Yu 2026-11-27: the 8 minor gods carry Favor).
---- Set up as a COMBAT_EVENT_TRIGGER in the hero specialty (inherited by the whole army), addInfo:
+--- Set up as a BATTLE_EVENT_TRIGGER in the hero specialty (inherited by the whole army), addInfo:
 ---   creatures  specialty creatures (identifiers of each form of this line); patron patron god (minor god boons); god main god of the hero class (main god powers).
 --- val = favor points added at the start of each round. Greek favor comes from temple prayer (in the original game villagers pray at the temple): a fixed amount each round, whether or not they fought.
 --- Favor is counted per side and stored on all scripted units of that side (visible on the specialty creatures), so it is not lost when any of them dies.
@@ -7,7 +7,7 @@
 ---   tier 1  Divinity: specialty creatures ignore 15% of the target's Defense for 2 rounds
 ---   tier 2  minor blessing: by patron
 ---   tier 3  god power: by god
-local Base = require("combat/combatScript")
+local Base = require("battleEvent/battleEvent")
 local G = require("aom-greek:combat/aomGreLib")
 local Script = setmetatable({}, {__index = Base})
 Script.__index = Script

@@ -1,6 +1,6 @@
 {
 	"aomGreExtra": {
-		"implements": "combatEvent",
+		"implements": "battleEvent",
 		"script": "combat/aomGreExtra",
 		"patches": [],
 		"priority": 0,
@@ -22,7 +22,7 @@
 		"description": "{Extra Damage}\nAttacks deal ${val}% extra\ndamage"
 	},
 	"aomGreRoar": {
-		"implements": "combatEvent",
+		"implements": "battleEvent",
 		"script": "combat/aomGreRoar",
 		"patches": [],
 		"priority": 0,
@@ -34,7 +34,7 @@
 		"description": "{Roar}\nFirst attack: enemies within\n2 hexes take ${val}% of it"
 	},
 	"aomGreLure": {
-		"implements": "combatEvent",
+		"implements": "battleEvent",
 		"script": "combat/aomGreLure",
 		"patches": [],
 		"priority": 0,
@@ -46,7 +46,7 @@
 		"description": "{Lure}\nEach round pulls in an enemy\nwithin ${val} hexes"
 	},
 	"aomGreHeads": {
-		"implements": "combatEvent",
+		"implements": "battleEvent",
 		"script": "combat/aomGreHeads",
 		"patches": [],
 		"priority": 0,
@@ -62,7 +62,7 @@
 		"description": "{Regrowth}\nNew head each round: +${val}\nAttack, +1 retal."
 	},
 	"aomGreGrow": {
-		"implements": "combatEvent",
+		"implements": "battleEvent",
 		"script": "combat/aomGreGrow",
 		"patches": [],
 		"priority": 0,
@@ -81,7 +81,7 @@
 		"description": "{Battle Fury}\n+${val} Attack per enemy\nstack destroyed"
 	},
 	"aomGreMentor": {
-		"implements": "combatEvent",
+		"implements": "battleEvent",
 		"script": "combat/aomGreMentor",
 		"patches": [],
 		"priority": 0,
@@ -93,7 +93,7 @@
 		"description": "{Mentor}\nEach round heals allies\nwithin 3 hexes by ${val}%"
 	},
 	"aomGreStone": {
-		"implements": "combatEvent",
+		"implements": "battleEvent",
 		"script": "combat/aomGreStone",
 		"patches": [],
 		"priority": 0,
@@ -112,7 +112,7 @@
 		"description": "{Petrify}\n${val}% chance to petrify\nthe target for 1 round"
 	},
 	"aomGreAura": {
-		"implements": "combatEvent",
+		"implements": "battleEvent",
 		"script": "combat/aomGreAura",
 		"patches": [],
 		"priority": 0,
@@ -128,7 +128,7 @@
 		"description": "{Adjacent Bonus}\nAdjacent allies gain a bonus"
 	},
 	"aomGreSear": {
-		"implements": "combatEvent",
+		"implements": "battleEvent",
 		"script": "combat/aomGreSear",
 		"patches": [],
 		"priority": 0,
@@ -140,7 +140,7 @@
 		"description": "{Seared Necks}\nA head-grower it hits grows\nno head next round"
 	},
 	"aomGreRise": {
-		"implements": "combatEvent",
+		"implements": "battleEvent",
 		"script": "combat/aomGreRise",
 		"patches": [],
 		"priority": 100,
@@ -156,7 +156,7 @@
 		"description": "{Underworld Rising}\n${val}% of fallen friendly\nhumanoids rise as Shades"
 	},
 	"aomGreWolf": {
-		"implements": "combatEvent",
+		"implements": "battleEvent",
 		"script": "combat/aomGreWolf",
 		"patches": [],
 		"priority": 0,
@@ -168,7 +168,7 @@
 		"description": "{Feral Surge}\n${val}% of humanoids it\nkills rise as wolves"
 	},
 	"aomGreToss": {
-		"implements": "combatEvent",
+		"implements": "battleEvent",
 		"script": "combat/aomGreToss",
 		"patches": [],
 		"priority": 0,
@@ -184,7 +184,7 @@
 		"description": "{Displacing Attack}\nMoves the target after\nattacking"
 	},
 	"aomGreVolley": {
-		"implements": "combatEvent",
+		"implements": "battleEvent",
 		"script": "combat/aomGreVolley",
 		"patches": [],
 		"priority": 0,
@@ -196,7 +196,7 @@
 		"description": "{Volley}\nOnce per battle a shot hits\nall around the target"
 	},
 	"aomGreBurst": {
-		"implements": "combatEvent",
+		"implements": "battleEvent",
 		"script": "combat/aomGreBurst",
 		"patches": [],
 		"priority": 100,
@@ -208,7 +208,7 @@
 		"description": "{Shell Burst}\nWhen killed, damages\nadjacent enemies"
 	},
 	"aomGrePetro": {
-		"implements": "combatEvent",
+		"implements": "battleEvent",
 		"script": "combat/aomGrePetro",
 		"patches": [],
 		"priority": 0,
@@ -220,7 +220,7 @@
 		"description": "{Greek Petrobolos}\nWith Ballistics replaces the\ncatapult"
 	},
 	"aomGrePetroWM": {
-		"implements": "combatEvent",
+		"implements": "battleEvent",
 		"script": "combat/aomGrePetroWM",
 		"patches": [],
 		"priority": 0,
@@ -232,7 +232,7 @@
 		"description": "{Greek Petrobolos}\nBoulders, fire boulders,\nextra siege shots"
 	},
 	"aomGreBurn": {
-		"implements": "combatEvent",
+		"implements": "battleEvent",
 		"script": "combat/aomGreBurn",
 		"patches": [],
 		"priority": 0,
@@ -244,7 +244,7 @@
 		"description": "{Burning}\nTakes ${val} fire damage\neach round"
 	},
 	"aomGreZeus": {
-		"implements": "combatEvent",
+		"implements": "battleEvent",
 		"script": "combat/aomGreZeus",
 		"patches": [],
 		"priority": 0,
@@ -260,7 +260,7 @@
 		"description": "{King of the Gods}\nLegends +${val} Attack, +1\nSpeed; +1 Attack each"
 	},
 	"aomGreTide": {
-		"implements": "combatEvent",
+		"implements": "battleEvent",
 		"script": "combat/aomGreTide",
 		"patches": [],
 		"priority": 0,
@@ -272,7 +272,7 @@
 		"description": "{Lord of the Seas}\nA wave pushes back enemy\nground troops at the start"
 	},
 	"aomGreFavor": {
-		"implements": "combatEvent",
+		"implements": "battleEvent",
 		"script": "combat/aomGreFavor",
 		"patches": [],
 		"priority": 0,
@@ -294,7 +294,7 @@
 		"description": "{Favor}\nFavor +${val} per round;\nboons at 2, 3 and 5"
 	},
 	"aomGreHarvest": {
-		"implements": "combatEvent",
+		"implements": "battleEvent",
 		"script": "combat/aomGreHarvest",
 		"patches": [],
 		"priority": 0,
@@ -360,7 +360,7 @@
 		}
 	},
 	"aomGreSite": {
-		"implements": "combatEvent",
+		"implements": "battleEvent",
 		"script": "combat/aomGreSite",
 		"patches": [],
 		"priority": 0,
@@ -397,7 +397,7 @@
 		"description": "{God Site}\nThe effect of a Greek god-\npower site each round."
 	},
 	"aomGreWithered": {
-		"implements": "combatEvent",
+		"implements": "battleEvent",
 		"script": "combat/aomGreWithered",
 		"patches": [],
 		"priority": 0,
@@ -416,7 +416,7 @@
 		"description": "{Withered}\nCannot heal."
 	},
 	"aomGrePigBack": {
-		"implements": "combatEvent",
+		"implements": "battleEvent",
 		"script": "combat/aomGrePigBack",
 		"patches": [],
 		"priority": 0,
@@ -435,7 +435,7 @@
 		"description": "{Swine Curse}\nTurned into a pig; changes\nback in a few rounds."
 	},
 	"aomGrePray": {
-		"implements": "combatEvent",
+		"implements": "battleEvent",
 		"script": "combat/aomGrePray",
 		"patches": [],
 		"priority": 0,
@@ -447,7 +447,7 @@
 		"description": "{Temple Prayer}\nGathers prayer in battle,\nspent on Greek god powers."
 	},
 	"aomGreLegend": {
-		"implements": "combatEvent",
+		"implements": "battleEvent",
 		"script": "combat/aomGreLegend",
 		"patches": [],
 		"priority": 0,
@@ -468,7 +468,7 @@
 		}
 	},
 	"aomGreVengeance": {
-		"implements": "combatEvent",
+		"implements": "battleEvent",
 		"script": "combat/aomGreVengeance",
 		"patches": [],
 		"priority": 0,
@@ -484,7 +484,7 @@
 		"description": "{Patroclus' Vengeance}\nFirst stack lost: army\n+${val} Attack, +1 Speed"
 	},
 	"aomGreSwarm": {
-		"implements": "combatEvent",
+		"implements": "battleEvent",
 		"script": "combat/aomGreSwarm",
 		"patches": [],
 		"priority": 0,
@@ -503,7 +503,7 @@
 		"description": "{Swarm}\nAnt Myrmidons +${val}% each\nround, max ${cap}×"
 	},
 	"aomGreSwarmStrike": {
-		"implements": "combatEvent",
+		"implements": "battleEvent",
 		"script": "combat/aomGreSwarmStrike",
 		"patches": [],
 		"priority": 0,
@@ -522,5 +522,21 @@
 			"type": "object",
 			"additionalProperties": true
 		}
+	},
+	"aomGreRelic": {
+		"implements": "battleEvent",
+		"script": "combat/aomGreRelic",
+		"patches": [],
+		"priority": 100,
+		"schema": {
+			"type": "object",
+			"properties": {
+				"mode": {
+					"type": "string"
+				}
+			},
+			"additionalProperties": false
+		},
+		"description": "{Relic}\nBattle effects of the\nthree Greek relic sets"
 	}
 }

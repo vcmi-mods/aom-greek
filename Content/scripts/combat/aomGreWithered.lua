@@ -2,7 +2,7 @@
 -- The engine has many sources of healing (regeneration, healing spells, allies' healing abilities) that cannot be blocked one by one, so the health when withered is recorded (hidden AOM_GRE_WITHER_HP):
 -- at the start of each round, when hit by a spell, before being attacked and after its own action, any health above the record is taken away again; if wounded below it, the record is lowered.
 -- Remaining rounds decrease by one at round start and the effect is removed at 0 (the visible AOM_GRE_WITHERED shows the rounds left).
-local Base = require("combat/combatScript")
+local Base = require("battleEvent/battleEvent")
 local Script = setmetatable({}, {__index = Base})
 Script.__index = Script
 
@@ -32,10 +32,10 @@ function Script:onRoundStart(server, battle, unit)
 		if not server.describeChanges or server:describeChanges() then server:refreshBattleUnits(battle) end
 	end
 	local left = (self.left or 1) - 1
-	local mine = unit:getBonuses({ type = "COMBAT_EVENT_TRIGGER" }):filter(function(b) return b:getStacking() == "aomGreWithered" end)
+	local mine = unit:getBonuses({ type = "BATTLE_EVENT_TRIGGER" }):filter(function(b) return b:getStacking() == "aomGreWithered" end)
 	if mine:size() > 0 then server:removeUnitBonuses(battle, unit, mine) end
 	if left > 0 and unit:isAlive() then
-		server:addUnitBonus(battle, unit, { type = "COMBAT_EVENT_TRIGGER", subtype = "aomGreWithered", val = 1, hidden = true, stacking = "aomGreWithered",
+		server:addUnitBonus(battle, unit, { type = "BATTLE_EVENT_TRIGGER", subtype = "aomGreWithered", val = 1, hidden = true, stacking = "aomGreWithered",
 			sourceType = ENUM.BonusSource.other, valueType = ENUM.BonusValueType.baseNumber, duration = ENUM.BonusDuration.oneBattle, addInfo = { left = left, drain = self.drain } }, false)
 		set(server, battle, unit, MARK, left, false)
 	else

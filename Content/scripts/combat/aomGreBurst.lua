@@ -1,5 +1,5 @@
 -- Shell burst (Carcinos): when killed, nearby enemies take "last number to fall x max health of one x val%" damage.
-local Base = require("combat/combatScript")
+local Base = require("battleEvent/battleEvent")
 local G = require("aom-greek:combat/aomGreLib")
 local Script = setmetatable({}, {__index = Base})
 Script.__index = Script

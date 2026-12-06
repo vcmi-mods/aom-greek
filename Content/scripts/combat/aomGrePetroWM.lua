@@ -4,7 +4,7 @@
 ---   * Siege: only attacks fortifications. "Defend" = automatic throw (the engine's automatic throw only knows the regular catapult, so this throws for it, with the hit chances of the regular catapult at each level);
 ---     level 5 shoots the walls once more per round; double siege engines: one more when the same side has a Helepolis (thrown automatically at the start of each round).
 ---   * Death: the hidden regular catapult dies with it.
-local Base = require("combat/combatScript")
+local Base = require("battleEvent/battleEvent")
 local G = require("aom-greek:combat/aomGreLib")
 local P = require("aom-greek:combat/aomGrePetroLib")
 local Script = setmetatable({}, {__index = Base})
@@ -91,7 +91,7 @@ function Script:onAfterAttack(server, battle, unit, other, payload)
 			if v:isAlive() and not G.immune(v, "fire") then
 				local old = v:getBonuses({ sourceID = "aomGreBurn" })
 				if old:size() > 0 then server:removeUnitBonuses(battle, v, old) end
-				server:addUnitBonus(battle, v, { type = "COMBAT_EVENT_TRIGGER", subtype = "aom-greek:aomGreBurn", val = burn, turns = 2,
+				server:addUnitBonus(battle, v, { type = "BATTLE_EVENT_TRIGGER", subtype = "aom-greek:aomGreBurn", val = burn, turns = 2,
 					duration = ENUM.BonusDuration.nTurns, sourceType = ENUM.BonusSource.other, sourceID = "aomGreBurn", stacking = "aomGreBurn",
 					valueType = ENUM.BonusValueType.additiveValue, icon = "aom/gre/abicons/sear.png" }, false)
 			end

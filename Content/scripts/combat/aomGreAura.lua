@@ -1,6 +1,6 @@
 -- Adjacent bonus (Orpheus' lyre, Hippolyta's belt): at the start of each round and after each move, gives adjacent allies a one-round bonus.
 -- addInfo.kind: lyre = humanoid units deal +val% damage to myth units; belt = shooters deal +val% damage
-local Base = require("combat/combatScript")
+local Base = require("battleEvent/battleEvent")
 local G = require("aom-greek:combat/aomGreLib")
 local Script = setmetatable({}, {__index = Base})
 Script.__index = Script

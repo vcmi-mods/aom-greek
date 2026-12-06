@@ -1,5 +1,5 @@
 -- Mentor (Chiron, a shooter, so the range is 3 hexes): at the start of each round, heals each allied stack within 3 hexes by val% (max health of the first unit x count, no resurrection).
-local Base = require("combat/combatScript")
+local Base = require("battleEvent/battleEvent")
 local G = require("aom-greek:combat/aomGreLib")
 local Script = setmetatable({}, {__index = Base})
 Script.__index = Script

@@ -1,6 +1,6 @@
 -- Petrify (Perseus' Gorgon Head: myth units only; Midas' golden touch): after an active attack, val% chance to petrify the main target for one round (cannot act or retaliate, takes half damage).
 -- addInfo: myth myth units only; log battle log line (8 Gorgon Head, 9 golden touch)
-local Base = require("combat/combatScript")
+local Base = require("battleEvent/battleEvent")
 local G = require("aom-greek:combat/aomGreLib")
 local Script = setmetatable({}, {__index = Base})
 Script.__index = Script
