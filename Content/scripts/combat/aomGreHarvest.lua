@@ -1,5 +1,5 @@
 --- Harvest Goddess (Demeter's hero specialty, placed on the hero and carried by the whole army): at the start of each round, every living stack recovers val% of the stack's maximum health (can resurrect: based on the number at battle start, so fallen troops come back too).
-local Base = require("combat/combatScript")
+local Base = require("battleEvent/battleEvent")
 local G = require("aom-greek:combat/aomGreLib")
 local Script = setmetatable({}, {__index = Base})
 Script.__index = Script

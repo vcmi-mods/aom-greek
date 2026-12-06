@@ -1917,7 +1917,7 @@
 				"type": "SHOOTER"
 			},
 			"b0_combat_event_trigger": {
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "aomGreExtra",
 				"val": 50,
 				"description": "{Ambush}\nFirst attack in each battle\ndeals +50% damage",
@@ -2163,7 +2163,7 @@
 				"type": "SHOOTER"
 			},
 			"b0_combat_event_trigger": {
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "aomGreExtra",
 				"val": 50,
 				"description": "{Ambush}\nFirst attack in each battle\ndeals +50% damage",
@@ -2415,7 +2415,7 @@
 				"type": "SHOOTER"
 			},
 			"b0_combat_event_trigger": {
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "aomGreExtra",
 				"val": 50,
 				"description": "{Ambush}\nFirst attack in each battle\ndeals +50% damage",
@@ -2663,7 +2663,7 @@
 		},
 		"abilities": {
 			"b0_combat_event_trigger": {
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "aomGreRoar",
 				"val": 50,
 				"description": "{Roar}\nFirst attack: enemies within\n2 hexes take 50%",
@@ -2860,7 +2860,7 @@
 		},
 		"abilities": {
 			"b0_combat_event_trigger": {
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "aomGreRoar",
 				"val": 50,
 				"description": "{Roar}\nFirst attack: enemies within\n2 hexes take 50%",
@@ -3063,7 +3063,7 @@
 		},
 		"abilities": {
 			"b0_combat_event_trigger": {
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "aomGreRoar",
 				"val": 50,
 				"description": "{Roar}\nFirst attack: enemies within\n2 hexes take 50%",
@@ -3265,7 +3265,7 @@
 		},
 		"abilities": {
 			"b0_combat_event_trigger": {
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "aomGreLure",
 				"val": 4,
 				"description": "{Lure}\nPulls in an enemy within 4\nhexes; no retaliation",
@@ -3462,7 +3462,7 @@
 		},
 		"abilities": {
 			"b0_combat_event_trigger": {
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "aomGreLure",
 				"val": 4,
 				"description": "{Lure}\nPulls in an enemy within 4\nhexes; no retaliation",
@@ -3668,7 +3668,7 @@
 		},
 		"abilities": {
 			"b0_combat_event_trigger": {
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "aomGreLure",
 				"val": 4,
 				"description": "{Lure}\nPulls in an enemy within 4\nhexes; no retaliation",
@@ -3872,7 +3872,7 @@
 		},
 		"abilities": {
 			"b0_combat_event_trigger": {
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "aomGreHeads",
 				"val": 2,
 				"description": "{Regrowth}\nA head each round (max 3):\n+2 Attack, +1 retal.",
@@ -4083,7 +4083,7 @@
 		},
 		"abilities": {
 			"b0_combat_event_trigger": {
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "aomGreHeads",
 				"val": 2,
 				"description": "{Regrowth}\nA head each round (max 3):\n+2 Attack, +1 retal.",
@@ -4299,7 +4299,7 @@
 		},
 		"abilities": {
 			"b0_combat_event_trigger": {
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "aomGreHeads",
 				"val": 2,
 				"description": "{Regrowth}\nA head each round (max 3):\n+2 Attack, +1 retal.",
@@ -5990,7 +5990,7 @@
 				"hidden": true
 			},
 			"b2_combat_event_trigger": {
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "aomGreRise",
 				"val": 20,
 				"description": "{Underworld Rising}\n20% of fallen friendly\nhumanoids rise as Shades",
@@ -6384,7 +6384,7 @@
 				"icon": "aom/gre/abicons/hitRun.png"
 			},
 			"b1_combat_event_trigger": {
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "aomGreToss",
 				"val": 20,
 				"description": "{Abduct}\n20% chance to carry the\ntarget 3 hexes away",
@@ -6580,7 +6580,7 @@
 		},
 		"abilities": {
 			"b0_combat_event_trigger": {
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "aomGreWolf",
 				"val": 15,
 				"description": "{Feral Surge}\n15% of humanoids it kills\nrise as wolves",
@@ -7016,7 +7016,7 @@
 				"val": 5
 			},
 			"b1_combat_event_trigger": {
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "aomGreToss",
 				"val": 100,
 				"description": "{Gore}\nKnocks the target back 1\nhex; no retaliation",
@@ -7221,7 +7221,7 @@
 				"icon": "aom/gre/abicons/horseArcher.png"
 			},
 			"b1_combat_event_trigger": {
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "aomGreVolley",
 				"val": 100,
 				"description": "{Volley}\nOnce per battle a shot hits\nall around the target",
@@ -8139,7 +8139,7 @@
 				"icon": "aom/gre/abicons/giantStrength.png"
 			},
 			"b1_combat_event_trigger": {
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "aomGreToss",
 				"val": 25,
 				"description": "{Hurl}\n25%: throws the target 3\nhexes, +50% damage",
@@ -8339,7 +8339,7 @@
 				"val": 0
 			},
 			"b1_combat_event_trigger": {
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "aomGreGrow",
 				"val": 2,
 				"description": "{Nine Heads}\n+2 Attack per enemy stack\ndestroyed (max +10)",
@@ -8549,7 +8549,7 @@
 				"val": 1
 			},
 			"b1_combat_event_trigger": {
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "aomGreBurst",
 				"val": 50,
 				"description": "{Shell Burst}\nWhen killed, damages\nadjacent enemies",
@@ -9176,7 +9176,7 @@
 				"hidden": true
 			},
 			"b2_combat_event_trigger": {
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "aomGreGrow",
 				"val": 3,
 				"description": "{Twelve Labors}\n+3 Attack per myth stack\nkilled (max +15)",
@@ -10253,7 +10253,7 @@
 				"hidden": true
 			},
 			"b2_combat_event_trigger": {
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "aomGreMentor",
 				"val": 10,
 				"description": "{Mentor}\nEach round heals allies\nwithin 3 hexes by 10%",
@@ -10496,7 +10496,7 @@
 				"hidden": true
 			},
 			"b2_combat_event_trigger": {
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "aomGreStone",
 				"val": 25,
 				"description": "{Gorgon Head}\n25% chance to petrify a myth\nunit for 1 round",
@@ -11123,7 +11123,7 @@
 				"hidden": true
 			},
 			"b2_combat_event_trigger": {
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "aomGreAura",
 				"val": 10,
 				"description": "{War Girdle}\nAdjacent friendly shooters\ndeal +10% damage",
@@ -11569,7 +11569,7 @@
 				"hidden": true
 			},
 			"b2_combat_event_trigger": {
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "aomGreAura",
 				"val": 25,
 				"description": "{Lyre}\nAdjacent humanoids +25%\ndamage vs myth units",
@@ -11780,7 +11780,7 @@
 				"icon": "aom/gre/abicons/sear.png"
 			},
 			"b3_combat_event_trigger": {
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "aomGreSear",
 				"val": 1,
 				"hidden": true
@@ -11988,7 +11988,7 @@
 				"hidden": true
 			},
 			"b2_combat_event_trigger": {
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "aomGreExtra",
 				"val": 20,
 				"description": "{Near the Sun}\nAttacks add 20% fire damage",
@@ -12193,7 +12193,7 @@
 				"hidden": true
 			},
 			"b2_combat_event_trigger": {
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "aomGreStone",
 				"val": 15,
 				"description": "{Golden Touch}\n15% chance to turn the\ntarget to gold for 1 round",
@@ -12502,7 +12502,7 @@
 				"description": "{Siege}\nShoots only walls in sieges;\nauto-fires on defend"
 			},
 			"wm": {
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "aomGrePetroWM",
 				"description": "{Boulder}\nHits all around; burns from\nrank 4, 2 shots at 5",
 				"icon": "aom/gre/abicons/boulder.png"
@@ -12950,7 +12950,7 @@
 				"val": 5
 			},
 			"b1_combat_event_trigger": {
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "aomGreToss",
 				"val": 100,
 				"description": "{Gore}\nKnocks the target back 1\nhex; no retaliation",
@@ -13032,7 +13032,7 @@
 				"val": 0
 			},
 			"b1_combat_event_trigger": {
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "aomGreGrow",
 				"val": 2,
 				"description": "{Nine Heads}\n+2 Attack per enemy stack\ndestroyed (max +10)",
@@ -13121,7 +13121,7 @@
 				"icon": "aom/gre/abicons/giantStrength.png"
 			},
 			"b1_combat_event_trigger": {
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "aomGreToss",
 				"val": 25,
 				"description": "{Hurl}\n25%: throws the target 3\nhexes, +50% damage",
@@ -13361,7 +13361,7 @@
 				"val": 100
 			},
 			"vengeance": {
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "aomGreVengeance",
 				"val": 2,
 				"addInfo": {
@@ -13370,6 +13370,118 @@
 				"description": "{Patroclus' Vengeance}\nFirst stack lost: army +2\nAttack, +1 Speed",
 				"icon": "aom/gre/abicons/rage.png"
 			}
+		}
+	},
+	"aomGreRlKerkopes": {
+		"name": {
+			"singular": "Kerkopes Monkey",
+			"plural": "Kerkopes Monkeys"
+		},
+		"description": "The Kerkopes brothers, turned into monkeys by Zeus: light-fingered, they steal whatever good things others carry. Called only by the Skull of the Kerkopes.",
+		"faction": "neutral",
+		"level": 1,
+		"cost": {
+			"gold": 10
+		},
+		"speed": 8,
+		"hitPoints": 6,
+		"attack": 4,
+		"defense": 2,
+		"damage": {
+			"min": 1,
+			"max": 3
+		},
+		"doubleWide": false,
+		"growth": 0,
+		"special": true,
+		"excludeFromRandomization": true,
+		"advMapAmount": {
+			"min": 1,
+			"max": 4
+		},
+		"abilities": {
+			"strip": {
+				"type": "SPELL_AFTER_ATTACK",
+				"subtype": "dispelHelpful",
+				"val": 100,
+				"description": "{Light Fingers}\nStrips helpful spells from the target after attacking"
+			}
+		},
+		"graphics": {
+			"animation": "aom/gre/aomGreRlKerkopes/battle.json",
+			"iconLarge": "aom/gre/aomGreRlKerkopes/iconLarge.png",
+			"iconSmall": "aom/gre/aomGreRlKerkopes/iconSmall.png",
+			"animationTime": {
+				"walk": 1,
+				"attack": 1,
+				"idle": 10
+			},
+			"timeBetweenFidgets": 1
+		},
+		"aiValue": 80,
+		"fightValue": 80,
+		"sound": {
+			"attack": "aom/gre/aomGreRlKerkopes_attack.ogg",
+			"defend": "aom/gre/aomGreRlKerkopes_defend.ogg",
+			"wince": "aom/gre/aomGreRlKerkopes_wince.ogg",
+			"killed": "aom/gre/aomGreRlKerkopes_killed.ogg",
+			"move": "aom/gre/aomGreRlKerkopes_move.ogg"
+		}
+	},
+	"aomGreRlCybeleLion": {
+		"name": {
+			"singular": "Lion of Cybele",
+			"plural": "Lions of Cybele"
+		},
+		"description": "The lions that draw the chariot of Cybele, mother of the earth; struck down, they rise from the soil again. Called only by the Chariot of Cybele.",
+		"faction": "neutral",
+		"level": 4,
+		"cost": {
+			"gold": 10
+		},
+		"speed": 8,
+		"hitPoints": 55,
+		"attack": 12,
+		"defense": 9,
+		"damage": {
+			"min": 8,
+			"max": 12
+		},
+		"doubleWide": true,
+		"growth": 0,
+		"special": true,
+		"excludeFromRandomization": true,
+		"advMapAmount": {
+			"min": 1,
+			"max": 4
+		},
+		"abilities": {
+			"rebirth": {
+				"type": "BATTLE_EVENT_TRIGGER",
+				"subtype": "rebirth",
+				"val": 100,
+				"description": "{Child of the Earth}\nRises again once after the stack falls"
+			}
+		},
+		"graphics": {
+			"animation": "aom/gre/aomGreRlCybeleLion/battle.json",
+			"iconLarge": "aom/gre/aomGreRlCybeleLion/iconLarge.png",
+			"iconSmall": "aom/gre/aomGreRlCybeleLion/iconSmall.png",
+			"animationTime": {
+				"walk": 1,
+				"attack": 1,
+				"idle": 10
+			},
+			"timeBetweenFidgets": 1
+		},
+		"aiValue": 700,
+		"fightValue": 700,
+		"sound": {
+			"attack": "aom/gre/aomGreRlCybeleLion_attack.ogg",
+			"defend": "aom/gre/aomGreRlCybeleLion_defend.ogg",
+			"wince": "aom/gre/aomGreRlCybeleLion_wince.ogg",
+			"killed": "aom/gre/aomGreRlCybeleLion_killed.ogg",
+			"move": "aom/gre/aomGreRlCybeleLion_move.ogg"
 		}
 	}
 }

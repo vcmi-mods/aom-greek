@@ -1,5 +1,5 @@
 -- Stronger with each kill (Heracles' Twelve Labours, the Hydra's nine heads): for each enemy stack destroyed by this blow (myth = myth units only), attack +val for the battle, up to +addInfo.cap.
-local Base = require("combat/combatScript")
+local Base = require("battleEvent/battleEvent")
 local G = require("aom-greek:combat/aomGreLib")
 local Script = setmetatable({}, {__index = Base})
 Script.__index = Script

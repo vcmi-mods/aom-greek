@@ -1,0 +1,37 @@
+{
+	"basepath": "aom/gre/artifacts/map/",
+	"images": [
+		{
+			"frame": 0,
+			"file": "aomGreRlArtemisBow_0.png"
+		},
+		{
+			"frame": 1,
+			"file": "aomGreRlArtemisBow_1.png"
+		},
+		{
+			"frame": 2,
+			"file": "aomGreRlArtemisBow_2.png"
+		},
+		{
+			"frame": 3,
+			"file": "aomGreRlArtemisBow_3.png"
+		},
+		{
+			"frame": 4,
+			"file": "aomGreRlArtemisBow_4.png"
+		},
+		{
+			"frame": 5,
+			"file": "aomGreRlArtemisBow_5.png"
+		},
+		{
+			"frame": 6,
+			"file": "aomGreRlArtemisBow_6.png"
+		},
+		{
+			"frame": 7,
+			"file": "aomGreRlArtemisBow_7.png"
+		}
+	]
+}

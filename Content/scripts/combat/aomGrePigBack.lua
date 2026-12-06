@@ -1,16 +1,16 @@
 -- On the pig created by Swine Curse (attached by spells/aomGrePig.lua): remaining rounds decrease by one at the start of each round; at 0 it turns back into the original creature in proportion to the pig's remaining health (in place, or next to it if there is no room).
 --   val = total health before the curse; addInfo: creature original creature, left remaining rounds.
-local Base = require("combat/combatScript")
+local Base = require("battleEvent/battleEvent")
 local Script = setmetatable({}, {__index = Base})
 Script.__index = Script
 
 function Script:onRoundStart(server, battle, unit)
 	if not unit:isAlive() or unit:isGhost() then return end
 	local left = (self.left or 1) - 1
-	local old = unit:getBonuses({ type = "COMBAT_EVENT_TRIGGER" }):filter(function(b) return b:getStacking() == "aomGrePigBack" end)
+	local old = unit:getBonuses({ type = "BATTLE_EVENT_TRIGGER" }):filter(function(b) return b:getStacking() == "aomGrePigBack" end)
 	if left > 0 then
 		server:removeUnitBonuses(battle, unit, old)
-		server:addUnitBonus(battle, unit, { type = "COMBAT_EVENT_TRIGGER", subtype = "aomGrePigBack", val = self.val, duration = ENUM.BonusDuration.oneBattle, hidden = true,
+		server:addUnitBonus(battle, unit, { type = "BATTLE_EVENT_TRIGGER", subtype = "aomGrePigBack", val = self.val, duration = ENUM.BonusDuration.oneBattle, hidden = true,
 			sourceType = ENUM.BonusSource.other, valueType = ENUM.BonusValueType.baseNumber, stacking = "aomGrePigBack", addInfo = { creature = self.creature, left = left } }, false)
 		return
 	end

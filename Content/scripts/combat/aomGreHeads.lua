@@ -1,6 +1,6 @@
 -- Growing heads (three Scylla forms): grows a head at the start of each round, up to addInfo.max (default 3); each head gives attack +val and one more retaliation.
 -- Not during the round it was seared by Iolaus (AOM_GRE_SEARED).
-local Base = require("combat/combatScript")
+local Base = require("battleEvent/battleEvent")
 local G = require("aom-greek:combat/aomGreLib")
 local Script = setmetatable({}, {__index = Base})
 Script.__index = Script

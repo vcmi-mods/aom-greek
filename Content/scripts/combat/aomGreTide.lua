@@ -1,7 +1,7 @@
 --- Lord of the Seas (Poseidon's hero specialty, on the hero and carried by the whole army): at battle start a wave crashes into the enemy (once per side),
 --- enemy ground stacks (not flying, not machines or towers) take val x hero level damage (water-immune ones are unharmed), and single-hex ones are pushed back 1 hex away from your side.
 --- Hero level is read from the hidden marker AOM_GRE_HEROLV (val 1 with updater TIMES_HERO_LEVEL in the specialty). The army's speed +1 is in the specialty JSON.
-local Base = require("combat/combatScript")
+local Base = require("battleEvent/battleEvent")
 local G = require("aom-greek:combat/aomGreLib")
 local Script = setmetatable({}, {__index = Base})
 Script.__index = Script

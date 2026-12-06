@@ -431,5 +431,1028 @@
 			"map": "aom/gre/artifacts/map/aomGreOlympusGifts.json",
 			"scenarioBonus": "aom/gre/artifacts/bonus/aomGreOlympusGifts.png"
 		}
+	},
+	"aomGreRlAnvil": {
+		"text": {
+			"name": "Anvil of Hephaestus",
+			"description": "{Anvil of Hephaestus}\n\nYour war machines +4 Attack and +4 Defense.\n\nPart of the Altar of Olympus.",
+			"event": "The anvil of Hephaestus, still warm from the forge. Zeus's thunderbolts and the armour of Achilles were beaten out on it."
+		},
+		"type": [
+			"HERO"
+		],
+		"slot": "MISC",
+		"class": "MINOR",
+		"value": 4000,
+		"bonuses": {
+			"atk": {
+				"type": "PRIMARY_SKILL",
+				"val": 4,
+				"valueType": "BASE_NUMBER",
+				"subtype": "attack",
+				"limiters": [
+					{
+						"type": "HAS_ANOTHER_BONUS_LIMITER",
+						"bonusType": "SIEGE_WEAPON"
+					}
+				]
+			},
+			"def": {
+				"type": "PRIMARY_SKILL",
+				"val": 4,
+				"valueType": "BASE_NUMBER",
+				"subtype": "defence",
+				"limiters": [
+					{
+						"type": "HAS_ANOTHER_BONUS_LIMITER",
+						"bonusType": "SIEGE_WEAPON"
+					}
+				]
+			}
+		},
+		"graphics": {
+			"image": "aom/gre/artifacts/backpack/aomGreRlAnvil.png",
+			"map": "aom/gre/artifacts/map/aomGreRlAnvil.json",
+			"scenarioBonus": "aom/gre/artifacts/bonus/aomGreRlAnvil.png"
+		}
+	},
+	"aomGreRlThyrsus": {
+		"text": {
+			"name": "Thyrsus of Dionysus",
+			"description": "{Thyrsus of Dionysus}\n\nYour troops regain 15 health each round.\n\nPart of the Altar of Olympus.",
+			"event": "A fennel staff wound with ivy and tipped with a pine cone. When the Maenads struck the ground with it, milk and wine welled up."
+		},
+		"type": [
+			"HERO"
+		],
+		"slot": "MISC",
+		"class": "MINOR",
+		"value": 4500,
+		"bonuses": {
+			"regen": {
+				"type": "HP_REGENERATION",
+				"val": 15,
+				"valueType": "BASE_NUMBER"
+			}
+		},
+		"graphics": {
+			"image": "aom/gre/artifacts/backpack/aomGreRlThyrsus.png",
+			"map": "aom/gre/artifacts/map/aomGreRlThyrsus.json",
+			"scenarioBonus": "aom/gre/artifacts/bonus/aomGreRlThyrsus.png"
+		}
+	},
+	"aomGreRlKylix": {
+		"text": {
+			"name": "Kylix of Dionysus",
+			"description": "{Kylix of Dionysus}\n\nAt the start of battle your most valuable stack and the allies within 2 hexes put on Bronze: -35% damage taken for 3 rounds.\n\nPart of the Altar of Olympus.",
+			"event": "A golden cup brimming with dark red wine. One draught and the skin grows hard as bronze, proof against blade and spear."
+		},
+		"type": [
+			"HERO"
+		],
+		"slot": "MISC",
+		"class": "MINOR",
+		"value": 4500,
+		"bonuses": {
+			"bronze": {
+				"type": "BATTLE_EVENT_TRIGGER",
+				"subtype": "aomGreRelic",
+				"val": 1,
+				"valueType": "BASE_NUMBER",
+				"hidden": true,
+				"stacking": "aomGreRelic_kylix",
+				"addInfo": {
+					"mode": "kylix"
+				}
+			}
+		},
+		"graphics": {
+			"image": "aom/gre/artifacts/backpack/aomGreRlKylix.png",
+			"map": "aom/gre/artifacts/map/aomGreRlKylix.json",
+			"scenarioBonus": "aom/gre/artifacts/bonus/aomGreRlKylix.png"
+		}
+	},
+	"aomGreRlLyre": {
+		"text": {
+			"name": "Lyre of Apollo",
+			"description": "{Lyre of Apollo}\n\nYour troops +1 Morale; harmful spells on your troops last 1 round less.\n\nPart of the Altar of Olympus.",
+			"event": "A golden lyre with sun-ray ornaments. At a touch of Apollo's strings, bewitched minds come back to themselves."
+		},
+		"type": [
+			"HERO"
+		],
+		"slot": "NECK",
+		"class": "MINOR",
+		"value": 5000,
+		"bonuses": {
+			"morale": {
+				"type": "MORALE",
+				"val": 1,
+				"valueType": "BASE_NUMBER"
+			},
+			"mind": {
+				"type": "BATTLE_EVENT_TRIGGER",
+				"subtype": "aomGreRelic",
+				"val": 1,
+				"valueType": "BASE_NUMBER",
+				"hidden": true,
+				"stacking": "aomGreRelic_lyre",
+				"addInfo": {
+					"mode": "lyre"
+				}
+			}
+		},
+		"graphics": {
+			"image": "aom/gre/artifacts/backpack/aomGreRlLyre.png",
+			"map": "aom/gre/artifacts/map/aomGreRlLyre.json",
+			"scenarioBonus": "aom/gre/artifacts/bonus/aomGreRlLyre.png"
+		}
+	},
+	"aomGreRlArtemisBow": {
+		"text": {
+			"name": "Bow of Artemis",
+			"description": "{Bow of Artemis}\n\nYour shooters +3 Attack.\n\nPart of the Altar of Olympus.",
+			"event": "A silver bow with a crescent moon on it. With it the huntress Artemis shot down the giant Orion."
+		},
+		"type": [
+			"HERO"
+		],
+		"slot": "LEFT_HAND",
+		"class": "MAJOR",
+		"value": 7000,
+		"bonuses": {
+			"atk": {
+				"type": "PRIMARY_SKILL",
+				"val": 3,
+				"valueType": "BASE_NUMBER",
+				"subtype": "attack",
+				"limiters": [
+					{
+						"type": "HAS_ANOTHER_BONUS_LIMITER",
+						"bonusType": "SHOOTER"
+					}
+				]
+			}
+		},
+		"graphics": {
+			"image": "aom/gre/artifacts/backpack/aomGreRlArtemisBow.png",
+			"map": "aom/gre/artifacts/map/aomGreRlArtemisBow.json",
+			"scenarioBonus": "aom/gre/artifacts/bonus/aomGreRlArtemisBow.png"
+		}
+	},
+	"aomGreRlDemeterThrone": {
+		"text": {
+			"name": "Throne of Demeter",
+			"description": "{Throne of Demeter}\n\n+1 wood and +1 ore per day.\n\nPart of the Altar of Olympus.",
+			"event": "A small golden throne carved with ears of wheat. While Demeter sat on it, the earth bore rich harvests."
+		},
+		"type": [
+			"HERO"
+		],
+		"slot": "MISC",
+		"class": "MINOR",
+		"value": 4500,
+		"bonuses": {
+			"wood": {
+				"type": "GENERATE_RESOURCE",
+				"val": 1,
+				"valueType": "BASE_NUMBER",
+				"subtype": "wood"
+			},
+			"ore": {
+				"type": "GENERATE_RESOURCE",
+				"val": 1,
+				"valueType": "BASE_NUMBER",
+				"subtype": "ore"
+			}
+		},
+		"graphics": {
+			"image": "aom/gre/artifacts/backpack/aomGreRlDemeterThrone.png",
+			"map": "aom/gre/artifacts/map/aomGreRlDemeterThrone.json",
+			"scenarioBonus": "aom/gre/artifacts/bonus/aomGreRlDemeterThrone.png"
+		}
+	},
+	"aomGreRlCornucopia": {
+		"text": {
+			"name": "Cornucopia",
+			"description": "{Cornucopia}\n\n+500 gold per day.\n\nPart of the Altar of Olympus.",
+			"event": "A horn that never empties, spilling fruit and grain. Win it back at any price."
+		},
+		"type": [
+			"HERO"
+		],
+		"slot": "MISC",
+		"class": "MAJOR",
+		"value": 7000,
+		"bonuses": {
+			"gold": {
+				"type": "GENERATE_RESOURCE",
+				"val": 500,
+				"valueType": "BASE_NUMBER",
+				"subtype": "gold"
+			}
+		},
+		"graphics": {
+			"image": "aom/gre/artifacts/backpack/aomGreRlCornucopia.png",
+			"map": "aom/gre/artifacts/map/aomGreRlCornucopia.json",
+			"scenarioBonus": "aom/gre/artifacts/bonus/aomGreRlCornucopia.png"
+		}
+	},
+	"aomGreRlHestiaHearth": {
+		"text": {
+			"name": "Hearth of Hestia",
+			"description": "{Hearth of Hestia}\n\nThe town the hero is in: +2 weekly growth of level 1-3 creatures.\n\nPart of the Altar of Olympus.",
+			"event": "A stone hearth whose fire never goes out. Hestia watches over every household; while the hearth burns, the house grows."
+		},
+		"type": [
+			"HERO"
+		],
+		"slot": "MISC",
+		"class": "MAJOR",
+		"value": 7000,
+		"bonuses": {
+			"g1": {
+				"type": "CREATURE_GROWTH",
+				"val": 2,
+				"valueType": "BASE_NUMBER",
+				"subtype": "creatureLevel1",
+				"propagator": "TOWN_AND_VISITOR"
+			},
+			"g2": {
+				"type": "CREATURE_GROWTH",
+				"val": 2,
+				"valueType": "BASE_NUMBER",
+				"subtype": "creatureLevel2",
+				"propagator": "TOWN_AND_VISITOR"
+			},
+			"g3": {
+				"type": "CREATURE_GROWTH",
+				"val": 2,
+				"valueType": "BASE_NUMBER",
+				"subtype": "creatureLevel3",
+				"propagator": "TOWN_AND_VISITOR"
+			}
+		},
+		"graphics": {
+			"image": "aom/gre/artifacts/backpack/aomGreRlHestiaHearth.png",
+			"map": "aom/gre/artifacts/map/aomGreRlHestiaHearth.json",
+			"scenarioBonus": "aom/gre/artifacts/bonus/aomGreRlHestiaHearth.png"
+		}
+	},
+	"aomGreRlOlympusAltar": {
+		"text": {
+			"name": "Altar of Olympus",
+			"description": "{Altar of Olympus}\n\nYour war machines +4 Attack and +4 Defense. Your troops regain 15 health each round. At the start of battle your most valuable stack and the allies within 2 hexes put on Bronze: -35% damage taken for 3 rounds. Your troops +1 Morale; harmful spells on your troops last 1 round less. Your shooters +3 Attack. +1 wood and +1 ore per day. +500 gold per day. The town the hero is in: +2 weekly growth of level 1-3 creatures.\nAltar of the gods: your myth units another +2 Attack and +2 Defense.\n\nCombined from Anvil of Hephaestus, Thyrsus of Dionysus, Kylix of Dionysus, Lyre of Apollo, Bow of Artemis, Throne of Demeter, Cornucopia, Hearth of Hestia.\n(The parts are used up when combined.)",
+			"event": "The eight sacred vessels join into a marble altar and the holy fire kindles by itself. Every god on Olympus turns to look."
+		},
+		"type": [
+			"HERO"
+		],
+		"slot": "MISC",
+		"class": "RELIC",
+		"value": 60000,
+		"bonuses": {
+			"Anvil_atk": {
+				"type": "PRIMARY_SKILL",
+				"val": 4,
+				"valueType": "BASE_NUMBER",
+				"subtype": "attack",
+				"limiters": [
+					{
+						"type": "HAS_ANOTHER_BONUS_LIMITER",
+						"bonusType": "SIEGE_WEAPON"
+					}
+				]
+			},
+			"Anvil_def": {
+				"type": "PRIMARY_SKILL",
+				"val": 4,
+				"valueType": "BASE_NUMBER",
+				"subtype": "defence",
+				"limiters": [
+					{
+						"type": "HAS_ANOTHER_BONUS_LIMITER",
+						"bonusType": "SIEGE_WEAPON"
+					}
+				]
+			},
+			"Thyrsus_regen": {
+				"type": "HP_REGENERATION",
+				"val": 15,
+				"valueType": "BASE_NUMBER"
+			},
+			"Kylix_bronze": {
+				"type": "BATTLE_EVENT_TRIGGER",
+				"subtype": "aomGreRelic",
+				"val": 1,
+				"valueType": "BASE_NUMBER",
+				"hidden": true,
+				"stacking": "aomGreRelic_kylix",
+				"addInfo": {
+					"mode": "kylix"
+				}
+			},
+			"Lyre_morale": {
+				"type": "MORALE",
+				"val": 1,
+				"valueType": "BASE_NUMBER"
+			},
+			"Lyre_mind": {
+				"type": "BATTLE_EVENT_TRIGGER",
+				"subtype": "aomGreRelic",
+				"val": 1,
+				"valueType": "BASE_NUMBER",
+				"hidden": true,
+				"stacking": "aomGreRelic_lyre",
+				"addInfo": {
+					"mode": "lyre"
+				}
+			},
+			"ArtemisBow_atk": {
+				"type": "PRIMARY_SKILL",
+				"val": 3,
+				"valueType": "BASE_NUMBER",
+				"subtype": "attack",
+				"limiters": [
+					{
+						"type": "HAS_ANOTHER_BONUS_LIMITER",
+						"bonusType": "SHOOTER"
+					}
+				]
+			},
+			"DemeterThrone_wood": {
+				"type": "GENERATE_RESOURCE",
+				"val": 1,
+				"valueType": "BASE_NUMBER",
+				"subtype": "wood"
+			},
+			"DemeterThrone_ore": {
+				"type": "GENERATE_RESOURCE",
+				"val": 1,
+				"valueType": "BASE_NUMBER",
+				"subtype": "ore"
+			},
+			"Cornucopia_gold": {
+				"type": "GENERATE_RESOURCE",
+				"val": 500,
+				"valueType": "BASE_NUMBER",
+				"subtype": "gold"
+			},
+			"HestiaHearth_g1": {
+				"type": "CREATURE_GROWTH",
+				"val": 2,
+				"valueType": "BASE_NUMBER",
+				"subtype": "creatureLevel1",
+				"propagator": "TOWN_AND_VISITOR"
+			},
+			"HestiaHearth_g2": {
+				"type": "CREATURE_GROWTH",
+				"val": 2,
+				"valueType": "BASE_NUMBER",
+				"subtype": "creatureLevel2",
+				"propagator": "TOWN_AND_VISITOR"
+			},
+			"HestiaHearth_g3": {
+				"type": "CREATURE_GROWTH",
+				"val": 2,
+				"valueType": "BASE_NUMBER",
+				"subtype": "creatureLevel3",
+				"propagator": "TOWN_AND_VISITOR"
+			},
+			"mAtk": {
+				"type": "PRIMARY_SKILL",
+				"val": 2,
+				"valueType": "BASE_NUMBER",
+				"subtype": "attack",
+				"limiters": [
+					{
+						"type": "HAS_ANOTHER_BONUS_LIMITER",
+						"bonusType": "AOM_MYTH"
+					}
+				]
+			},
+			"mDef": {
+				"type": "PRIMARY_SKILL",
+				"val": 2,
+				"valueType": "BASE_NUMBER",
+				"subtype": "defence",
+				"limiters": [
+					{
+						"type": "HAS_ANOTHER_BONUS_LIMITER",
+						"bonusType": "AOM_MYTH"
+					}
+				]
+			}
+		},
+		"graphics": {
+			"image": "aom/gre/artifacts/backpack/aomGreRlOlympusAltar.png",
+			"map": "aom/gre/artifacts/map/aomGreRlOlympusAltar.json",
+			"scenarioBonus": "aom/gre/artifacts/bonus/aomGreRlOlympusAltar.png"
+		},
+		"components": [
+			"aomGreRlAnvil",
+			"aomGreRlThyrsus",
+			"aomGreRlKylix",
+			"aomGreRlLyre",
+			"aomGreRlArtemisBow",
+			"aomGreRlDemeterThrone",
+			"aomGreRlCornucopia",
+			"aomGreRlHestiaHearth"
+		],
+		"fusedComponents": true
+	},
+	"aomGreRlArgoProw": {
+		"text": {
+			"name": "Prow of the Argo",
+			"description": "{Prow of the Argo}\n\n+500 sea movement; embarking and landing no longer use up all movement.\n\nPart of the Golden Fleece.",
+			"event": "The carved prow of the Argo, into which Athena set a speaking beam of Dodona oak. Jason's heroes sailed it to fetch the Golden Fleece."
+		},
+		"type": [
+			"HERO"
+		],
+		"slot": "MISC",
+		"class": "MINOR",
+		"value": 4000,
+		"bonuses": {
+			"sea": {
+				"type": "MOVEMENT",
+				"val": 500,
+				"valueType": "ADDITIVE_VALUE",
+				"subtype": "heroMovementSea"
+			},
+			"board": {
+				"type": "FREE_SHIP_BOARDING",
+				"val": 0,
+				"valueType": "BASE_NUMBER"
+			}
+		},
+		"graphics": {
+			"image": "aom/gre/artifacts/backpack/aomGreRlArgoProw.png",
+			"map": "aom/gre/artifacts/map/aomGreRlArgoProw.json",
+			"scenarioBonus": "aom/gre/artifacts/bonus/aomGreRlArgoProw.png"
+		}
+	},
+	"aomGreRlOrpheusHead": {
+		"text": {
+			"name": "Head of Orpheus",
+			"description": "{Head of Orpheus}\n\n+2 sight radius; you see the exact numbers of nearby creatures and heroes (Visions, range by Spell Power).\n\nPart of the Golden Fleece.",
+			"event": "When Orpheus was torn apart, his head floated down to Lesbos, still singing, singing of things others could not see."
+		},
+		"type": [
+			"HERO"
+		],
+		"slot": "MISC",
+		"class": "MINOR",
+		"value": 4500,
+		"bonuses": {
+			"sight": {
+				"type": "SIGHT_RADIUS",
+				"val": 2,
+				"valueType": "BASE_NUMBER"
+			},
+			"visions": {
+				"type": "VISIONS",
+				"val": 1,
+				"valueType": "BASE_NUMBER"
+			}
+		},
+		"graphics": {
+			"image": "aom/gre/artifacts/backpack/aomGreRlOrpheusHead.png",
+			"map": "aom/gre/artifacts/map/aomGreRlOrpheusHead.json",
+			"scenarioBonus": "aom/gre/artifacts/bonus/aomGreRlOrpheusHead.png"
+		}
+	},
+	"aomGreRlGlaucusBook": {
+		"text": {
+			"name": "Prophecies of Glaucus",
+			"description": "{Prophecies of Glaucus}\n\n+10% chance to learn spells the enemy hero casts.\n\nPart of the Golden Fleece.",
+			"event": "The prophecy scroll of the sea-god Glaucus, tangled with seaweed. He ate a magic herb, became a god of the sea and could tell what was to come."
+		},
+		"type": [
+			"HERO"
+		],
+		"slot": "MISC",
+		"class": "MINOR",
+		"value": 4000,
+		"bonuses": {
+			"learn": {
+				"type": "LEARN_BATTLE_SPELL_CHANCE",
+				"val": 10,
+				"valueType": "BASE_NUMBER"
+			}
+		},
+		"graphics": {
+			"image": "aom/gre/artifacts/backpack/aomGreRlGlaucusBook.png",
+			"map": "aom/gre/artifacts/map/aomGreRlGlaucusBook.json",
+			"scenarioBonus": "aom/gre/artifacts/bonus/aomGreRlGlaucusBook.png"
+		}
+	},
+	"aomGreRlHarmonia": {
+		"text": {
+			"name": "Necklace of Harmonia",
+			"description": "{Necklace of Harmonia}\n\n+250 gold per day.\n\nPart of the Golden Fleece.",
+			"event": "A gold necklace with serpent clasps and red gems, Hephaestus's wedding gift to Harmonia. Every owner after her was cursed by it."
+		},
+		"type": [
+			"HERO"
+		],
+		"slot": "NECK",
+		"class": "MINOR",
+		"value": 4000,
+		"bonuses": {
+			"gold": {
+				"type": "GENERATE_RESOURCE",
+				"val": 250,
+				"valueType": "BASE_NUMBER",
+				"subtype": "gold"
+			}
+		},
+		"graphics": {
+			"image": "aom/gre/artifacts/backpack/aomGreRlHarmonia.png",
+			"map": "aom/gre/artifacts/map/aomGreRlHarmonia.json",
+			"scenarioBonus": "aom/gre/artifacts/bonus/aomGreRlHarmonia.png"
+		}
+	},
+	"aomGreRlPygmalion": {
+		"text": {
+			"name": "Statue of Pygmalion",
+			"description": "{Statue of Pygmalion}\n\nYour level 1-2 troops +20% health.\n\nPart of the Golden Fleece.",
+			"event": "A white marble maiden. The sculptor Pygmalion fell in love with her, and Aphrodite gave the stone flesh and blood."
+		},
+		"type": [
+			"HERO"
+		],
+		"slot": "MISC",
+		"class": "MINOR",
+		"value": 4500,
+		"bonuses": {
+			"hp": {
+				"type": "STACK_HEALTH",
+				"val": 20,
+				"valueType": "PERCENT_TO_BASE",
+				"limiters": [
+					{
+						"type": "CREATURE_LEVEL_LIMITER",
+						"minLevel": 1,
+						"maxLevel": 2
+					}
+				]
+			}
+		},
+		"graphics": {
+			"image": "aom/gre/artifacts/backpack/aomGreRlPygmalion.png",
+			"map": "aom/gre/artifacts/map/aomGreRlPygmalion.json",
+			"scenarioBonus": "aom/gre/artifacts/bonus/aomGreRlPygmalion.png"
+		}
+	},
+	"aomGreRlCharonObol": {
+		"text": {
+			"name": "Obol of Charon",
+			"description": "{Obol of Charon}\n\nSurrender costs 30% less.\n\nPart of the Golden Fleece.",
+			"event": "A silver coin engraved with a ferryman. The dead were buried with one in the mouth to pay Charon at the river crossing."
+		},
+		"type": [
+			"HERO"
+		],
+		"slot": "MISC",
+		"class": "MINOR",
+		"value": 4000,
+		"bonuses": {
+			"surrender": {
+				"type": "SURRENDER_DISCOUNT",
+				"val": 30,
+				"valueType": "BASE_NUMBER"
+			}
+		},
+		"graphics": {
+			"image": "aom/gre/artifacts/backpack/aomGreRlCharonObol.png",
+			"map": "aom/gre/artifacts/map/aomGreRlCharonObol.json",
+			"scenarioBonus": "aom/gre/artifacts/bonus/aomGreRlCharonObol.png"
+		}
+	},
+	"aomGreRlSestosTower": {
+		"text": {
+			"name": "Tower of Sestos",
+			"description": "{Tower of Sestos}\n\nWhen defending a town, your arrow towers deal double damage to myth units.\n\nPart of the Golden Fleece.",
+			"event": "A stone tower on the strait with a lamp on top. Every night Hero lit it here so Leander could swim across to her."
+		},
+		"type": [
+			"HERO"
+		],
+		"slot": "MISC",
+		"class": "MINOR",
+		"value": 4000,
+		"bonuses": {
+			"towers": {
+				"type": "BATTLE_EVENT_TRIGGER",
+				"subtype": "aomGreRelic",
+				"val": 1,
+				"valueType": "BASE_NUMBER",
+				"hidden": true,
+				"stacking": "aomGreRelic_sestos",
+				"addInfo": {
+					"mode": "sestos"
+				}
+			}
+		},
+		"graphics": {
+			"image": "aom/gre/artifacts/backpack/aomGreRlSestosTower.png",
+			"map": "aom/gre/artifacts/map/aomGreRlSestosTower.json",
+			"scenarioBonus": "aom/gre/artifacts/bonus/aomGreRlSestosTower.png"
+		}
+	},
+	"aomGreRlGoldenFleece": {
+		"text": {
+			"name": "Golden Fleece",
+			"description": "{Golden Fleece}\n\n+500 sea movement; embarking and landing no longer use up all movement. +2 sight radius; you see the exact numbers of nearby creatures and heroes (Visions, range by Spell Power). +10% chance to learn spells the enemy hero casts. +250 gold per day. Your level 1-2 troops +20% health. Surrender costs 30% less. When defending a town, your arrow towers deal double damage to myth units.\nGlory of the voyage: the hero gains 10% more experience; whirlpools no longer take troops.\n\nCombined from Prow of the Argo, Head of Orpheus, Prophecies of Glaucus, Necklace of Harmonia, Statue of Pygmalion, Obol of Charon, Tower of Sestos.\n(The parts are used up when combined.)",
+			"event": "The seven relics of the voyage join into a shining golden fleece hung on an oak branch: the very fleece Jason carried home from Colchis."
+		},
+		"type": [
+			"HERO"
+		],
+		"slot": "MISC",
+		"class": "RELIC",
+		"value": 45000,
+		"bonuses": {
+			"ArgoProw_sea": {
+				"type": "MOVEMENT",
+				"val": 500,
+				"valueType": "ADDITIVE_VALUE",
+				"subtype": "heroMovementSea"
+			},
+			"ArgoProw_board": {
+				"type": "FREE_SHIP_BOARDING",
+				"val": 0,
+				"valueType": "BASE_NUMBER"
+			},
+			"OrpheusHead_sight": {
+				"type": "SIGHT_RADIUS",
+				"val": 2,
+				"valueType": "BASE_NUMBER"
+			},
+			"OrpheusHead_visions": {
+				"type": "VISIONS",
+				"val": 1,
+				"valueType": "BASE_NUMBER"
+			},
+			"GlaucusBook_learn": {
+				"type": "LEARN_BATTLE_SPELL_CHANCE",
+				"val": 10,
+				"valueType": "BASE_NUMBER"
+			},
+			"Harmonia_gold": {
+				"type": "GENERATE_RESOURCE",
+				"val": 250,
+				"valueType": "BASE_NUMBER",
+				"subtype": "gold"
+			},
+			"Pygmalion_hp": {
+				"type": "STACK_HEALTH",
+				"val": 20,
+				"valueType": "PERCENT_TO_BASE",
+				"limiters": [
+					{
+						"type": "CREATURE_LEVEL_LIMITER",
+						"minLevel": 1,
+						"maxLevel": 2
+					}
+				]
+			},
+			"CharonObol_surrender": {
+				"type": "SURRENDER_DISCOUNT",
+				"val": 30,
+				"valueType": "BASE_NUMBER"
+			},
+			"SestosTower_towers": {
+				"type": "BATTLE_EVENT_TRIGGER",
+				"subtype": "aomGreRelic",
+				"val": 1,
+				"valueType": "BASE_NUMBER",
+				"hidden": true,
+				"stacking": "aomGreRelic_sestos",
+				"addInfo": {
+					"mode": "sestos"
+				}
+			},
+			"xp": {
+				"type": "HERO_EXPERIENCE_GAIN_PERCENT",
+				"val": 10,
+				"valueType": "BASE_NUMBER"
+			},
+			"whirl": {
+				"type": "WHIRLPOOL_PROTECTION",
+				"val": 0,
+				"valueType": "BASE_NUMBER"
+			}
+		},
+		"graphics": {
+			"image": "aom/gre/artifacts/backpack/aomGreRlGoldenFleece.png",
+			"map": "aom/gre/artifacts/map/aomGreRlGoldenFleece.json",
+			"scenarioBonus": "aom/gre/artifacts/bonus/aomGreRlGoldenFleece.png"
+		},
+		"components": [
+			"aomGreRlArgoProw",
+			"aomGreRlOrpheusHead",
+			"aomGreRlGlaucusBook",
+			"aomGreRlHarmonia",
+			"aomGreRlPygmalion",
+			"aomGreRlCharonObol",
+			"aomGreRlSestosTower"
+		],
+		"fusedComponents": true
+	},
+	"aomGreRlEchidnaScale": {
+		"text": {
+			"name": "Scale of Echidna",
+			"description": "{Scale of Echidna}\n\nYour myth units +10% health.\n\nPart of the Nest of Echidna.",
+			"event": "A huge iridescent green scale. Half woman, half serpent, Echidna was the mother of monsters: the Hydra and Cerberus were her children."
+		},
+		"type": [
+			"HERO"
+		],
+		"slot": "MISC",
+		"class": "MAJOR",
+		"value": 6000,
+		"bonuses": {
+			"hp": {
+				"type": "STACK_HEALTH",
+				"val": 10,
+				"valueType": "PERCENT_TO_BASE",
+				"limiters": [
+					{
+						"type": "HAS_ANOTHER_BONUS_LIMITER",
+						"bonusType": "AOM_MYTH"
+					}
+				]
+			}
+		},
+		"graphics": {
+			"image": "aom/gre/artifacts/backpack/aomGreRlEchidnaScale.png",
+			"map": "aom/gre/artifacts/map/aomGreRlEchidnaScale.json",
+			"scenarioBonus": "aom/gre/artifacts/bonus/aomGreRlEchidnaScale.png"
+		}
+	},
+	"aomGreRlCerberusTail": {
+		"text": {
+			"name": "Tail of Cerberus",
+			"description": "{Tail of Cerberus}\n\nYour spellcasting troops +1 cast.\n\nPart of the Nest of Echidna.",
+			"event": "The tail of Cerberus, tipped with a living snake. He guards the gate of Hades and lets no dead man out."
+		},
+		"type": [
+			"HERO"
+		],
+		"slot": "MISC",
+		"class": "MAJOR",
+		"value": 6000,
+		"bonuses": {
+			"casts": {
+				"type": "CASTS",
+				"val": 1,
+				"valueType": "BASE_NUMBER",
+				"limiters": [
+					{
+						"type": "HAS_ANOTHER_BONUS_LIMITER",
+						"bonusType": "SPELLCASTER"
+					}
+				]
+			}
+		},
+		"graphics": {
+			"image": "aom/gre/artifacts/backpack/aomGreRlCerberusTail.png",
+			"map": "aom/gre/artifacts/map/aomGreRlCerberusTail.json",
+			"scenarioBonus": "aom/gre/artifacts/bonus/aomGreRlCerberusTail.png"
+		}
+	},
+	"aomGreRlCatoblepas": {
+		"text": {
+			"name": "Scale of the Catoblepas",
+			"description": "{Scale of the Catoblepas}\n\nYour myth units take 15% less ranged damage.\n\nPart of the Nest of Echidna.",
+			"event": "A thick grey-brown armoured scale. The Catoblepas of the marshes has a head too heavy to lift; whoever meets its gaze dies."
+		},
+		"type": [
+			"HERO"
+		],
+		"slot": "MISC",
+		"class": "MINOR",
+		"value": 4000,
+		"bonuses": {
+			"ranged": {
+				"type": "GENERAL_DAMAGE_REDUCTION",
+				"val": 15,
+				"valueType": "BASE_NUMBER",
+				"subtype": "damageTypeRanged",
+				"limiters": [
+					{
+						"type": "HAS_ANOTHER_BONUS_LIMITER",
+						"bonusType": "AOM_MYTH"
+					}
+				]
+			}
+		},
+		"graphics": {
+			"image": "aom/gre/artifacts/backpack/aomGreRlCatoblepas.png",
+			"map": "aom/gre/artifacts/map/aomGreRlCatoblepas.json",
+			"scenarioBonus": "aom/gre/artifacts/bonus/aomGreRlCatoblepas.png"
+		}
+	},
+	"aomGreRlPandoraBox": {
+		"text": {
+			"name": "Pandora's Box",
+			"description": "{Pandora's Box}\n\nAt the start of battle a random enemy stack is struck by a random curse (one of Slow, Weakness, Curse, Sorrow, Misfortune, Blind).\n\nPart of the Nest of Echidna.",
+			"event": "A carved casket of dark wood, its lid open a crack and black smoke seeping out. Pandora could not help opening it, and every evil flew out into the world."
+		},
+		"type": [
+			"HERO"
+		],
+		"slot": "MISC",
+		"class": "MAJOR",
+		"value": 7000,
+		"bonuses": {
+			"curse": {
+				"type": "BATTLE_EVENT_TRIGGER",
+				"subtype": "aomGreRelic",
+				"val": 1,
+				"valueType": "BASE_NUMBER",
+				"hidden": true,
+				"stacking": "aomGreRelic_pandora",
+				"addInfo": {
+					"mode": "pandora"
+				}
+			}
+		},
+		"graphics": {
+			"image": "aom/gre/artifacts/backpack/aomGreRlPandoraBox.png",
+			"map": "aom/gre/artifacts/map/aomGreRlPandoraBox.json",
+			"scenarioBonus": "aom/gre/artifacts/bonus/aomGreRlPandoraBox.png"
+		}
+	},
+	"aomGreRlKerkopesSkull": {
+		"text": {
+			"name": "Skull of the Kerkopes",
+			"description": "{Skull of the Kerkopes}\n\nAt the start of battle 8 Kerkopes monkeys join you (their attacks strip helpful spells from the target).\n\nPart of the Nest of Echidna.",
+			"event": "A monkey skull with gold teeth. The Kerkopes brothers stole even Heracles's weapons, so Zeus turned them into monkeys."
+		},
+		"type": [
+			"HERO"
+		],
+		"slot": "MISC",
+		"class": "MINOR",
+		"value": 4500,
+		"bonuses": {
+			"summon": {
+				"type": "BATTLE_EVENT_TRIGGER",
+				"subtype": "aomGreRelic",
+				"val": 8,
+				"valueType": "BASE_NUMBER",
+				"hidden": true,
+				"stacking": "aomGreRelic_kerkopes",
+				"addInfo": {
+					"mode": "kerkopes"
+				}
+			}
+		},
+		"graphics": {
+			"image": "aom/gre/artifacts/backpack/aomGreRlKerkopesSkull.png",
+			"map": "aom/gre/artifacts/map/aomGreRlKerkopesSkull.json",
+			"scenarioBonus": "aom/gre/artifacts/bonus/aomGreRlKerkopesSkull.png"
+		}
+	},
+	"aomGreRlCybeleChariot": {
+		"text": {
+			"name": "Chariot of Cybele",
+			"description": "{Chariot of Cybele}\n\nAt the start of battle 2 lions of Cybele join you (each lion stack rises again once).\n\nPart of the Nest of Echidna.",
+			"event": "A small bronze chariot drawn by two lions. Cybele, mother of the earth, rode it through the mountains with lions clearing her way."
+		},
+		"type": [
+			"HERO"
+		],
+		"slot": "MISC",
+		"class": "MAJOR",
+		"value": 8000,
+		"bonuses": {
+			"summon": {
+				"type": "BATTLE_EVENT_TRIGGER",
+				"subtype": "aomGreRelic",
+				"val": 2,
+				"valueType": "BASE_NUMBER",
+				"hidden": true,
+				"stacking": "aomGreRelic_cybele",
+				"addInfo": {
+					"mode": "cybele"
+				}
+			}
+		},
+		"graphics": {
+			"image": "aom/gre/artifacts/backpack/aomGreRlCybeleChariot.png",
+			"map": "aom/gre/artifacts/map/aomGreRlCybeleChariot.json",
+			"scenarioBonus": "aom/gre/artifacts/bonus/aomGreRlCybeleChariot.png"
+		}
+	},
+	"aomGreRlEchidnaNest": {
+		"text": {
+			"name": "Nest of Echidna",
+			"description": "{Nest of Echidna}\n\nYour myth units +10% health. Your spellcasting troops +1 cast. Your myth units take 15% less ranged damage. At the start of battle a random enemy stack is struck by a random curse (one of Slow, Weakness, Curse, Sorrow, Misfortune, Blind). At the start of battle 8 Kerkopes monkeys join you (their attacks strip helpful spells from the target). At the start of battle 2 lions of Cybele join you (each lion stack rises again once).\nMother of monsters: twice as many monkeys and lions are called; your myth units ignore 10% of the target's defense.\n\nCombined from Scale of Echidna, Tail of Cerberus, Scale of the Catoblepas, Pandora's Box, Skull of the Kerkopes, Chariot of Cybele.\n(The parts are used up when combined.)",
+			"event": "The six relics of the monsters join into a nest of serpents holding three great mottled eggs. Echidna's children are about to hatch."
+		},
+		"type": [
+			"HERO"
+		],
+		"slot": "MISC",
+		"class": "RELIC",
+		"value": 50000,
+		"bonuses": {
+			"EchidnaScale_hp": {
+				"type": "STACK_HEALTH",
+				"val": 10,
+				"valueType": "PERCENT_TO_BASE",
+				"limiters": [
+					{
+						"type": "HAS_ANOTHER_BONUS_LIMITER",
+						"bonusType": "AOM_MYTH"
+					}
+				]
+			},
+			"CerberusTail_casts": {
+				"type": "CASTS",
+				"val": 1,
+				"valueType": "BASE_NUMBER",
+				"limiters": [
+					{
+						"type": "HAS_ANOTHER_BONUS_LIMITER",
+						"bonusType": "SPELLCASTER"
+					}
+				]
+			},
+			"Catoblepas_ranged": {
+				"type": "GENERAL_DAMAGE_REDUCTION",
+				"val": 15,
+				"valueType": "BASE_NUMBER",
+				"subtype": "damageTypeRanged",
+				"limiters": [
+					{
+						"type": "HAS_ANOTHER_BONUS_LIMITER",
+						"bonusType": "AOM_MYTH"
+					}
+				]
+			},
+			"PandoraBox_curse": {
+				"type": "BATTLE_EVENT_TRIGGER",
+				"subtype": "aomGreRelic",
+				"val": 1,
+				"valueType": "BASE_NUMBER",
+				"hidden": true,
+				"stacking": "aomGreRelic_pandora",
+				"addInfo": {
+					"mode": "pandora"
+				}
+			},
+			"KerkopesSkull_summon": {
+				"type": "BATTLE_EVENT_TRIGGER",
+				"subtype": "aomGreRelic",
+				"val": 16,
+				"valueType": "BASE_NUMBER",
+				"hidden": true,
+				"stacking": "aomGreRelic_kerkopes",
+				"addInfo": {
+					"mode": "kerkopes"
+				}
+			},
+			"CybeleChariot_summon": {
+				"type": "BATTLE_EVENT_TRIGGER",
+				"subtype": "aomGreRelic",
+				"val": 4,
+				"valueType": "BASE_NUMBER",
+				"hidden": true,
+				"stacking": "aomGreRelic_cybele",
+				"addInfo": {
+					"mode": "cybele"
+				}
+			},
+			"pierce": {
+				"type": "ENEMY_DEFENCE_REDUCTION",
+				"val": 10,
+				"valueType": "BASE_NUMBER",
+				"limiters": [
+					{
+						"type": "HAS_ANOTHER_BONUS_LIMITER",
+						"bonusType": "AOM_MYTH"
+					}
+				]
+			}
+		},
+		"graphics": {
+			"image": "aom/gre/artifacts/backpack/aomGreRlEchidnaNest.png",
+			"map": "aom/gre/artifacts/map/aomGreRlEchidnaNest.json",
+			"scenarioBonus": "aom/gre/artifacts/bonus/aomGreRlEchidnaNest.png"
+		},
+		"components": [
+			"aomGreRlEchidnaScale",
+			"aomGreRlCerberusTail",
+			"aomGreRlCatoblepas",
+			"aomGreRlPandoraBox",
+			"aomGreRlKerkopesSkull",
+			"aomGreRlCybeleChariot"
+		],
+		"fusedComponents": true
 	}
 }

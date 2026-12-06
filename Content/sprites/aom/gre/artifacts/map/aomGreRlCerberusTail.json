@@ -1,0 +1,37 @@
+{
+	"basepath": "aom/gre/artifacts/map/",
+	"images": [
+		{
+			"frame": 0,
+			"file": "aomGreRlCerberusTail_0.png"
+		},
+		{
+			"frame": 1,
+			"file": "aomGreRlCerberusTail_1.png"
+		},
+		{
+			"frame": 2,
+			"file": "aomGreRlCerberusTail_2.png"
+		},
+		{
+			"frame": 3,
+			"file": "aomGreRlCerberusTail_3.png"
+		},
+		{
+			"frame": 4,
+			"file": "aomGreRlCerberusTail_4.png"
+		},
+		{
+			"frame": 5,
+			"file": "aomGreRlCerberusTail_5.png"
+		},
+		{
+			"frame": 6,
+			"file": "aomGreRlCerberusTail_6.png"
+		},
+		{
+			"frame": 7,
+			"file": "aomGreRlCerberusTail_7.png"
+		}
+	]
+}

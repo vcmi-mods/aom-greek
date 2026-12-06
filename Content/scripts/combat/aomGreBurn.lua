@@ -1,5 +1,5 @@
 --- Burning of the flaming boulder (Greek Petrobolos from level 4): a stack that is hit takes val fire damage at the start of each round for 2 rounds (the bonus expires by rounds). Fire-immune stacks do not burn.
-local Base = require("combat/combatScript")
+local Base = require("battleEvent/battleEvent")
 local G = require("aom-greek:combat/aomGreLib")
 local Script = setmetatable({}, {__index = Base})
 Script.__index = Script

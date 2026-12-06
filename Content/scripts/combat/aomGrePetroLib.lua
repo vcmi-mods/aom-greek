@@ -55,7 +55,7 @@ end
 --- Number added to hero attack in the ballista formula: the side's ballista (value of ballistaDamage, 5 with HotA balance); without a ballista read the creature's own AOM_GRE_BALLISTA_K; otherwise 1
 function M.ballistaK(battle, side, W)
 	for _, u in ipairs(battle:getUnitsIf(function(x) return x:getSide() == side end)) do
-		local ok, list = pcall(function() return u:getBonuses({ type = "COMBAT_EVENT_TRIGGER" }) end)
+		local ok, list = pcall(function() return u:getBonuses({ type = "BATTLE_EVENT_TRIGGER" }) end)
 		if ok and list ~= nil then
 			for i = 1, list:size() do
 				local b = list:getBonus(i); local s = tostring(b:getSubtype())

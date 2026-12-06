@@ -1,7 +1,7 @@
 -- Vengeance for Patroclus (exclusive skill of the Greek commander Eudoros, Yu 2026-11-28): once per battle, after the first of your stacks is wiped out, at the start of the next round,
 --   the whole army burns with the wrath of Achilles: attack +val and speed +1 until the end of the battle; if the Legend hero Achilles (aomGreAchilles) is on the field he gets another attack +achilles and one extra attack.
 -- Written like the Aztec New Fire Ceremony (aomAztNewFire.lua): at battle start count your stacks already wiped out (excluding summons, clones and machines), compare at round start; once triggered it is recorded on the commander.
-local Base = require("combat/combatScript")
+local Base = require("battleEvent/battleEvent")
 local G = require("aom-greek:combat/aomGreLib")
 local Script = setmetatable({}, {__index = Base})
 Script.__index = Script

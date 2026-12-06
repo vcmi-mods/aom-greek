@@ -6,7 +6,7 @@
 --           the part with total health up to val x 2 defects to your side (a new summoned stack that leaves after the battle)
 -- Pull, bolts and defection all check immunities first (Az.immune: spell, school, negative effects, level; pull and defection also check mind immunity).
 -- Remaining rounds are stored in addInfo.left, decreased after each settlement and removed at 0; stage records how many rounds have been settled (the Thunderstorm grows stronger).
-local Base = require("combat/combatScript")
+local Base = require("battleEvent/battleEvent")
 local Az = require("spells/aomGreCommon")
 local Script = setmetatable({}, {__index = Base})
 Script.__index = Script
@@ -14,7 +14,7 @@ Script.__index = Script
 local LOG = "core.bonus.AOM_GRE_SITE.description."
 local function myTag(unit, x, y)
 	local found = nil
-	unit:getBonuses({ type = "COMBAT_EVENT_TRIGGER" }):filter(function(b)
+	unit:getBonuses({ type = "BATTLE_EVENT_TRIGGER" }):filter(function(b)
 		local s = b:getStacking() or ""
 		if s:match("@" .. x .. "," .. y .. "$") then found = s end
 		return false
@@ -122,11 +122,11 @@ function Script:onRoundStart(server, battle, unit, other)
 	-- Rounds left minus one
 	local left = (self.left or 1) - 1
 	for _, u in ipairs(battle:getUnitsIf(function(u) return u:getSide() == side end)) do
-		local mine = u:getBonuses({ type = "COMBAT_EVENT_TRIGGER" }):filter(function(b) return b:getStacking() == tag end)
+		local mine = u:getBonuses({ type = "BATTLE_EVENT_TRIGGER" }):filter(function(b) return b:getStacking() == tag end)
 		if mine:size() > 0 then
 			server:removeUnitBonuses(battle, u, mine)
 			if left > 0 and u:isAlive() then
-				server:addUnitBonus(battle, u, { type = "COMBAT_EVENT_TRIGGER", subtype = "aomGreSite", val = val, duration = ENUM.BonusDuration.oneBattle, hidden = true,
+				server:addUnitBonus(battle, u, { type = "BATTLE_EVENT_TRIGGER", subtype = "aomGreSite", val = val, duration = ENUM.BonusDuration.oneBattle, hidden = true,
 					sourceType = ENUM.BonusSource.other, stacking = tag,
 					addInfo = { kind = kind, x = x, y = y, radius = r, animation = anim, left = left, hits = self.hits or 1, stage = stage } }, true)
 			end

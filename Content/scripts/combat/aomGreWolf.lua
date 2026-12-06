@@ -1,5 +1,5 @@
 -- Lycaon's bloodlust (Lycaon wolves): val% of the health of humanoid units killed by this blow rises as Lycaon wolves on your side (summoned, gone after the battle; merged into the summoned stack on the field).
-local Base = require("combat/combatScript")
+local Base = require("battleEvent/battleEvent")
 local G = require("aom-greek:combat/aomGreLib")
 local Script = setmetatable({}, {__index = Base})
 Script.__index = Script

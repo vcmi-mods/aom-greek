@@ -324,5 +324,17 @@
 			"3": "Hades shows his dread: %d enemy stacks -3 Morale and -3 Luck for %d rounds.",
 			"4": "Demeter brings blight: %d enemy stacks cannot heal for %d rounds and lose 5% health each round."
 		}
+	},
+	"AOM_GRE_RL_LOG": {
+		"hidden": true,
+		"creatureNature": false,
+		"valueDescriptions": {
+			"1": "Kylix of Dionysus: %s and %d allied stacks around it put on Bronze.",
+			"2": "Tower of Sestos: %d arrow towers deal double damage to myth units.",
+			"3": "Pandora's Box opens, and misfortune falls on %s.",
+			"4": "Skull of the Kerkopes: %d Kerkopes monkeys leap into the battle.",
+			"5": "Chariot of Cybele: %d lions join the fight.",
+			"6": "Lyre of Apollo: %d allied stacks shake off harmful spells early."
+		}
 	}
 }

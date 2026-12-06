@@ -1,9 +1,9 @@
 -- Temple Prayer (racial skill 2): gathers "prayer" in battle, all spent when casting a Greek god power, each point makes the effect +8% (spells/aomGreCommon.prayBoost).
--- Setup: COMBAT_EVENT_TRIGGER in the skill (on the hero, inherited by the whole army); skill level read from hidden AOM_GRE_PRAY_LV 1-3:
+-- Setup: BATTLE_EVENT_TRIGGER in the skill (on the hero, inherited by the whole army); skill level read from hidden AOM_GRE_PRAY_LV 1-3:
 --   +1 / +1 / +2 points per round, up to 3 / 4 / 5 points (+24% / 32% / 40%); Wisdom combo raises the cap by 1 (AOM_GRE_PRAY_WISDOM);
 --   Mysticism combo starts the battle with 1 point (AOM_GRE_PRAY_MYST); Legends combo adds 1 point at battle start for each Legend hero on the field (AOM_GRE_LEGEND_PRAY).
 -- Prayer is counted per side and stored on all scripted units of that side (visible AOM_GRE_PRAYER), so it is not lost when any of them dies; settled only once per round (SEEN / TICK as for favor).
-local Base = require("combat/combatScript")
+local Base = require("battleEvent/battleEvent")
 local Script = setmetatable({}, {__index = Base})
 Script.__index = Script
 

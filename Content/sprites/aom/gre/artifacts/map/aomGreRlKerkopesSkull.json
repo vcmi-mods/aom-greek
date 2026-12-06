@@ -1,0 +1,37 @@
+{
+	"basepath": "aom/gre/artifacts/map/",
+	"images": [
+		{
+			"frame": 0,
+			"file": "aomGreRlKerkopesSkull_0.png"
+		},
+		{
+			"frame": 1,
+			"file": "aomGreRlKerkopesSkull_1.png"
+		},
+		{
+			"frame": 2,
+			"file": "aomGreRlKerkopesSkull_2.png"
+		},
+		{
+			"frame": 3,
+			"file": "aomGreRlKerkopesSkull_3.png"
+		},
+		{
+			"frame": 4,
+			"file": "aomGreRlKerkopesSkull_4.png"
+		},
+		{
+			"frame": 5,
+			"file": "aomGreRlKerkopesSkull_5.png"
+		},
+		{
+			"frame": 6,
+			"file": "aomGreRlKerkopesSkull_6.png"
+		},
+		{
+			"frame": 7,
+			"file": "aomGreRlKerkopesSkull_7.png"
+		}
+	]
+}

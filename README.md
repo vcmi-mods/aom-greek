@@ -14,7 +14,7 @@
 - War machines: the Helepolis siege tower, sold at the Siege Workshop, and the Greek Petrobolos from the Siege Engineers on the adventure map, which replaces the catapult of Greek heroes who know Ballistics
 - Out-of-town units with their map dwellings: Cavalry Camp, Rift of Hades, Mountain Cave, Sea Cave and Pedestal of the Colossus
 - Four creature banks, the Trials of the Heroes (Labyrinth of Minos, Lernaean Swamp, Cyclops Cave, Gorgon Isle): their trophies are offered at the Hero Shrine for kingdom-wide bonuses, and with all four Greek heroes learn the Epic of Heroes
-- Artifacts: the Gifts of Olympus set (8 components and 1 combination artifact) and the four trophies
+- Artifacts: the Gifts of Olympus set (8 components and 1 combination artifact), the four trophies, and 21 Greek relics in three sets that combine into the Altar of Olympus, the Golden Fleece and the Nest of Echidna
 - Tavern rumors
 
 Submods (optional, enabled by default):

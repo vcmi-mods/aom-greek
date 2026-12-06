@@ -39,7 +39,7 @@ function Script:apply(mechanics, server, target)
 	local tag = mechanics:getSpell():getJsonKey() .. "@" .. hex:getX() .. "," .. hex:getY()
 	for _, u in ipairs(battle:getUnitsIf(function(u) return u:isAlive() and u:getSide() == side and not u:isTurret() end)) do
 		server:addUnitBonus(battle, u, {
-			type = "COMBAT_EVENT_TRIGGER", subtype = "aomGreSite", val = val,
+			type = "BATTLE_EVENT_TRIGGER", subtype = "aomGreSite", val = val,
 			duration = ENUM.BonusDuration.oneBattle, hidden = true,
 			sourceType = ENUM.BonusSource.other, stacking = tag,      -- S14: source OTHER (with a spell source without a level, right-clicking the stack reads the level name out of range)
 			addInfo = { kind = self.kind, x = hex:getX(), y = hex:getY(), radius = self.radius or 2, animation = self.animation or "",

@@ -1,6 +1,6 @@
 -- Swarm Growth (skill of the Greek commander Eudoros after Spell Power upgrades, Yu 2026-11-28): at the start of each round, every stack of Ant Myrmidons on your side (summoned, creatures in the creature list)
 --   grows by val% (at least 1), up to cap times the stack's size when first seen. Uses overheal (may exceed the starting count), only for this battle.
-local Base = require("combat/combatScript")
+local Base = require("battleEvent/battleEvent")
 local G = require("aom-greek:combat/aomGreLib")
 local Script = setmetatable({}, {__index = Base})
 Script.__index = Script
