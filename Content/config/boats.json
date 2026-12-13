@@ -2,6 +2,7 @@
 	"core:boat": {
 		"types": {
 			"boatAomGreek": {
+				"name": "Trireme",
 				"actualAnimation": "aom/gre/boat/aomGreBoat.def",
 				"overlayAnimation": "ABM01_.def",
 				"flagAnimations": [
