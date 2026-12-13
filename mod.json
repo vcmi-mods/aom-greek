@@ -9,7 +9,7 @@
 			"config/translations/chinese.json"
 		]
 	},
-	"version": "0.1.4",
+	"version": "0.1.5",
 	"author": "yche2990",
 	"contact": "https://github.com/yche2990/aom-greek",
 	"modType": "Town",
@@ -30,6 +30,11 @@
 			"Adventure map town images redrawn without the round island base",
 			"Town screen: the level 4 dwelling animation fixed",
 			"Updated for the current VCMI 1.8 development builds (December 2026): battle scripts and bonuses use the renamed battle event API (BATTLE_EVENT_TRIGGER, battleEvent); please update VCMI"
+		],
+		"0.1.5": [
+			"New compatibility submod for the Shenzhou town",
+			"The Greek ship is now called the Trireme",
+			"Random town names: Thebes replaced by Megara"
 		]
 	},
 	"creatures": [
