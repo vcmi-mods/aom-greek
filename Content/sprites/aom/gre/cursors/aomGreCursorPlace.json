@@ -1,0 +1,9 @@
+{
+	"basepath": "aom/gre/cursors/aomGreCursorPlace/",
+	"images": [
+		{
+			"frame": 0,
+			"file": "aomGreCursorPlace.png"
+		}
+	]
+}

@@ -10,7 +10,7 @@ function Script:onRoundStart(server, battle, unit)
 	local old = unit:getBonuses({ type = "BATTLE_EVENT_TRIGGER" }):filter(function(b) return b:getStacking() == "aomGrePigBack" end)
 	if left > 0 then
 		server:removeUnitBonuses(battle, unit, old)
-		server:addUnitBonus(battle, unit, { type = "BATTLE_EVENT_TRIGGER", subtype = "aomGrePigBack", val = self.val, duration = ENUM.BonusDuration.oneBattle, hidden = true,
+		server:addUnitBonus(battle, unit, { type = "BATTLE_EVENT_TRIGGER", subtype = "aom-greek:aomGrePigBack", val = self.val, duration = ENUM.BonusDuration.oneBattle, hidden = true,
 			sourceType = ENUM.BonusSource.other, valueType = ENUM.BonusValueType.baseNumber, stacking = "aomGrePigBack", addInfo = { creature = self.creature, left = left } }, false)
 		return
 	end

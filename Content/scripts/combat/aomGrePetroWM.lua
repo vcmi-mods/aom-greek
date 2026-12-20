@@ -81,7 +81,7 @@ function Script:onAfterAttack(server, battle, unit, other, payload)
 		local list = {}
 		for _, v in ipairs(vs) do list[#list + 1] = { u = v, hp = dmg } end
 		total = G.hurt(server, battle, list)
-		G.log(server, battle, 19, { G.name(unit) }, { #vs, total })
+		if total > 0 then G.log(server, battle, 19, { G.name(unit) }, { #vs, total }) end      -- 2026-12-13 (QA14): no battle log line for 0 damage
 	end
 	if level(unit) >= 4 then
 		local burn = math.max(1, math.floor(dmg * 20 / 100))
@@ -91,7 +91,7 @@ function Script:onAfterAttack(server, battle, unit, other, payload)
 			if v:isAlive() and not G.immune(v, "fire") then
 				local old = v:getBonuses({ sourceID = "aomGreBurn" })
 				if old:size() > 0 then server:removeUnitBonuses(battle, v, old) end
-				server:addUnitBonus(battle, v, { type = "BATTLE_EVENT_TRIGGER", subtype = "aom-greek:aomGreBurn", val = burn, turns = 2,
+				server:addUnitBonus(battle, v, { type = "BATTLE_EVENT_TRIGGER", subtype = "aom-greek:aomGreBurn", val = burn, turns = 3, -- 2026-12-13 (QA14): the description says it burns for 2 rounds; the engine counts the round down before triggering, so it needs 3 to tick twice
 					duration = ENUM.BonusDuration.nTurns, sourceType = ENUM.BonusSource.other, sourceID = "aomGreBurn", stacking = "aomGreBurn",
 					valueType = ENUM.BonusValueType.additiveValue, icon = "aom/gre/abicons/sear.png" }, false)
 			end

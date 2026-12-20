@@ -1,0 +1,267 @@
+// Greek: Takamagahara myth units also count as myth units.
+{
+	"aom-takamagahara:aomJapAsura": {
+		"abilities": {
+			"aomGreMyth": {
+				"type": "aom-greek:AOM_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-takamagahara:aomJapAsuraBlaze": {
+		"abilities": {
+			"aomGreMyth": {
+				"type": "aom-greek:AOM_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-takamagahara:aomJapAsuraThree": {
+		"abilities": {
+			"aomGreMyth": {
+				"type": "aom-greek:AOM_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-takamagahara:aomJapHonengyo": {
+		"abilities": {
+			"aomGreMyth": {
+				"type": "aom-greek:AOM_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-takamagahara:aomJapJorogumo": {
+		"abilities": {
+			"aomGreMyth": {
+				"type": "aom-greek:AOM_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-takamagahara:aomJapJorogumoLady": {
+		"abilities": {
+			"aomGreMyth": {
+				"type": "aom-greek:AOM_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-takamagahara:aomJapKamaitachi": {
+		"abilities": {
+			"aomGreMyth": {
+				"type": "aom-greek:AOM_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-takamagahara:aomJapKamaitachiGale": {
+		"abilities": {
+			"aomGreMyth": {
+				"type": "aom-greek:AOM_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-takamagahara:aomJapKamaitachiTrio": {
+		"abilities": {
+			"aomGreMyth": {
+				"type": "aom-greek:AOM_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-takamagahara:aomJapKappa": {
+		"abilities": {
+			"aomGreMyth": {
+				"type": "aom-greek:AOM_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-takamagahara:aomJapKitsune": {
+		"abilities": {
+			"aomGreMyth": {
+				"type": "aom-greek:AOM_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-takamagahara:aomJapKuroBozu": {
+		"abilities": {
+			"aomGreMyth": {
+				"type": "aom-greek:AOM_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-takamagahara:aomJapKyubi": {
+		"abilities": {
+			"aomGreMyth": {
+				"type": "aom-greek:AOM_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-takamagahara:aomJapMagumo": {
+		"abilities": {
+			"aomGreMyth": {
+				"type": "aom-greek:AOM_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-takamagahara:aomJapOni": {
+		"abilities": {
+			"aomGreMyth": {
+				"type": "aom-greek:AOM_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-takamagahara:aomJapOnmoraki": {
+		"abilities": {
+			"aomGreMyth": {
+				"type": "aom-greek:AOM_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-takamagahara:aomJapOrochi": {
+		"abilities": {
+			"aomGreMyth": {
+				"type": "aom-greek:AOM_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-takamagahara:aomJapOrochiKoshi": {
+		"abilities": {
+			"aomGreMyth": {
+				"type": "aom-greek:AOM_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-takamagahara:aomJapOrochiMurakumo": {
+		"abilities": {
+			"aomGreMyth": {
+				"type": "aom-greek:AOM_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-takamagahara:aomJapRaiju": {
+		"abilities": {
+			"aomGreMyth": {
+				"type": "aom-greek:AOM_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-takamagahara:aomJapShinigami": {
+		"abilities": {
+			"aomGreMyth": {
+				"type": "aom-greek:AOM_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-takamagahara:aomJapShinigamiRevenant": {
+		"abilities": {
+			"aomGreMyth": {
+				"type": "aom-greek:AOM_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-takamagahara:aomJapShinigamiVengeful": {
+		"abilities": {
+			"aomGreMyth": {
+				"type": "aom-greek:AOM_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-takamagahara:aomJapShutenDoji": {
+		"abilities": {
+			"aomGreMyth": {
+				"type": "aom-greek:AOM_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-takamagahara:aomJapSojobo": {
+		"abilities": {
+			"aomGreMyth": {
+				"type": "aom-greek:AOM_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-takamagahara:aomJapTengu": {
+		"abilities": {
+			"aomGreMyth": {
+				"type": "aom-greek:AOM_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-takamagahara:aomJapTsuchigumo": {
+		"abilities": {
+			"aomGreMyth": {
+				"type": "aom-greek:AOM_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-takamagahara:aomJapUmiNyudo": {
+		"abilities": {
+			"aomGreMyth": {
+				"type": "aom-greek:AOM_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-takamagahara:aomJapUmibozu": {
+		"abilities": {
+			"aomGreMyth": {
+				"type": "aom-greek:AOM_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-takamagahara:aomJapWanyudo": {
+		"abilities": {
+			"aomGreMyth": {
+				"type": "aom-greek:AOM_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-takamagahara:aomJapWretch": {
+		"abilities": {
+			"aomGreMyth": {
+				"type": "aom-greek:AOM_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-takamagahara:aomJapYamata": {
+		"abilities": {
+			"aomGreMyth": {
+				"type": "aom-greek:AOM_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-takamagahara:aomJapYukiOnna": {
+		"abilities": {
+			"aomGreMyth": {
+				"type": "aom-greek:AOM_MYTH",
+				"hidden": true
+			}
+		}
+	}
+}

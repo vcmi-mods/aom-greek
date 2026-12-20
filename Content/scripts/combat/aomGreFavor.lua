@@ -50,7 +50,7 @@ local function healPct(server, battle, list, pct)
 	for _, u in ipairs(list) do
 		if u:isLiving() and not u:hasBonuses({ type = "SIEGE_WEAPON" }) then
 			local hp = math.floor(u:getMaxHealth() * u:getCount() * pct / 100)
-			if hp > 0 then server:healUnit(battle, u, hp, ENUM.HealLevel.heal, ENUM.HealPower.permanent); healed[#healed + 1] = u end
+			if hp > 0 and (server:healUnit(battle, u, hp, ENUM.HealLevel.heal, ENUM.HealPower.permanent) or 0) > 0 then healed[#healed + 1] = u end      -- 2026-12-13 (QA14): play the animation only if something was actually restored
 		end
 	end
 	G.anim(server, battle, healed, G.FX.heal, true)

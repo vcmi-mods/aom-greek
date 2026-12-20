@@ -31,10 +31,10 @@ function Script:onAfterAttack(server, battle, unit, other, payload)
 	local h = best[server:rngInt(1, #best)]
 	G.anim(server, battle, { v }, G.FX.hit, true)
 	server:moveUnit(battle, v, h, true)
-	local hurt = 0
+	local hurt, vName = 0, G.name(v)      -- 2026-12-13 (QA14): take the name before the landing damage (the count is 0 once the whole stack dies)
 	if mode == "throw" and (t.damage or 0) > 0 and v:isAlive() then hurt = G.hurt(server, battle, { { u = v, hp = math.max(1, math.floor(t.damage / 2)) } }) end
 	if mode == "knock" and v:isAlive() then G.add(server, battle, v, { type = "NO_RETALIATION", turns = 1, tag = "aomGreKnock", hidden = true }) end
 	server:refreshBattleUnits(battle)
-	G.log(server, battle, mode == "knock" and 13 or (mode == "throw" and 14 or 15), { G.name(unit), G.name(v) }, { hurt })
+	G.log(server, battle, mode == "knock" and 13 or (mode == "throw" and 14 or 15), { G.name(unit), vName }, { hurt })
 end
 return Script

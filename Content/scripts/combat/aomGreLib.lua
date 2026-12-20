@@ -71,7 +71,7 @@ function M.hurt(server, battle, list)   -- list = { {u, hp} }, returns total dam
 	local total = 0
 	for _, h in ipairs(list) do
 		local d = math.min(h.hp, h.u:getAvailableHealth())
-		if d > 0 then server:damageUnit(battle, h.u, d); total = total + d end
+		if d > 0 then total = total + (server:damageUnit(battle, h.u, d) or 0) end      -- 2026-12-13 (QA14): use the actual damage from damageUnit
 	end
 	return total
 end

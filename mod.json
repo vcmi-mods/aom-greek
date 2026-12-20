@@ -9,7 +9,7 @@
 			"config/translations/chinese.json"
 		]
 	},
-	"version": "0.1.5",
+	"version": "0.1.6",
 	"author": "yche2990",
 	"contact": "https://github.com/yche2990/aom-greek",
 	"modType": "Town",
@@ -35,6 +35,13 @@
 			"New compatibility submod for the Shenzhou town",
 			"The Greek ship is now called the Trireme",
 			"Random town names: Thebes replaced by Megara"
+		],
+		"0.1.6": [
+			"New optional compatibility submod: Takamagahara myth units count as myth units for the Greek Legend heroes (loads only when Takamagahara is enabled)",
+			"Own spell-targeting cursors for god powers (no other mod needed)",
+			"Outside dwellings can now appear as random dwellings on random maps",
+			"Battle scripts: damage, healing and counters now use the amounts actually dealt or restored; nothing is shown or logged while the AI simulates; shooters without ammo count as melee units",
+			"The town hall background is a palette image again (fixes a blue strip in the lower left corner)"
 		]
 	},
 	"creatures": [
