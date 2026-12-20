@@ -24,6 +24,8 @@ function Script:apply(mechanics, server, target)
 	local battle = mechanics:getBattle()
 	local spellKey = mechanics:getSpell():getJsonKey()
 	local turns = (self.turns or mechanics:getEffectDuration()) + (Sac.favoured(self, mechanics) and 1 or 0)
+	-- 2026-12-13 (QA14): settled at the start of each round; the engine counts the round down before triggering, so one tick would be lost; add 1 round so it ticks as many times as the description says
+	turns = turns + 1
 	for _, dest in ipairs(target) do
 		local unit = dest.unit
 		-- per-round damage computed for this stack (with specialty, affinity and resistance, like the spell's own damage)

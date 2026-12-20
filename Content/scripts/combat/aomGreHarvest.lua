@@ -11,12 +11,15 @@ function Script:onRoundStart(server, battle, unit)
 		if u:getAvailableHealth() < u:getMaxHealth() * u:getBaseAmount() then
 			local hp = math.floor(u:getMaxHealth() * u:getBaseAmount() * (self.val or 5) / 100)
 			hp = math.min(hp, u:getMaxHealth() * u:getBaseAmount() - u:getAvailableHealth())
-			if hp > 0 then server:healUnit(battle, u, hp, ENUM.HealLevel.resurrect, ENUM.HealPower.permanent); healed[#healed + 1] = u; total = total + hp end
+			if hp > 0 then
+				local restored = server:healUnit(battle, u, hp, ENUM.HealLevel.resurrect, ENUM.HealPower.permanent) or 0      -- 2026-12-13 (QA14): use the amount actually restored by healUnit
+				if restored > 0 then healed[#healed + 1] = u; total = total + restored end
+			end
 		end
 	end
 	if #healed == 0 then return end
 	G.anim(server, battle, healed, G.FX.heal, true)
-	server:refreshBattleUnits(battle)
+	if G.real(server) then server:refreshBattleUnits(battle) end      -- 2026-12-13 (QA14): no refresh during simulation
 	G.log(server, battle, 23, {}, { #healed, total })
 end
 return Script

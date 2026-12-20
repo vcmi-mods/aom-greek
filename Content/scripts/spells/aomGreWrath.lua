@@ -60,7 +60,7 @@ function Script:apply(mechanics, server, target)
 				local d = { sourceType = base.sourceType, valueType = base.valueType, duration = ENUM.BonusDuration.oneBattle }
 				server:addUnitBonus(battle, u, { type = "AOM_GRE_WITHER_HP", val = u:getAvailableHealth(), hidden = true, sourceType = d.sourceType, valueType = d.valueType, duration = d.duration }, false)
 				server:addUnitBonus(battle, u, { type = "AOM_GRE_WITHERED", val = turns, sourceType = d.sourceType, valueType = d.valueType, duration = d.duration }, false)
-				server:addUnitBonus(battle, u, { type = "BATTLE_EVENT_TRIGGER", subtype = "aomGreWithered", val = 1, hidden = true, stacking = "aomGreWithered",
+				server:addUnitBonus(battle, u, { type = "BATTLE_EVENT_TRIGGER", subtype = "aom-greek:aomGreWithered", val = 1, hidden = true, stacking = "aomGreWithered",
 					sourceType = d.sourceType, valueType = d.valueType, duration = d.duration, addInfo = { left = turns, drain = g.drain or 5 } }, false)
 			end
 		end
@@ -70,7 +70,7 @@ function Script:apply(mechanics, server, target)
 			for _, u in ipairs(list) do
 				if u:isAlive() and not u:isInvincible() and not immuneAir(u) then
 					local hp = math.min(per, u:getAvailableHealth())
-					server:damageUnit(battle, u, hp); dmg = dmg + hp
+					if hp > 0 then dmg = dmg + (server:damageUnit(battle, u, hp) or 0) end      -- 2026-12-13 (QA14): use the actual damage from damageUnit
 				end
 			end
 		end

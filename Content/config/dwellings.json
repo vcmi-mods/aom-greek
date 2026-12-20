@@ -303,7 +303,8 @@
 						]
 					}
 				},
-				"bannedForRandomDwelling": true
+				"bannedForRandomDwelling": false,
+				"rmg" : { "value" : 8600, "rarity" : 40 }
 			},
 			"aomGreDwellRift": {
 				"name": "Rift of Hades",
@@ -343,7 +344,8 @@
 						]
 					}
 				},
-				"bannedForRandomDwelling": true
+				"bannedForRandomDwelling": false,
+				"rmg" : { "value" : 9247, "rarity" : 40 }
 			},
 			"aomGreDwellCave": {
 				"name": "Mountain Cave",
@@ -392,7 +394,8 @@
 						]
 					}
 				},
-				"bannedForRandomDwelling": true
+				"bannedForRandomDwelling": false,
+				"rmg" : { "value" : 23750, "rarity" : 40 }
 			},
 			"aomGreDwellSeaCave": {
 				"name": "Sea Cave",
@@ -432,7 +435,8 @@
 						]
 					}
 				},
-				"bannedForRandomDwelling": true
+				"bannedForRandomDwelling": false,
+				"rmg" : { "value" : 12616, "rarity" : 40 }
 			},
 			"aomGreDwellColossus": {
 				"name": "Pedestal of the Colossus",
@@ -466,7 +470,7 @@
 						]
 					}
 				},
-				"bannedForRandomDwelling": true
+				"bannedForRandomDwelling": false
 			}
 		}
 	}

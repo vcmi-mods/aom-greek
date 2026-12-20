@@ -34,8 +34,8 @@ end
 local function hit(server, battle, u, val)
 	local hp = math.min(val, u:getAvailableHealth())
 	if hp <= 0 then return 0, 0 end
-	local killed = select(2, server:damageUnit(battle, u, hp)) or 0
-	return hp, killed
+	local dealt, killed = server:damageUnit(battle, u, hp)      -- 2026-12-13 (QA14): return the actual damage from damageUnit
+	return dealt or hp, killed or 0
 end
 local function name(u) return u:getCreature():getNameTextID(u:getCount()) end
 
@@ -126,7 +126,7 @@ function Script:onRoundStart(server, battle, unit, other)
 		if mine:size() > 0 then
 			server:removeUnitBonuses(battle, u, mine)
 			if left > 0 and u:isAlive() then
-				server:addUnitBonus(battle, u, { type = "BATTLE_EVENT_TRIGGER", subtype = "aomGreSite", val = val, duration = ENUM.BonusDuration.oneBattle, hidden = true,
+				server:addUnitBonus(battle, u, { type = "BATTLE_EVENT_TRIGGER", subtype = "aom-greek:aomGreSite", val = val, duration = ENUM.BonusDuration.oneBattle, hidden = true,
 					sourceType = ENUM.BonusSource.other, stacking = tag,
 					addInfo = { kind = kind, x = x, y = y, radius = r, animation = anim, left = left, hits = self.hits or 1, stage = stage } }, true)
 			end

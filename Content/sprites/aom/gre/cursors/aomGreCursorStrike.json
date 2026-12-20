@@ -1,0 +1,9 @@
+{
+	"basepath": "aom/gre/cursors/aomGreCursorStrike/",
+	"images": [
+		{
+			"frame": 0,
+			"file": "aomGreCursorStrike.png"
+		}
+	]
+}

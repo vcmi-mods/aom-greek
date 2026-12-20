@@ -35,7 +35,7 @@ function Script:onRoundStart(server, battle, unit)
 	local mine = unit:getBonuses({ type = "BATTLE_EVENT_TRIGGER" }):filter(function(b) return b:getStacking() == "aomGreWithered" end)
 	if mine:size() > 0 then server:removeUnitBonuses(battle, unit, mine) end
 	if left > 0 and unit:isAlive() then
-		server:addUnitBonus(battle, unit, { type = "BATTLE_EVENT_TRIGGER", subtype = "aomGreWithered", val = 1, hidden = true, stacking = "aomGreWithered",
+		server:addUnitBonus(battle, unit, { type = "BATTLE_EVENT_TRIGGER", subtype = "aom-greek:aomGreWithered", val = 1, hidden = true, stacking = "aomGreWithered",
 			sourceType = ENUM.BonusSource.other, valueType = ENUM.BonusValueType.baseNumber, duration = ENUM.BonusDuration.oneBattle, addInfo = { left = left, drain = self.drain } }, false)
 		set(server, battle, unit, MARK, left, false)
 	else

@@ -47,7 +47,7 @@ function Script:apply(mechanics, server, target)
 					local missing = nu:getMaxHealth() * count - nu:getAvailableHealth()
 					if missing > 0 then server:healUnit(battle, nu, missing, ENUM.HealLevel.heal, ENUM.HealPower.permanent) end
 				end
-				server:addUnitBonus(battle, nu, { type = "BATTLE_EVENT_TRIGGER", subtype = "aomGrePigBack", val = total, duration = ENUM.BonusDuration.oneBattle, hidden = true,
+				server:addUnitBonus(battle, nu, { type = "BATTLE_EVENT_TRIGGER", subtype = "aom-greek:aomGrePigBack", val = total, duration = ENUM.BonusDuration.oneBattle, hidden = true,
 					sourceType = ENUM.BonusSource.other, valueType = ENUM.BonusValueType.baseNumber, stacking = "aomGrePigBack", addInfo = { creature = key, left = turns } }, false)
 				server:addUnitBonus(battle, nu, { type = "AOM_GRE_PIG_BACK", val = turns, duration = ENUM.BonusDuration.oneBattle,
 					sourceType = ENUM.BonusSource.other, valueType = ENUM.BonusValueType.baseNumber }, false)
@@ -59,4 +59,38 @@ function Script:apply(mechanics, server, target)
 		end
 	end
 end
+
+--- Cursor and status bar text while choosing a target: engine default (checklist section 11, "hover while choosing a target")
+--- Texts copy the engine defaults: on a unit "Cast X on Y" (core.genrltxt.27), when it cannot be cast "Select spell target" (23); on a hex "Cast X" (26); damage and healing estimates are appended as usual.
+local HOVER_CURSOR = {
+	["aom-greek:aomGrePig"] = { "aomGreCursorCurse", "creature" },
+}
+local baseDescribe = Script.describeTargetStep
+function Script:describeTargetStep(mechanics, partialTarget, hoveredHex)
+	local spell = mechanics:getSpell()
+	local entry = HOVER_CURSOR[spell:getJsonKey()]
+	if entry == nil or #partialTarget ~= 0 or hoveredHex == nil or not hoveredHex:isValid() or mechanics:isMassive() then
+		if baseDescribe ~= nil then return baseDescribe(self, mechanics, partialTarget, hoveredHex) end
+		return nil
+	end
+	local spellName = spell:getNameTextID()
+	if entry[2] == "creature" then
+		local battle = mechanics:getBattle()
+		local unit = battle:getUnitByPos(hoveredHex, true) or battle:getUnitByPos(hoveredHex, false)
+		local names = { spellName }
+		if unit ~= nil then table.insert(names, unit:getCreature():getNameTextID(unit:getCount())) end
+		return {
+			cursor = entry[1],
+			text = { append = { "core.genrltxt.27" }, replaceStrings = names },
+			blockedText = { append = { "core.genrltxt.23" } },
+			healthGainTextID = "vcmi.battleWindow.healValuePreview"
+		}
+	end
+	return {
+		cursor = entry[1],
+		text = { append = { "core.genrltxt.26" }, replaceStrings = { spellName } },
+		healthGainTextID = "vcmi.battleWindow.healValuePreview"
+	}
+end
+
 return Script

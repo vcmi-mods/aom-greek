@@ -1,0 +1,7 @@
+// aom-greek's own spell-targeting cursors (no other mod needed): the engine merges the config/cursors.json of every mod
+{
+	"aomGreCursorBless" : { "pivotX" : 16, "pivotY" : 16, "animation" : "aom/gre/cursors/aomGreCursorBless", "frame" : 0 },
+	"aomGreCursorCurse" : { "pivotX" : 16, "pivotY" : 16, "animation" : "aom/gre/cursors/aomGreCursorCurse", "frame" : 0 },
+	"aomGreCursorPlace" : { "pivotX" : 16, "pivotY" : 31, "animation" : "aom/gre/cursors/aomGreCursorPlace", "frame" : 0 },
+	"aomGreCursorStrike" : { "pivotX" : 16, "pivotY" : 31, "animation" : "aom/gre/cursors/aomGreCursorStrike", "frame" : 0 }
+}
