@@ -101,6 +101,9 @@ function M.deploy(server, battle, src, O, side, level)
 	if O then
 		server:addUnitBonus(battle, O, { type = "LEVEL_SPELL_IMMUNITY", val = 5, addInfo = 1, hidden = true, duration = ENUM.BonusDuration.oneBattle,
 			sourceType = ENUM.BonusSource.other, stacking = "aomGrePetroHidden", valueType = ENUM.BonusValueType.additiveValue }, false)
+		-- 2026-12-25: SPELL_LIKE_ATTACK shooters such as the Titan pick targets by hex, ignoring the ghost marker and spell immunity; a hidden catapult that gets hit freezes the battle. Only invincibility makes them skip it
+		server:addUnitBonus(battle, O, { type = "INVINCIBLE", val = 0, hidden = true, duration = ENUM.BonusDuration.oneBattle,
+			sourceType = ENUM.BonusSource.other, stacking = "aomGrePetroHidden", valueType = ENUM.BonusValueType.additiveValue }, false)
 		add(server, battle, W, { type = "AOM_GRE_PETRO", stacking = M.LINK, val = O:unitID() })
 	end
 	local d = M.DELTA[level]
