@@ -2,6 +2,10 @@
 
 **神话时代：希腊** — the Greeks of *Age of Mythology: Retold* turned into a town for [VCMI](https://vcmi.eu).
 
+![Town](screenshots/01-town.png)
+
+![Creatures and their upgrades](screenshots/03-creatures-high.png)
+
 ## Contents
 
 - 8 dwellings with 24 creature forms (the Nemean Lion and the Siren share level 5): each level has a base form and two alternative upgrades
