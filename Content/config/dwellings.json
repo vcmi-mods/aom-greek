@@ -1,4 +1,182 @@
 {
+	// Dwellings with several creatures belong here, so that every one of them can be recruited; the entries of the same name under Common only serve old saves
+	"core:creatureGeneratorSpecial": {
+		"types": {
+			"aomGreDwellCavalry": {
+				"name": "Cavalry Camp",
+				"creatures": [
+					[
+						"aomGreHippeus"
+					],
+					[
+						"aomGreProdromos"
+					],
+					[
+						"aomGreHetairos"
+					]
+				],
+				"guards": true,
+				"kingdomOverviewImage": "icons/kingdomOverview/aom-greek/aomGreDwellCavalry",
+				"sounds": {
+					"ambient": [
+						"LOOPHORS"
+					],
+					"visit": [
+						"MILITARY"
+					]
+				},
+				"templates": {
+					"default": {
+						"animation": "aom/gre/map/aomGreDwellCavalry.def",
+						"mask": [
+							"VVV",
+							"VVV",
+							"VAB"
+						],
+						"visitableFrom": [
+							"---",
+							"+++",
+							"+++"
+						]
+					}
+				},
+				"bannedForRandomDwelling": false,
+				"rmg" : { "value" : 8600, "rarity" : 40 }
+			},
+			"aomGreDwellCave": {
+				"name": "Mountain Cave",
+				"creatures": [
+					[
+						"aomGreHarpy"
+					],
+					[
+						"aomGreMinotaur"
+					],
+					[
+						"aomGreCentaur"
+					],
+					[
+						"aomGreManticore"
+					],
+					[
+						"aomGreChimera"
+					],
+					[
+						"aomGreCyclops"
+					]
+				],
+				"guards": true,
+				"kingdomOverviewImage": "icons/kingdomOverview/aom-greek/aomGreDwellCave",
+				"sounds": {
+					"ambient": [
+						"LOOPCAVE"
+					],
+					"visit": [
+						"MILITARY"
+					]
+				},
+				"templates": {
+					"default": {
+						"animation": "aom/gre/map/aomGreDwellCave.def",
+						"mask": [
+							"VVV",
+							"VVB",
+							"VAB"
+						],
+						"visitableFrom": [
+							"---",
+							"+++",
+							"+++"
+						]
+					}
+				},
+				"bannedForRandomDwelling": false,
+				"rmg" : { "value" : 23750, "rarity" : 40 }
+			},
+			"aomGreDwellRift": {
+				"name": "Rift of Hades",
+				"creatures": [
+					[
+						"aomGreShade"
+					],
+					[
+						"aomGreLykaon"
+					],
+					[
+						"aomGreMedusa"
+					]
+				],
+				"guards": true,
+				"kingdomOverviewImage": "icons/kingdomOverview/aom-greek/aomGreDwellRift",
+				"sounds": {
+					"ambient": [
+						"LOOPDEAD"
+					],
+					"visit": [
+						"MILITARY"
+					]
+				},
+				"templates": {
+					"default": {
+						"animation": "aom/gre/map/aomGreDwellRift.def",
+						"mask": [
+							"VVV",
+							"VVV",
+							"VAB"
+						],
+						"visitableFrom": [
+							"---",
+							"+++",
+							"+++"
+						]
+					}
+				},
+				"bannedForRandomDwelling": false,
+				"rmg" : { "value" : 9247, "rarity" : 40 }
+			},
+			"aomGreDwellSeaCave": {
+				"name": "Sea Cave",
+				"creatures": [
+					[
+						"aomGreHydra"
+					],
+					[
+						"aomGreCarcinos"
+					],
+					[
+						"aomGreHippocampus"
+					]
+				],
+				"guards": true,
+				"kingdomOverviewImage": "icons/kingdomOverview/aom-greek/aomGreDwellSeaCave",
+				"sounds": {
+					"ambient": [
+						"LOOPOCEA"
+					],
+					"visit": [
+						"MILITARY"
+					]
+				},
+				"templates": {
+					"default": {
+						"animation": "aom/gre/map/aomGreDwellSeaCave.def",
+						"mask": [
+							"VVV",
+							"VBB",
+							"VAB"
+						],
+						"visitableFrom": [
+							"---",
+							"+++",
+							"+++"
+						]
+					}
+				},
+				"bannedForRandomDwelling": false,
+				"rmg" : { "value" : 12616, "rarity" : 40 }
+			}
+		}
+	},
 	"core:creatureGeneratorCommon": {
 		"types": {
 			"aomGreDwell1": {
@@ -303,8 +481,8 @@
 						]
 					}
 				},
-				"bannedForRandomDwelling": false,
-				"rmg" : { "value" : 8600, "rarity" : 40 }
+				"bannedForRandomDwelling": true,
+				"rmg": {"value": 999999999, "rarity": 1}
 			},
 			"aomGreDwellRift": {
 				"name": "Rift of Hades",
@@ -344,8 +522,8 @@
 						]
 					}
 				},
-				"bannedForRandomDwelling": false,
-				"rmg" : { "value" : 9247, "rarity" : 40 }
+				"bannedForRandomDwelling": true,
+				"rmg": {"value": 999999999, "rarity": 1}
 			},
 			"aomGreDwellCave": {
 				"name": "Mountain Cave",
@@ -394,8 +572,8 @@
 						]
 					}
 				},
-				"bannedForRandomDwelling": false,
-				"rmg" : { "value" : 23750, "rarity" : 40 }
+				"bannedForRandomDwelling": true,
+				"rmg": {"value": 999999999, "rarity": 1}
 			},
 			"aomGreDwellSeaCave": {
 				"name": "Sea Cave",
@@ -435,8 +613,8 @@
 						]
 					}
 				},
-				"bannedForRandomDwelling": false,
-				"rmg" : { "value" : 12616, "rarity" : 40 }
+				"bannedForRandomDwelling": true,
+				"rmg": {"value": 999999999, "rarity": 1}
 			},
 			"aomGreDwellColossus": {
 				"name": "Pedestal of the Colossus",
