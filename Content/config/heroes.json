@@ -1926,7 +1926,7 @@
 			"specialty": {
 				"name": "Favor: Hamadryads",
 				"tooltip": "Favor: Hamadryads",
-				"description": "Favor +1 per round; boons at:\n{2 points}: Hamadryads gain Divinity for 2 rounds.\n{3 points}: Wild Renewal: Hamadryads heal 30% of their health.\n{5 points}: Plenty: all living troops heal 30% of their health.\n\n{Affinity}: Demeter's god powers are stronger, see each spell."
+				"description": "Favor +1 per round; boons at:\n{2 points}: Hamadryads gain Divinity for 2 rounds.\n{3 points}: Wild Renewal: Hamadryads heal 30% of their health.\n{5 points}: Plenty: all living troops heal 30% of their health (no resurrection).\n\n{Affinity}: Demeter's god powers are stronger, see each spell."
 			}
 		},
 		"images": {

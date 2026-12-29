@@ -870,7 +870,7 @@
 					-90
 				],
 				"attackClimaxFrame": 4,
-				"projectile": "aom/gre/missile/grarrowF.json",
+				"projectile": "aom/gre/missile/grarrow.json",
 				"offset": {
 					"upperX": 5,
 					"upperY": -50,
@@ -10256,7 +10256,7 @@
 				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "aomGreMentor",
 				"val": 10,
-				"description": "{Mentor}\nEach round heals allies\nwithin 3 hexes by 10%",
+				"description": "{Mentor}\nEach round heals allies\nwithin 3 hexes by 10% (no resurrection)",
 				"icon": "aom/gre/abicons/mentor.png"
 			}
 		},

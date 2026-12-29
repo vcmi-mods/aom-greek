@@ -90,7 +90,7 @@
 			"properties": {},
 			"additionalProperties": false
 		},
-		"description": "{Mentor}\nEach round heals allies\nwithin 3 hexes by ${val}%"
+		"description": "{Mentor}\nEach round heals allies\nwithin 3 hexes by ${val}% (no resurrection)"
 	},
 	"aomGreStone": {
 		"implements": "battleEvent",
