@@ -1111,7 +1111,7 @@
 						],
 						"attacker": {
 							"animation": "aom/gre/fx/obHearth.json",
-							"appearAnimation": "aom/gre/fx/obHearth.json",
+							"appearAnimation": "aom/gre/fx/obHearthIn.json",
 							"range": [
 								[
 									"L"
@@ -1125,7 +1125,7 @@
 						},
 						"defender": {
 							"animation": "aom/gre/fx/obHearth.json",
-							"appearAnimation": "aom/gre/fx/obHearth.json",
+							"appearAnimation": "aom/gre/fx/obHearthIn.json",
 							"range": [
 								[
 									"L"
@@ -1179,7 +1179,7 @@
 						],
 						"attacker": {
 							"animation": "aom/gre/fx/obHearth.json",
-							"appearAnimation": "aom/gre/fx/obHearth.json",
+							"appearAnimation": "aom/gre/fx/obHearthIn.json",
 							"range": [
 								[
 									"L"
@@ -1193,7 +1193,7 @@
 						},
 						"defender": {
 							"animation": "aom/gre/fx/obHearth.json",
-							"appearAnimation": "aom/gre/fx/obHearth.json",
+							"appearAnimation": "aom/gre/fx/obHearthIn.json",
 							"range": [
 								[
 									"L"
@@ -1617,7 +1617,7 @@
 						}
 					}
 				},
-				"description": "{Plenty Vault}\n\nHephaestus forges a vault: +500 gold on every remaining day of this week. Once per day. Only Hephaestus knows this spell.",
+				"description": "{Plenty Vault}\n\nHephaestus forges a vault: +500 gold on every remaining day of this week. Casting it again in the same week does not stack. Only Hephaestus knows this spell.",
 				"cost": 25,
 				"power": 0
 			},
@@ -1635,7 +1635,7 @@
 						}
 					}
 				},
-				"description": "{Basic Plenty Vault}\n\nHephaestus forges a vault: +500 gold on every remaining day of this week. Once per day. Only Hephaestus knows this spell.",
+				"description": "{Basic Plenty Vault}\n\nHephaestus forges a vault: +500 gold on every remaining day of this week. Casting it again in the same week does not stack. Only Hephaestus knows this spell.",
 				"cost": 20,
 				"power": 0
 			},
@@ -1653,7 +1653,7 @@
 						}
 					}
 				},
-				"description": "{Advanced Plenty Vault}\n\nHephaestus forges a vault: +750 gold on every remaining day of this week. Once per day. Only Hephaestus knows this spell.",
+				"description": "{Advanced Plenty Vault}\n\nHephaestus forges a vault: +750 gold on every remaining day of this week. Casting it again in the same week does not stack. Only Hephaestus knows this spell.",
 				"cost": 20,
 				"power": 0
 			},
@@ -1671,7 +1671,7 @@
 						}
 					}
 				},
-				"description": "{Expert Plenty Vault}\n\nHephaestus forges a vault: +1000 gold on every remaining day of this week. Once per day. Only Hephaestus knows this spell.",
+				"description": "{Expert Plenty Vault}\n\nHephaestus forges a vault: +1000 gold on every remaining day of this week. Casting it again in the same week does not stack. Only Hephaestus knows this spell.",
 				"cost": 20,
 				"power": 0
 			}

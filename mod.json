@@ -9,7 +9,7 @@
 			"config/translations/chinese.json"
 		]
 	},
-	"version": "0.1.8",
+	"version": "0.1.9",
 	"author": "yche2990",
 	"contact": "https://github.com/yche2990/aom-greek",
 	"modType": "Town",
@@ -52,6 +52,14 @@
 			"Wandering dwellings that hold several creatures now offer every one of them for recruitment; dwellings already placed on saved maps keep working",
 			"The computer's damage estimates follow the engine's higher limit on the attack and defence difference",
 			"Images use 256-colour palettes, so the download is much smaller; the game looks the same"
+		],
+		"0.1.9": [
+			"The Legends skill now gives its Attack and Defense bonus for each different legend in the army; a mistake in the script skipped it",
+			"Plenty Vault texts corrected: casting it again in the same week does not stack",
+			"The Hearth has an appearing animation, and an archer uses the right arrow",
+			"Cleaner hit and death animations for the town's creatures",
+			"Texts now say which healing effects do not resurrect fallen creatures",
+			"The wiki page matches the current rules, in English and Chinese"
 		]
 	},
 	"creatures": [
