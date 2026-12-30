@@ -214,7 +214,7 @@
 				"type": "GENERAL_DAMAGE_REDUCTION",
 				"val": 30,
 				"subtype": "damageTypeRanged",
-				"description": "{Shield Wall}\nTakes 30% less ranged damage",
+				"description": "{Shield Wall}\nReduces physical damage from ranged attacks by 30%.",
 				"icon": "aom/gre/abicons/shieldWall.png"
 			}
 		},
@@ -405,13 +405,13 @@
 			"b0_first_strike": {
 				"type": "FIRST_STRIKE",
 				"val": 0,
-				"description": "{First Strike}\nRetaliates before melee\nattacks",
+				"description": "{First Strike}\nRetaliates before melee attacks.",
 				"icon": "aom/gre/abicons/firstStrike.png"
 			},
 			"b1_enemy_defence_reduction": {
 				"type": "ENEMY_DEFENCE_REDUCTION",
 				"val": 20,
-				"description": "{Divine Weapon}\nIgnores 20% of the target's\nDefense",
+				"description": "{Divine Weapon}\nWhen attacking, ignores 20% of the defender's Defense skill.",
 				"icon": "aom/gre/abicons/divineWeapon.png"
 			}
 		},
@@ -835,7 +835,7 @@
 			"b0_enemy_defence_reduction": {
 				"type": "ENEMY_DEFENCE_REDUCTION",
 				"val": 30,
-				"description": "{Armor-Piercing Bolt}\nIgnores 30% of the target's\nDefense",
+				"description": "{Armor-Piercing Bolt}\nWhen attacking, ignores 30% of the defender's Defense skill.",
 				"icon": "aom/gre/abicons/armorBolt.png",
 				"stacking": "aomGreToxotesBoltExpEnemyDefenceReduction"
 			}
@@ -1072,7 +1072,7 @@
 			"b0_no_distance_penalty": {
 				"type": "NO_DISTANCE_PENALTY",
 				"val": 0,
-				"description": "{Hawk Eye}\nNo range penalty",
+				"description": "{Hawk Eye}\nRanged attacks always deal full damage, regardless of distance.",
 				"icon": "aom/gre/abicons/hawkEye.png"
 			}
 		},
@@ -1308,7 +1308,7 @@
 				"type": "GENERAL_DAMAGE_REDUCTION",
 				"val": 30,
 				"subtype": "damageTypeMelee",
-				"description": "{Winged Steed}\nTakes 30% less melee damage",
+				"description": "{Winged Steed}\nReduces physical damage from melee attacks by 30%.",
 				"icon": "aom/gre/abicons/pegasus.png"
 			},
 			"b1_aom_myth": {
@@ -1508,13 +1508,13 @@
 				"type": "GENERAL_DAMAGE_REDUCTION",
 				"val": 30,
 				"subtype": "damageTypeMelee",
-				"description": "{Winged Steed}\nTakes 30% less melee damage",
+				"description": "{Winged Steed}\nReduces physical damage from melee attacks by 30%.",
 				"icon": "aom/gre/abicons/pegasus.png"
 			},
 			"b1_return_after_strike": {
 				"type": "RETURN_AFTER_STRIKE",
 				"val": 0,
-				"description": "{Hit and Run}\nReturns after attacking",
+				"description": "{Hit and Run}\nReturns to its initial position after a melee attack.",
 				"icon": "aom/gre/abicons/hitRun.png"
 			},
 			"b2_aom_myth": {
@@ -1713,13 +1713,13 @@
 				"type": "GENERAL_DAMAGE_REDUCTION",
 				"val": 30,
 				"subtype": "damageTypeMelee",
-				"description": "{Winged Steed}\nTakes 30% less melee damage",
+				"description": "{Winged Steed}\nReduces physical damage from melee attacks by 30%.",
 				"icon": "aom/gre/abicons/pegasus.png"
 			},
 			"b1_magic_resistance": {
 				"type": "MAGIC_RESISTANCE",
 				"val": 20,
-				"description": "{Golden Bridle}\n20% chance to resist enemy\nspells",
+				"description": "{Golden Bridle}\nHas a 20% chance to resist a hostile spell.",
 				"icon": "aom/gre/abicons/goldBridle.png",
 				"stacking": "aomGrePegasusBridleExpMagicResistance"
 			},
@@ -1920,7 +1920,7 @@
 				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "aomGreExtra",
 				"val": 50,
-				"description": "{Ambush}\nFirst attack in each battle\ndeals +50% damage",
+				"description": "{Ambush}\nThe first attack in each battle deals 50% extra damage.",
 				"icon": "aom/gre/abicons/ambush.png",
 				"addInfo": {
 					"once": true,
@@ -2166,7 +2166,7 @@
 				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "aomGreExtra",
 				"val": 50,
-				"description": "{Ambush}\nFirst attack in each battle\ndeals +50% damage",
+				"description": "{Ambush}\nThe first attack in each battle deals 50% extra damage.",
 				"icon": "aom/gre/abicons/ambush.png",
 				"addInfo": {
 					"once": true,
@@ -2177,7 +2177,7 @@
 				"type": "GENERAL_DAMAGE_REDUCTION",
 				"val": 20,
 				"subtype": "damageTypeAll",
-				"description": "{Oaken Body}\nTakes 20% less damage",
+				"description": "{Oaken Body}\nReduces physical damage from both melee and ranged attacks by 20%.",
 				"icon": "aom/gre/abicons/oakBody.png"
 			},
 			"b2_aom_myth": {
@@ -2418,7 +2418,7 @@
 				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "aomGreExtra",
 				"val": 50,
-				"description": "{Ambush}\nFirst attack in each battle\ndeals +50% damage",
+				"description": "{Ambush}\nThe first attack in each battle deals 50% extra damage.",
 				"icon": "aom/gre/abicons/ambush.png",
 				"addInfo": {
 					"once": true,
@@ -2428,7 +2428,7 @@
 			"b1_no_melee_penalty": {
 				"type": "NO_MELEE_PENALTY",
 				"val": 0,
-				"description": "{Close Quarters}\nNo melee penalty",
+				"description": "{Close Quarters}\nThis ranged unit deals full damage in melee.",
 				"icon": "aom/gre/abicons/laurel.png"
 			},
 			"b2_aom_myth": {
@@ -2666,7 +2666,7 @@
 				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "aomGreRoar",
 				"val": 50,
-				"description": "{Roar}\nFirst attack: enemies within\n2 hexes take 50%",
+				"description": "{Roar}\nThe first attack also deals 50% damage to enemies within 2 hexes.",
 				"icon": "aom/gre/abicons/roar.png"
 			},
 			"b1_aom_myth": {
@@ -2863,14 +2863,14 @@
 				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "aomGreRoar",
 				"val": 50,
-				"description": "{Roar}\nFirst attack: enemies within\n2 hexes take 50%",
+				"description": "{Roar}\nThe first attack also deals 50% damage to enemies within 2 hexes.",
 				"icon": "aom/gre/abicons/roar.png"
 			},
 			"b1_general_damage_reduction": {
 				"type": "GENERAL_DAMAGE_REDUCTION",
 				"val": 20,
 				"subtype": "damageTypeAll",
-				"description": "{Golden Mane}\nTakes 20% less damage",
+				"description": "{Golden Mane}\nReduces physical damage from both melee and ranged attacks by 20%.",
 				"icon": "aom/gre/abicons/goldMane.png"
 			},
 			"b2_aom_myth": {
@@ -3066,13 +3066,13 @@
 				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "aomGreRoar",
 				"val": 50,
-				"description": "{Roar}\nFirst attack: enemies within\n2 hexes take 50%",
+				"description": "{Roar}\nThe first attack also deals 50% damage to enemies within 2 hexes.",
 				"icon": "aom/gre/abicons/roar.png"
 			},
 			"b1_attacks_all_adjacent": {
 				"type": "ATTACKS_ALL_ADJACENT",
 				"val": 0,
-				"description": "{Sweep}\nAttacks all adjacent enemies",
+				"description": "{Sweep}\nAttacks all adjacent enemies.",
 				"icon": "aom/gre/abicons/sweep.png"
 			},
 			"b2_aom_myth": {
@@ -3268,7 +3268,7 @@
 				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "aomGreLure",
 				"val": 4,
-				"description": "{Lure}\nPulls in an enemy within 4\nhexes; no retaliation",
+				"description": "{Lure}\nEach round pulls in an enemy within 4 hexes. It cannot retaliate this round.",
 				"icon": "aom/gre/abicons/lure.png"
 			},
 			"b1_aom_myth": {
@@ -3465,7 +3465,7 @@
 				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "aomGreLure",
 				"val": 4,
-				"description": "{Lure}\nPulls in an enemy within 4\nhexes; no retaliation",
+				"description": "{Lure}\nEach round pulls in an enemy within 4 hexes. It cannot retaliate this round.",
 				"icon": "aom/gre/abicons/lure.png"
 			},
 			"b1_spell_after_attack": {
@@ -3475,7 +3475,7 @@
 				"addInfo": [
 					0
 				],
-				"description": "{Charming Song}\n30% chance to cast\nForgetfulness",
+				"description": "{Charming Song}\nHas a 30% chance to cast Forgetfulness.",
 				"icon": "aom/gre/abicons/charmSong.png"
 			},
 			"b2_aom_myth": {
@@ -3671,13 +3671,13 @@
 				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "aomGreLure",
 				"val": 4,
-				"description": "{Lure}\nPulls in an enemy within 4\nhexes; no retaliation",
+				"description": "{Lure}\nEach round pulls in an enemy within 4 hexes. It cannot retaliate this round.",
 				"icon": "aom/gre/abicons/lure.png"
 			},
 			"b1_double_damage_chance": {
 				"type": "DOUBLE_DAMAGE_CHANCE",
 				"val": 25,
-				"description": "{Reef Fang}\n25% chance to deal double\ndamage",
+				"description": "{Reef Fang}\nHas a 25% chance of dealing double base damage when attacking.",
 				"icon": "aom/gre/abicons/reefFang.png",
 				"stacking": "aomGreSirenFangExpDoubleDamageChance"
 			},
@@ -3875,7 +3875,7 @@
 				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "aomGreHeads",
 				"val": 2,
-				"description": "{Regrowth}\nA head each round (max 3):\n+2 Attack, +1 retal.",
+				"description": "{Regrowth}\nGrows 1 head every round, up to 3. Each grants +2 Attack and 1 retaliation.",
 				"icon": "aom/gre/abicons/heads.png",
 				"addInfo": {
 					"max": 3
@@ -4086,7 +4086,7 @@
 				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "aomGreHeads",
 				"val": 2,
-				"description": "{Regrowth}\nA head each round (max 3):\n+2 Attack, +1 retal.",
+				"description": "{Regrowth}\nGrows 1 head every round, up to 3. Each grants +2 Attack and 1 retaliation.",
 				"icon": "aom/gre/abicons/heads.png",
 				"addInfo": {
 					"max": 3
@@ -4095,7 +4095,7 @@
 			"b1_attacks_all_adjacent": {
 				"type": "ATTACKS_ALL_ADJACENT",
 				"val": 0,
-				"description": "{Six Heads}\nAttacks all adjacent enemies",
+				"description": "{Six Heads}\nAttacks all adjacent enemies.",
 				"icon": "aom/gre/abicons/sixHeads.png"
 			},
 			"b2_aom_myth": {
@@ -4302,7 +4302,7 @@
 				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "aomGreHeads",
 				"val": 2,
-				"description": "{Regrowth}\nA head each round (max 3):\n+2 Attack, +1 retal.",
+				"description": "{Regrowth}\nGrows 1 head every round, up to 3. Each grants +2 Attack and 1 retaliation.",
 				"icon": "aom/gre/abicons/heads.png",
 				"addInfo": {
 					"max": 3
@@ -4311,7 +4311,7 @@
 			"b1_additional_retaliation": {
 				"type": "ADDITIONAL_RETALIATION",
 				"val": 2,
-				"description": "{Reef}\n+2 retaliations per round",
+				"description": "{Reef}\nThis unit can retaliate 2 additional time(s).",
 				"icon": "aom/gre/abicons/reef.png"
 			},
 			"b2_aom_myth": {
@@ -4689,7 +4689,7 @@
 					"type": "FEARFUL",
 					"valueType": "AT_MOST",
 					"val": 0,
-					"description": "{Fearless}\nImmune to fear"
+					"description": "{Fearless}\nImmune to Fear ability."
 				},
 				"values": [
 					false,
@@ -4912,7 +4912,7 @@
 					"type": "FEARFUL",
 					"valueType": "AT_MOST",
 					"val": 0,
-					"description": "{Fearless}\nImmune to fear"
+					"description": "{Fearless}\nImmune to Fear ability."
 				},
 				"values": [
 					false,
@@ -5134,7 +5134,7 @@
 					"type": "FEARFUL",
 					"valueType": "AT_MOST",
 					"val": 0,
-					"description": "{Fearless}\nImmune to fear"
+					"description": "{Fearless}\nImmune to Fear ability."
 				},
 				"values": [
 					false,
@@ -5364,7 +5364,7 @@
 				"type": "HATES_TRAIT",
 				"val": 50,
 				"subtype": "SHOOTER",
-				"description": "{Anti-Archer}\n+50% damage to shooters",
+				"description": "{Anti-Archer}\nDeals 50% extra damage to shooters.",
 				"icon": "aom/gre/abicons/antiRanged.png"
 			}
 		},
@@ -5598,7 +5598,7 @@
 				"type": "HATES_TRAIT",
 				"val": 50,
 				"subtype": "SHOOTER",
-				"description": "{Charge}\n+50% damage to shooters",
+				"description": "{Charge}\nDeals 50% extra damage to shooters.",
 				"icon": "aom/gre/abicons/antiRanged.png"
 			},
 			"skeletonTarget": {
@@ -5791,7 +5791,7 @@
 				"type": "HATES_TRAIT",
 				"val": 50,
 				"subtype": "JOUSTING",
-				"description": "{Lance}\n+50% damage to charging\ncavalry",
+				"description": "{Lance}\nDeals 50% extra damage to charging cavalry.",
 				"icon": "aom/gre/abicons/lance.png"
 			},
 			"skeletonTarget": {
@@ -5993,7 +5993,7 @@
 				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "aomGreRise",
 				"val": 20,
-				"description": "{Underworld Rising}\n20% of fallen friendly\nhumanoids rise as Shades",
+				"description": "{Underworld Rising}\n20% of fallen friendly humanoids rise as Shades.",
 				"icon": "aom/gre/abicons/rise.png",
 				"propagator": "BATTLE_WIDE"
 			}
@@ -6185,7 +6185,7 @@
 			"b1_attacks_all_adjacent": {
 				"type": "ATTACKS_ALL_ADJACENT",
 				"val": 0,
-				"description": "{Poseidon's Wrath}\nAttacks all adjacent enemies",
+				"description": "{Poseidon's Wrath}\nAttacks all adjacent enemies.",
 				"icon": "aom/gre/abicons/poseidonWrath.png"
 			},
 			"skeletonTarget": {
@@ -6380,14 +6380,14 @@
 			"b0_return_after_strike": {
 				"type": "RETURN_AFTER_STRIKE",
 				"val": 0,
-				"description": "{Hit and Run}\nReturns after attacking",
+				"description": "{Hit and Run}\nReturns to its initial position after a melee attack.",
 				"icon": "aom/gre/abicons/hitRun.png"
 			},
 			"b1_combat_event_trigger": {
 				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "aomGreToss",
 				"val": 20,
-				"description": "{Abduct}\n20% chance to carry the\ntarget 3 hexes away",
+				"description": "{Abduct}\nHas a 20% chance to carry the target 3 hexes away.",
 				"icon": "aom/gre/abicons/abduct.png",
 				"addInfo": {
 					"mode": "abduct"
@@ -6583,7 +6583,7 @@
 				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "aomGreWolf",
 				"val": 15,
-				"description": "{Feral Surge}\n15% of humanoids it kills\nrise as wolves",
+				"description": "{Feral Surge}\n15% of humanoids it kills rise as wolves.",
 				"icon": "aom/gre/abicons/wolf.png"
 			},
 			"b1_aom_myth": {
@@ -6778,7 +6778,7 @@
 			"b0_shoots_all_adjacent": {
 				"type": "SHOOTS_ALL_ADJACENT",
 				"val": 0,
-				"description": "{Boulder}\nShots also hit enemies\naround the target",
+				"description": "{Boulder}\nShots also hit enemies around the target.",
 				"icon": "aom/gre/abicons/boulder.png"
 			},
 			"b1_catapult": {
@@ -7019,7 +7019,7 @@
 				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "aomGreToss",
 				"val": 100,
-				"description": "{Gore}\nKnocks the target back 1\nhex; no retaliation",
+				"description": "{Gore}\nKnocks the target back 1 hex. It cannot retaliate until its next turn.",
 				"icon": "aom/gre/abicons/gore.png",
 				"addInfo": {
 					"mode": "knock"
@@ -7217,14 +7217,14 @@
 			"b0_no_distance_penalty": {
 				"type": "NO_DISTANCE_PENALTY",
 				"val": 0,
-				"description": "{Horse Archer}\nNo range penalty",
+				"description": "{Horse Archer}\nRanged attacks always deal full damage, regardless of distance.",
 				"icon": "aom/gre/abicons/horseArcher.png"
 			},
 			"b1_combat_event_trigger": {
 				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "aomGreVolley",
 				"val": 100,
-				"description": "{Volley}\nOnce per battle a shot hits\nall around the target",
+				"description": "{Volley}\nOnce per battle a shot hits all around the target.",
 				"icon": "aom/gre/abicons/volley.png"
 			},
 			"b2_aom_myth": {
@@ -7461,7 +7461,7 @@
 			"b0_shoots_all_adjacent": {
 				"type": "SHOOTS_ALL_ADJACENT",
 				"val": 0,
-				"description": "{Tail Spikes}\nShots also hit enemies\naround the target",
+				"description": "{Tail Spikes}\nShots also hit enemies around the target.",
 				"icon": "aom/gre/abicons/spikes.png"
 			},
 			"b1_aom_myth": {
@@ -7706,7 +7706,7 @@
 				"addInfo": [
 					0
 				],
-				"description": "{Stone Gaze}\n20% chance to petrify the\ntarget",
+				"description": "{Stone Gaze}\nHas a 20% chance to petrify the target.",
 				"icon": "aom/gre/abicons/stoneGaze.png"
 			},
 			"b2_aom_myth": {
@@ -8135,14 +8135,14 @@
 			"b0_enemy_defence_reduction": {
 				"type": "ENEMY_DEFENCE_REDUCTION",
 				"val": 40,
-				"description": "{Giant Strength}\nIgnores 40% of the target's\nDefense",
+				"description": "{Giant Strength}\nWhen attacking, ignores 40% of the defender's Defense skill.",
 				"icon": "aom/gre/abicons/giantStrength.png"
 			},
 			"b1_combat_event_trigger": {
 				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "aomGreToss",
 				"val": 25,
-				"description": "{Hurl}\n25%: throws the target 3\nhexes, +50% damage",
+				"description": "{Hurl}\nHas a 25% chance to throw the target 3 hexes away, dealing 50% extra damage.",
 				"icon": "aom/gre/abicons/throw.png",
 				"addInfo": {
 					"mode": "throw"
@@ -8342,7 +8342,7 @@
 				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "aomGreGrow",
 				"val": 2,
-				"description": "{Nine Heads}\n+2 Attack per enemy stack\ndestroyed (max +10)",
+				"description": "{Nine Heads}\nGains +2 Attack for each enemy stack destroyed, up to 10.",
 				"icon": "aom/gre/abicons/nineHeads.png",
 				"addInfo": {
 					"cap": 10
@@ -8552,7 +8552,7 @@
 				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "aomGreBurst",
 				"val": 50,
-				"description": "{Shell Burst}\nWhen killed, damages\nadjacent enemies",
+				"description": "{Shell Burst}\nWhen killed, damages adjacent enemies.",
 				"icon": "aom/gre/abicons/burst.png"
 			},
 			"b2_aom_myth": {
@@ -8749,7 +8749,7 @@
 			"b1_hp_regeneration": {
 				"type": "HP_REGENERATION",
 				"val": 30,
-				"description": "{Devour}\nRegains 30 health each round",
+				"description": "{Devour}\nHeals 30 hit points every round.",
 				"icon": "aom/gre/abicons/eat.png"
 			},
 			"b2_aom_myth": {
@@ -8918,7 +8918,7 @@
 					"type": "FEARFUL",
 					"valueType": "AT_MOST",
 					"val": 0,
-					"description": "{Fearless}\nImmune to fear"
+					"description": "{Fearless}\nImmune to Fear ability."
 				},
 				"values": [
 					false,
@@ -8965,7 +8965,7 @@
 				"type": "HATES_TRAIT",
 				"val": 50,
 				"subtype": "AOM_MYTH",
-				"description": "{Myth Slayer}\n+50% damage to myth units",
+				"description": "{Myth Slayer}\nDeals 50% extra damage to myth units.",
 				"icon": "aom/gre/abicons/mythSlayer.png"
 			},
 			"b1_aom_gre_hero": {
@@ -8978,7 +8978,7 @@
 				"val": 1,
 				"propagator": "ARMY",
 				"stacking": "aomGreFleece",
-				"description": "{Golden Fleece}\nArmy +1 Morale",
+				"description": "{Golden Fleece}\nIncreases allied morale by 1.",
 				"icon": "aom/gre/abicons/fleece.png"
 			}
 		},
@@ -9167,7 +9167,7 @@
 				"type": "HATES_TRAIT",
 				"val": 50,
 				"subtype": "AOM_MYTH",
-				"description": "{Myth Slayer}\n+50% damage to myth units",
+				"description": "{Myth Slayer}\nDeals 50% extra damage to myth units.",
 				"icon": "aom/gre/abicons/mythSlayer.png"
 			},
 			"b1_aom_gre_hero": {
@@ -9179,7 +9179,7 @@
 				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "aomGreGrow",
 				"val": 3,
-				"description": "{Twelve Labors}\n+3 Attack per myth stack\nkilled (max +15)",
+				"description": "{Twelve Labors}\nGains +3 Attack for each myth stack killed, up to 15.",
 				"icon": "aom/gre/abicons/labors.png",
 				"addInfo": {
 					"myth": true,
@@ -9375,7 +9375,7 @@
 				"type": "HATES_TRAIT",
 				"val": 50,
 				"subtype": "AOM_MYTH",
-				"description": "{Myth Slayer}\n+50% damage to myth units",
+				"description": "{Myth Slayer}\nDeals 50% extra damage to myth units.",
 				"icon": "aom/gre/abicons/mythSlayer.png"
 			},
 			"b1_aom_gre_hero": {
@@ -9386,7 +9386,7 @@
 			"b2_no_distance_penalty": {
 				"type": "NO_DISTANCE_PENALTY",
 				"val": 0,
-				"description": "{Master Archer}\nNo range penalty",
+				"description": "{Master Archer}\nRanged attacks always deal full damage, regardless of distance.",
 				"icon": "aom/gre/abicons/archer.png"
 			}
 		},
@@ -9620,7 +9620,7 @@
 				"type": "HATES_TRAIT",
 				"val": 50,
 				"subtype": "AOM_MYTH",
-				"description": "{Myth Slayer}\n+50% damage to myth units",
+				"description": "{Myth Slayer}\nDeals 50% extra damage to myth units.",
 				"icon": "aom/gre/abicons/mythSlayer.png"
 			},
 			"b1_aom_gre_hero": {
@@ -9823,7 +9823,7 @@
 				"type": "HATES_TRAIT",
 				"val": 50,
 				"subtype": "AOM_MYTH",
-				"description": "{Myth Slayer}\n+50% damage to myth units",
+				"description": "{Myth Slayer}\nDeals 50% extra damage to myth units.",
 				"icon": "aom/gre/abicons/mythSlayer.png"
 			},
 			"b1_aom_gre_hero": {
@@ -9835,7 +9835,7 @@
 				"type": "GENERAL_DAMAGE_REDUCTION",
 				"val": 40,
 				"subtype": "damageTypeRanged",
-				"description": "{Great Shield}\nTakes 40% less ranged damage",
+				"description": "{Great Shield}\nReduces physical damage from ranged attacks by 40%.",
 				"icon": "aom/gre/abicons/bigShield.png"
 			}
 		},
@@ -10024,7 +10024,7 @@
 				"type": "HATES_TRAIT",
 				"val": 50,
 				"subtype": "AOM_MYTH",
-				"description": "{Myth Slayer}\n+50% damage to myth units",
+				"description": "{Myth Slayer}\nDeals 50% extra damage to myth units.",
 				"icon": "aom/gre/abicons/mythSlayer.png"
 			},
 			"b1_aom_gre_hero": {
@@ -10040,14 +10040,14 @@
 				"type": "GENERAL_DAMAGE_REDUCTION",
 				"val": 30,
 				"subtype": "damageTypeMelee",
-				"description": "{Invulnerable}\nTakes 30% less melee damage",
+				"description": "{Invulnerable}\nReduces physical damage from melee attacks by 30%.",
 				"icon": "aom/gre/abicons/invulnerable.png"
 			},
 			"b4_general_damage_reduction": {
 				"type": "GENERAL_DAMAGE_REDUCTION",
 				"val": -30,
 				"subtype": "damageTypeRanged",
-				"description": "{Achilles' Heel}\nTakes 30% more ranged damage",
+				"description": "{Achilles' Heel}\nTakes 30% more ranged damage.",
 				"icon": "aom/gre/abicons/heel.png"
 			},
 			"skeletonTarget": {
@@ -10244,7 +10244,7 @@
 				"type": "HATES_TRAIT",
 				"val": 50,
 				"subtype": "AOM_MYTH",
-				"description": "{Myth Slayer}\n+50% damage to myth units",
+				"description": "{Myth Slayer}\nDeals 50% extra damage to myth units.",
 				"icon": "aom/gre/abicons/mythSlayer.png"
 			},
 			"b1_aom_gre_hero": {
@@ -10256,7 +10256,7 @@
 				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "aomGreMentor",
 				"val": 10,
-				"description": "{Mentor}\nEach round heals allies\nwithin 3 hexes by 10% (no resurrection)",
+				"description": "{Mentor}\nEach round heals allies within 3 hexes by 10% (no resurrection).",
 				"icon": "aom/gre/abicons/mentor.png"
 			}
 		},
@@ -10487,7 +10487,7 @@
 				"type": "HATES_TRAIT",
 				"val": 50,
 				"subtype": "AOM_MYTH",
-				"description": "{Myth Slayer}\n+50% damage to myth units",
+				"description": "{Myth Slayer}\nDeals 50% extra damage to myth units.",
 				"icon": "aom/gre/abicons/mythSlayer.png"
 			},
 			"b1_aom_gre_hero": {
@@ -10499,7 +10499,7 @@
 				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "aomGreStone",
 				"val": 25,
-				"description": "{Gorgon Head}\n25% chance to petrify a myth\nunit for 1 round",
+				"description": "{Gorgon Head}\nHas a 25% chance to petrify a myth unit for 1 round.",
 				"icon": "aom/gre/abicons/medusaHead.png",
 				"addInfo": {
 					"myth": true,
@@ -10692,7 +10692,7 @@
 				"type": "HATES_TRAIT",
 				"val": 50,
 				"subtype": "AOM_MYTH",
-				"description": "{Myth Slayer}\n+50% damage to myth units",
+				"description": "{Myth Slayer}\nDeals 50% extra damage to myth units.",
 				"icon": "aom/gre/abicons/mythSlayer.png"
 			},
 			"b1_aom_gre_hero": {
@@ -10704,7 +10704,7 @@
 				"type": "HATE",
 				"val": 50,
 				"subtype": "aomGreMinotaur",
-				"description": "{Bull Slayer}\nA further +50% damage to\nMinotaurs",
+				"description": "{Bull Slayer}\nDeals another 50% extra damage to Minotaurs.",
 				"icon": "aom/gre/abicons/bullSlayer.png"
 			},
 			"b3_hate": {
@@ -10911,7 +10911,7 @@
 				"type": "HATES_TRAIT",
 				"val": 50,
 				"subtype": "AOM_MYTH",
-				"description": "{Myth Slayer}\n+50% damage to myth units",
+				"description": "{Myth Slayer}\nDeals 50% extra damage to myth units.",
 				"icon": "aom/gre/abicons/mythSlayer.png"
 			},
 			"b1_aom_gre_hero": {
@@ -10922,7 +10922,7 @@
 			"b2_flying": {
 				"type": "FLYING",
 				"val": 0,
-				"description": "{Swift Foot}\nMoves over obstacles",
+				"description": "{Swift Foot}\nMoves over obstacles.",
 				"icon": "aom/gre/abicons/swiftFoot.png"
 			}
 		},
@@ -11114,7 +11114,7 @@
 				"type": "HATES_TRAIT",
 				"val": 50,
 				"subtype": "AOM_MYTH",
-				"description": "{Myth Slayer}\n+50% damage to myth units",
+				"description": "{Myth Slayer}\nDeals 50% extra damage to myth units.",
 				"icon": "aom/gre/abicons/mythSlayer.png"
 			},
 			"b1_aom_gre_hero": {
@@ -11126,7 +11126,7 @@
 				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "aomGreAura",
 				"val": 10,
-				"description": "{War Girdle}\nAdjacent friendly shooters\ndeal +10% damage",
+				"description": "{War Girdle}\nAdjacent allied shooters deal 10% extra damage.",
 				"icon": "aom/gre/abicons/girdle.png",
 				"addInfo": {
 					"kind": "belt"
@@ -11360,7 +11360,7 @@
 				"type": "HATES_TRAIT",
 				"val": 50,
 				"subtype": "AOM_MYTH",
-				"description": "{Myth Slayer}\n+50% damage to myth units",
+				"description": "{Myth Slayer}\nDeals 50% extra damage to myth units.",
 				"icon": "aom/gre/abicons/mythSlayer.png"
 			},
 			"b1_aom_gre_hero": {
@@ -11371,7 +11371,7 @@
 			"b2_attacks_all_adjacent": {
 				"type": "ATTACKS_ALL_ADJACENT",
 				"val": 0,
-				"description": "{Sweep}\nAttacks all adjacent enemies",
+				"description": "{Sweep}\nAttacks all adjacent enemies.",
 				"icon": "aom/gre/abicons/sweep.png"
 			}
 		},
@@ -11560,7 +11560,7 @@
 				"type": "HATES_TRAIT",
 				"val": 50,
 				"subtype": "AOM_MYTH",
-				"description": "{Myth Slayer}\n+50% damage to myth units",
+				"description": "{Myth Slayer}\nDeals 50% extra damage to myth units.",
 				"icon": "aom/gre/abicons/mythSlayer.png"
 			},
 			"b1_aom_gre_hero": {
@@ -11572,7 +11572,7 @@
 				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "aomGreAura",
 				"val": 25,
-				"description": "{Lyre}\nAdjacent humanoids +25%\ndamage vs myth units",
+				"description": "{Lyre}\nAdjacent humanoid allies deal 25% extra damage to myth units.",
 				"icon": "aom/gre/abicons/lyre.png",
 				"addInfo": {
 					"kind": "lyre"
@@ -11764,7 +11764,7 @@
 				"type": "HATES_TRAIT",
 				"val": 50,
 				"subtype": "AOM_MYTH",
-				"description": "{Myth Slayer}\n+50% damage to myth units",
+				"description": "{Myth Slayer}\nDeals 50% extra damage to myth units.",
 				"icon": "aom/gre/abicons/mythSlayer.png"
 			},
 			"b1_aom_gre_hero": {
@@ -11776,7 +11776,7 @@
 				"type": "HATES_TRAIT",
 				"val": 100,
 				"subtype": "AOM_GRE_HEADGROWER",
-				"description": "{Seared Necks}\n+100% vs head-growers; no\nnew head next round",
+				"description": "{Seared Necks}\nDeals double damage to units that grow heads. They grow no head next round.",
 				"icon": "aom/gre/abicons/sear.png"
 			},
 			"b3_combat_event_trigger": {
@@ -11979,7 +11979,7 @@
 				"type": "HATES_TRAIT",
 				"val": 50,
 				"subtype": "AOM_MYTH",
-				"description": "{Myth Slayer}\n+50% damage to myth units",
+				"description": "{Myth Slayer}\nDeals 50% extra damage to myth units.",
 				"icon": "aom/gre/abicons/mythSlayer.png"
 			},
 			"b1_aom_gre_hero": {
@@ -11991,7 +11991,7 @@
 				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "aomGreExtra",
 				"val": 20,
-				"description": "{Near the Sun}\nAttacks add 20% fire damage",
+				"description": "{Near the Sun}\nAttacks add 20% fire damage.",
 				"icon": "aom/gre/abicons/sunFire.png",
 				"addInfo": {
 					"school": "fire",
@@ -12184,7 +12184,7 @@
 				"type": "HATES_TRAIT",
 				"val": 50,
 				"subtype": "AOM_MYTH",
-				"description": "{Myth Slayer}\n+50% damage to myth units",
+				"description": "{Myth Slayer}\nDeals 50% extra damage to myth units.",
 				"icon": "aom/gre/abicons/mythSlayer.png"
 			},
 			"b1_aom_gre_hero": {
@@ -12196,7 +12196,7 @@
 				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "aomGreStone",
 				"val": 15,
-				"description": "{Golden Touch}\n15% chance to turn the\ntarget to gold for 1 round",
+				"description": "{Golden Touch}\nHas a 15% chance to turn the target to gold for 1 round.",
 				"icon": "aom/gre/abicons/goldTouch.png",
 				"addInfo": {
 					"log": 9
@@ -12390,7 +12390,7 @@
 			"siege": {
 				"type": "CATAPULT",
 				"subtype": "cyclopsShot",
-				"description": "{Siege Ballista}\nShoots walls and towers, 2\ntargets a shot"
+				"description": "{Siege Ballista}\nShoots walls and towers, 2 targets a shot."
 			},
 			"siegeShots": {
 				"type": "CATAPULT_EXTRA_SHOTS",
@@ -12406,7 +12406,7 @@
 				"type": "HATES_TRAIT",
 				"subtype": "SIEGE_WEAPON",
 				"val": 100,
-				"description": "{Machine Breaker}\nDouble damage to war\nmachines"
+				"description": "{Machine Breaker}\nDouble damage to war machines."
 			}
 		},
 		"shots": 12,
@@ -12499,12 +12499,12 @@
 			"siegeMachine": {
 				"type": "CATAPULT",
 				"subtype": "catapultShot",
-				"description": "{Siege}\nShoots only walls in sieges;\nauto-fires on defend"
+				"description": "{Siege}\nShoots only at walls during sieges. Fires automatically when defending."
 			},
 			"wm": {
 				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "aomGrePetroWM",
-				"description": "{Boulder}\nHits all around; burns from\nrank 4, 2 shots at 5",
+				"description": "{Boulder}\nHits all units around the target. Burns from rank 4 and shoots twice at rank 5.",
 				"icon": "aom/gre/abicons/boulder.png"
 			},
 			"k": {
@@ -12756,7 +12756,7 @@
 						"bonusType": "AOM_GRE_GOD_POSEIDON"
 					}
 				],
-				"description": "{Poseidon's Steed}\nIf the hero's patron is\nPoseidon, army +1 Speed",
+				"description": "{Poseidon's Steed}\nIncreases allied Speed by 1 if the hero's patron is Poseidon.",
 				"icon": "aom/gre/abicons/seaSteed.png"
 			},
 			"b2_aom_myth": {
@@ -12953,7 +12953,7 @@
 				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "aomGreToss",
 				"val": 100,
-				"description": "{Gore}\nKnocks the target back 1\nhex; no retaliation",
+				"description": "{Gore}\nKnocks the target back 1 hex. It cannot retaliate until its next turn.",
 				"icon": "aom/gre/abicons/gore.png",
 				"addInfo": {
 					"mode": "knock"
@@ -12967,7 +12967,7 @@
 			"boss_maze": {
 				"type": "ENEMY_DEFENCE_REDUCTION",
 				"val": 30,
-				"description": "{Lord of the Labyrinth}\nIgnores 30% of the target's\nDefense",
+				"description": "{Lord of the Labyrinth}\nWhen attacking, ignores 30% of the defender's Defense skill.",
 				"icon": "aom/gre/abicons/mazeLord.png"
 			}
 		},
@@ -13035,7 +13035,7 @@
 				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "aomGreGrow",
 				"val": 2,
-				"description": "{Nine Heads}\n+2 Attack per enemy stack\ndestroyed (max +10)",
+				"description": "{Nine Heads}\nGains +2 Attack for each enemy stack destroyed, up to 10.",
 				"icon": "aom/gre/abicons/nineHeads.png",
 				"addInfo": {
 					"cap": 10
@@ -13054,7 +13054,7 @@
 			"boss_regen": {
 				"type": "HP_REGENERATION",
 				"val": 100,
-				"description": "{Deathless Head}\nRegains 100 health each\nround",
+				"description": "{Deathless Head}\nHeals 100 hit points every round.",
 				"icon": "aom/gre/abicons/deathlessHead.png"
 			}
 		},
@@ -13117,14 +13117,14 @@
 			"b0_enemy_defence_reduction": {
 				"type": "ENEMY_DEFENCE_REDUCTION",
 				"val": 40,
-				"description": "{Giant Strength}\nIgnores 40% of the target's\nDefense",
+				"description": "{Giant Strength}\nWhen attacking, ignores 40% of the defender's Defense skill.",
 				"icon": "aom/gre/abicons/giantStrength.png"
 			},
 			"b1_combat_event_trigger": {
 				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "aomGreToss",
 				"val": 25,
-				"description": "{Hurl}\n25%: throws the target 3\nhexes, +50% damage",
+				"description": "{Hurl}\nHas a 25% chance to throw the target 3 hexes away, dealing 50% extra damage.",
 				"icon": "aom/gre/abicons/throw.png",
 				"addInfo": {
 					"mode": "throw"
@@ -13140,7 +13140,7 @@
 				"val": 25,
 				"addInfo": 3,
 				"subtype": "lightningBolt",
-				"description": "{Thunder Forge}\n25%: casts Lightning Bolt\n(level 3)",
+				"description": "{Thunder Forge}\nHas a 25% chance to cast level 3 Lightning Bolt after it attacks.",
 				"icon": "aom/gre/abicons/thunderForge.png"
 			}
 		},
@@ -13214,7 +13214,7 @@
 				"addInfo": [
 					0
 				],
-				"description": "{Stone Gaze}\n20% chance to petrify the\ntarget",
+				"description": "{Stone Gaze}\nHas a 20% chance to petrify the target.",
 				"icon": "aom/gre/abicons/stoneGaze.png"
 			},
 			"b2_aom_myth": {
@@ -13226,7 +13226,7 @@
 				"type": "GENERAL_DAMAGE_REDUCTION",
 				"val": 20,
 				"subtype": "damageTypeAll",
-				"description": "{Immortal Body}\nTakes 20% less damage",
+				"description": "{Immortal Body}\nReduces physical damage from both melee and ranged attacks by 20%.",
 				"icon": "aom/gre/abicons/gorgonBody.png"
 			}
 		},
@@ -13367,7 +13367,7 @@
 				"addInfo": {
 					"achilles": 4
 				},
-				"description": "{Patroclus' Vengeance}\nFirst stack lost: army +2\nAttack, +1 Speed",
+				"description": "{Patroclus' Vengeance}\nWhen the first stack is lost, your army gains +2 Attack and +1 Speed.",
 				"icon": "aom/gre/abicons/rage.png"
 			}
 		}
@@ -13404,7 +13404,7 @@
 				"type": "SPELL_AFTER_ATTACK",
 				"subtype": "dispelHelpful",
 				"val": 100,
-				"description": "{Light Fingers}\nStrips helpful spells from the target after attacking"
+				"description": "{Light Fingers}\nStrips helpful spells from the target after attacking."
 			}
 		},
 		"graphics": {
@@ -13460,7 +13460,7 @@
 				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "rebirth",
 				"val": 100,
-				"description": "{Child of the Earth}\nRises again once after the stack falls"
+				"description": "{Child of the Earth}\nRises again once after the stack falls."
 			}
 		},
 		"graphics": {
