@@ -61,7 +61,7 @@
 	"AOM_GRE_FAVOR": {
 		"hidden": false,
 		"creatureNature": false,
-		"description": "{Favor}\n${val} now, +1 per round;\nboons at 2, 3 and 5.",
+		"description": "{Favor}\nYou have ${val} Favor and gain 1 every round. Grants boons at 2, 3 and 5.",
 		"valueDescriptions": {
 			"1": "%s gain Divinity: favor %d.",
 			"2": "%s receive the boon of their patron: favor %d.",
@@ -74,7 +74,7 @@
 	"AOM_GRE_DIVINITY": {
 		"hidden": false,
 		"creatureNature": false,
-		"description": "{Divinity}\nIgnores 15% of the target's\nDefense.",
+		"description": "{Divinity}\nWhen attacking, ignores 15% of the defender's Defense skill.",
 		"valueDescriptions": {},
 		"graphics": {
 			"icon": "aom/gre/abicons/divineWeapon.png"
@@ -135,7 +135,7 @@
 	"AOM_GRE_PETRO_LV": {
 		"hidden": false,
 		"creatureNature": false,
-		"description": "{Greek Petrobolos}\nRank ${val} by Ballistics (5\nwith three skills)",
+		"description": "{Greek Petrobolos}\nWorks at rank ${val}, set by Ballistics. Rank 5 with all three skills.",
 		"valueDescriptions": {},
 		"graphics": {
 			"icon": "aom/gre/abicons/boulder.png"
@@ -144,7 +144,7 @@
 	"AOM_GRE_STONE": {
 		"hidden": false,
 		"creatureNature": false,
-		"description": "{Petrified}\nTurned to stone: cannot act,\ntakes half damage",
+		"description": "{Petrified}\nTurned to stone. This unit cannot act and takes half damage.",
 		"valueDescriptions": {},
 		"graphics": {
 			"icon": "aom/gre/abicons/medusaHead.png"
@@ -153,7 +153,7 @@
 	"AOM_GRE_LURED": {
 		"hidden": false,
 		"creatureNature": false,
-		"description": "{Lured}\nEnchanted by a Siren; cannot\nretaliate this round",
+		"description": "{Lured}\nEnchanted by a Siren. This unit cannot retaliate this round.",
 		"valueDescriptions": {},
 		"graphics": {
 			"icon": "aom/gre/abicons/lure.png"
@@ -162,7 +162,7 @@
 	"AOM_GRE_HEADS": {
 		"hidden": false,
 		"creatureNature": false,
-		"description": "{Regrowth}\n${val} new heads grown",
+		"description": "{Regrowth}\n${val} new heads grown.",
 		"valueDescriptions": {},
 		"graphics": {
 			"icon": "aom/gre/abicons/heads.png"
@@ -171,7 +171,7 @@
 	"AOM_GRE_GROW": {
 		"hidden": false,
 		"creatureNature": false,
-		"description": "{Battle Fury}\n+${val} Attack",
+		"description": "{Battle Fury}\nIncreases Attack by ${val}.",
 		"valueDescriptions": {},
 		"graphics": {
 			"icon": "aom/gre/abicons/labors.png"
@@ -180,7 +180,7 @@
 	"AOM_GRE_LYRE": {
 		"hidden": false,
 		"creatureNature": false,
-		"description": "{Lyre}\n+${val}% damage to myth\nunits",
+		"description": "{Lyre}\nDeals ${val}% extra damage to myth units.",
 		"valueDescriptions": {},
 		"graphics": {
 			"icon": "aom/gre/abicons/lyre.png"
@@ -189,7 +189,7 @@
 	"AOM_GRE_BELT": {
 		"hidden": false,
 		"creatureNature": false,
-		"description": "{War Girdle}\n+${val}% damage",
+		"description": "{War Girdle}\nIncreases damage by ${val}%.",
 		"valueDescriptions": {},
 		"graphics": {
 			"icon": "aom/gre/abicons/girdle.png"
@@ -198,7 +198,7 @@
 	"AOM_GRE_SEARED": {
 		"hidden": false,
 		"creatureNature": false,
-		"description": "{Seared Necks}\nNo head grows next round",
+		"description": "{Seared Necks}\nThis unit grows no head next round.",
 		"valueDescriptions": {},
 		"graphics": {
 			"icon": "aom/gre/abicons/sear.png"
@@ -215,7 +215,7 @@
 	"AOM_GRE_WITHERED": {
 		"hidden": false,
 		"creatureNature": false,
-		"description": "{Withered}\nCannot heal for ${val}\nrounds",
+		"description": "{Withered}\nThis unit cannot be healed for ${val} rounds.",
 		"graphics": {
 			"icon": "aom/gre/spells/aomGreWither_effect.png"
 		}
@@ -233,7 +233,7 @@
 	"AOM_GRE_PIG_BACK": {
 		"hidden": false,
 		"creatureNature": false,
-		"description": "{Swine Curse}\nChanges back in ${val}\nrounds",
+		"description": "{Swine Curse}\nChanges back in ${val} rounds.",
 		"graphics": {
 			"icon": "aom/gre/spells/aomGrePig_effect.png"
 		},
@@ -281,7 +281,7 @@
 	"AOM_GRE_PRAYER": {
 		"hidden": false,
 		"creatureNature": false,
-		"description": "{Temple Prayer}\n${val} prayer: next Greek\ngod power +${val}×8%",
+		"description": "{Temple Prayer}\nHas ${val} prayer. The next Greek god power is stronger by ${val}×8%.",
 		"graphics": {
 			"icon": "aom/gre/skills/aomGrePray_basic_32.png"
 		},

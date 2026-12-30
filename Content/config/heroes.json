@@ -9,7 +9,7 @@
 			"specialty": {
 				"name": "King of the Gods",
 				"tooltip": "King of the Gods",
-				"description": "Legend heroes +2 Attack and +1 Speed; the army gets +1 Attack for each different Legend hero on your side (max +4).\n\n{Affinity}: Zeus's god powers are stronger, see each spell."
+				"description": "Legend heroes get +2 Attack and +1 Speed; the army gets +1 Attack for each different Legend hero on your side (max +4).\n\n{Affinity}: Zeus's god powers are stronger, see each spell."
 			}
 		},
 		"images": {
@@ -56,7 +56,7 @@
 						"cap": 4
 					},
 					"icon": "aom/gre/abicons/specZeus.png",
-					"description": "{King of the Gods}\nLegends +${val} Attack, +1\nSpeed; +1 each (max 4)"
+					"description": "{King of the Gods}\nLegends gain +${val} Attack and +1 Speed. Each grants your army +1 Attack, up to 4."
 				},
 				"aomGreGod": {
 					"type": "AOM_GRE_GOD_ZEUS",
@@ -97,7 +97,7 @@
 			"specialty": {
 				"name": "Favor: Hoplites",
 				"tooltip": "Favor: Hoplites",
-				"description": "Favor +1 per round; boons at:\n{2 points}: Hoplites gain Divinity for 2 rounds.\n{3 points}: Aegis: Hoplites take 50% less ranged damage for 2 rounds.\n{5 points}: Fury of the Gods: all enemies -4 Defense for 2 rounds.\n\n{Affinity}: Zeus's god powers are stronger, see each spell."
+				"description": "Gains 1 Favor at the start of each round and receives a boon at each mark:\n{2 points}: Hoplites gain Divinity for 2 rounds.\n{3 points}: Aegis: Hoplites take 50% less ranged damage for 2 rounds.\n{5 points}: Fury of the Gods: reduces the Defense of all enemies by 4 for 2 rounds.\n\n{Affinity}: Zeus's god powers are stronger, see each spell."
 			}
 		},
 		"images": {
@@ -150,7 +150,7 @@
 						"god": "zeus"
 					},
 					"icon": "aom/gre/abicons/specFavor.png",
-					"description": "{Favor: Hoplites}\nFavor +${val} a round; boons\nat 2, 3 and 5"
+					"description": "{Favor: Hoplites}\nGains ${val} Favor every round. Grants boons at 2, 3 and 5 Favor."
 				},
 				"aomGreGod": {
 					"type": "AOM_GRE_GOD_ZEUS",
@@ -191,7 +191,7 @@
 			"specialty": {
 				"name": "Stone Skin Master",
 				"tooltip": "Stone Skin Master",
-				"description": "Stone Skin grows with hero level, more so on lower-level creatures.\n\n{Affinity}: Zeus's god powers are stronger, see each spell."
+				"description": "Casts Stone Skin with increased effect, based on hero level compared to the level of the target unit (the bonus is greater when used on weaker units).\n\n{Affinity}: Zeus's god powers are stronger, see each spell."
 			}
 		},
 		"images": {
@@ -272,7 +272,7 @@
 			"specialty": {
 				"name": "Favor: Nemean Lions",
 				"tooltip": "Favor: Nemean Lions",
-				"description": "Favor +1 per round; boons at:\n{2 points}: Nemean Lions gain Divinity for 2 rounds.\n{3 points}: Hera's Wrath: Nemean Lions +25% damage for 2 rounds.\n{5 points}: Fury of the Gods: all enemies -4 Defense for 2 rounds.\n\n{Affinity}: Zeus's god powers are stronger, see each spell."
+				"description": "Gains 1 Favor at the start of each round and receives a boon at each mark:\n{2 points}: Nemean Lions gain Divinity for 2 rounds.\n{3 points}: Hera's Wrath: Nemean Lions deal 25% more damage for 2 rounds.\n{5 points}: Fury of the Gods: reduces the Defense of all enemies by 4 for 2 rounds.\n\n{Affinity}: Zeus's god powers are stronger, see each spell."
 			}
 		},
 		"images": {
@@ -325,7 +325,7 @@
 						"god": "zeus"
 					},
 					"icon": "aom/gre/abicons/specFavor.png",
-					"description": "{Favor: Nemean Lions}\nFavor +${val} a round; boons\nat 2, 3 and 5"
+					"description": "{Favor: Nemean Lions}\nGains ${val} Favor every round. Grants boons at 2, 3 and 5 Favor."
 				},
 				"aomGreGod": {
 					"type": "AOM_GRE_GOD_ZEUS",
@@ -366,7 +366,7 @@
 			"specialty": {
 				"name": "Hoplites",
 				"tooltip": "Creature bonus: Hoplites",
-				"description": "Increases the Attack and Defense of Hoplites and their upgrades by 20% for every 1 level, and their Speed by 1.\n\n{Affinity}: Zeus's god powers are stronger, see each spell."
+				"description": "Increases the Speed of Hoplites and their upgrades by 1, and their Attack and Defense skills by 20% for every level attained.\n\n{Affinity}: Zeus's god powers are stronger, see each spell."
 			}
 		},
 		"images": {
@@ -600,7 +600,7 @@
 			"specialty": {
 				"name": "Lord of the Seas",
 				"tooltip": "Lord of the Seas",
-				"description": "At the start of battle a wave pushes enemy ground troops back 1 hex and deals 10 damage per hero level; your army +1 Speed.\n\n{Affinity}: Poseidon's god powers are stronger, see each spell."
+				"description": "At the start of battle a wave pushes enemy ground troops back 1 hex and deals 10 damage per hero level; increases the Speed of your army by 1.\n\n{Affinity}: Poseidon's god powers are stronger, see each spell."
 			}
 		},
 		"images": {
@@ -644,7 +644,7 @@
 					"val": 10,
 					"valueType": "BASE_NUMBER",
 					"icon": "aom/gre/abicons/specTide.png",
-					"description": "{Lord of the Seas}\nWave pushes foes 1 hex,\n${val} dmg per level"
+					"description": "{Lord of the Seas}\nAt the start of battle a wave pushes enemies 1 hex and deals ${val} damage per level."
 				},
 				"herolv": {
 					"type": "AOM_GRE_HEROLV",
@@ -691,7 +691,7 @@
 			"specialty": {
 				"name": "Favor: Pegasi",
 				"tooltip": "Favor: Pegasi",
-				"description": "Favor +1 per round; boons at:\n{2 points}: Pegasi gain Divinity for 2 rounds.\n{3 points}: Divine Speed: Pegasi +3 Speed for 2 rounds.\n{5 points}: Raging Sea: all enemies -3 Attack for 2 rounds.\n\n{Affinity}: Poseidon's god powers are stronger, see each spell."
+				"description": "Gains 1 Favor at the start of each round and receives a boon at each mark:\n{2 points}: Pegasi gain Divinity for 2 rounds.\n{3 points}: Divine Speed: Pegasi get +3 Speed for 2 rounds.\n{5 points}: Raging Sea: reduces the Attack of all enemies by 3 for 2 rounds.\n\n{Affinity}: Poseidon's god powers are stronger, see each spell."
 			}
 		},
 		"images": {
@@ -744,7 +744,7 @@
 						"god": "poseidon"
 					},
 					"icon": "aom/gre/abicons/specFavor.png",
-					"description": "{Favor: Pegasi}\nFavor +${val} a round; boons\nat 2, 3 and 5"
+					"description": "{Favor: Pegasi}\nGains ${val} Favor every round. Grants boons at 2, 3 and 5 Favor."
 				},
 				"aomGreGod": {
 					"type": "AOM_GRE_GOD_POSEIDON",
@@ -780,7 +780,7 @@
 			"specialty": {
 				"name": "Favor: Sirens",
 				"tooltip": "Favor: Sirens",
-				"description": "Favor +1 per round; boons at:\n{2 points}: Sirens gain Divinity for 2 rounds.\n{3 points}: Aphrodite's Favor: Sirens +4 Attack and Defense for 2 rounds.\n{5 points}: Raging Sea: all enemies -3 Attack for 2 rounds.\n\n{Affinity}: Poseidon's god powers are stronger, see each spell."
+				"description": "Gains 1 Favor at the start of each round and receives a boon at each mark:\n{2 points}: Sirens gain Divinity for 2 rounds.\n{3 points}: Aphrodite's Favor: Sirens get +4 Attack and Defense for 2 rounds.\n{5 points}: Raging Sea: reduces the Attack of all enemies by 3 for 2 rounds.\n\n{Affinity}: Poseidon's god powers are stronger, see each spell."
 			}
 		},
 		"images": {
@@ -833,7 +833,7 @@
 						"god": "poseidon"
 					},
 					"icon": "aom/gre/abicons/specFavor.png",
-					"description": "{Favor: Sirens}\nFavor +${val} a round; boons\nat 2, 3 and 5"
+					"description": "{Favor: Sirens}\nGains ${val} Favor every round. Grants boons at 2, 3 and 5 Favor."
 				},
 				"aomGreGod": {
 					"type": "AOM_GRE_GOD_POSEIDON",
@@ -869,7 +869,7 @@
 			"specialty": {
 				"name": "Favor: Scyllas",
 				"tooltip": "Favor: Scyllas",
-				"description": "Favor +1 per round; boons at:\n{2 points}: Scyllas gain Divinity for 2 rounds.\n{3 points}: Smith-God's Armor: Scyllas take 50% less damage this round.\n{5 points}: Raging Sea: all enemies -3 Attack for 2 rounds.\n\n{Affinity}: Poseidon's god powers are stronger, see each spell."
+				"description": "Gains 1 Favor at the start of each round and receives a boon at each mark:\n{2 points}: Scyllas gain Divinity for 2 rounds.\n{3 points}: Smith-God's Armor: Scyllas take 50% less damage this round.\n{5 points}: Raging Sea: reduces the Attack of all enemies by 3 for 2 rounds.\n\n{Affinity}: Poseidon's god powers are stronger, see each spell."
 			}
 		},
 		"images": {
@@ -922,7 +922,7 @@
 						"god": "poseidon"
 					},
 					"icon": "aom/gre/abicons/specFavor.png",
-					"description": "{Favor: Scyllas}\nFavor +${val} a round; boons\nat 2, 3 and 5"
+					"description": "{Favor: Scyllas}\nGains ${val} Favor every round. Grants boons at 2, 3 and 5 Favor."
 				},
 				"aomGreGod": {
 					"type": "AOM_GRE_GOD_POSEIDON",
@@ -965,7 +965,7 @@
 			"specialty": {
 				"name": "Pegasi",
 				"tooltip": "Creature bonus: Pegasi",
-				"description": "Increases the Attack and Defense of Pegasi and their upgrades by 20% for every 3 levels, and their Speed by 1.\n\n{Affinity}: Poseidon's god powers are stronger, see each spell."
+				"description": "Increases the Speed of Pegasi and their upgrades by 1, and their Attack and Defense skills by 20% for every 3 levels attained.\n\n{Affinity}: Poseidon's god powers are stronger, see each spell."
 			}
 		},
 		"images": {
@@ -1111,7 +1111,7 @@
 			"specialty": {
 				"name": "Toxotai",
 				"tooltip": "Creature bonus: Toxotai",
-				"description": "Increases the Attack and Defense of Toxotai and their upgrades by 20% for every 2 levels, and their Speed by 1.\n\n{Affinity}: Poseidon's god powers are stronger, see each spell."
+				"description": "Increases the Speed of Toxotai and their upgrades by 1, and their Attack and Defense skills by 20% for every 2 levels attained.\n\n{Affinity}: Poseidon's god powers are stronger, see each spell."
 			}
 		},
 		"images": {
@@ -1231,7 +1231,7 @@
 						"hades": true
 					},
 					"icon": "aom/gre/abicons/specHades.png",
-					"description": "{Lord of the Underworld}\n${val}% of fallen humanoids\nrise as Shades"
+					"description": "{Lord of the Underworld}\n${val}% of fallen humanoids rise as Shades."
 				},
 				"aomGreGod": {
 					"type": "AOM_GRE_GOD_HADES",
@@ -1280,7 +1280,7 @@
 			"specialty": {
 				"name": "Favor: Kerberoi",
 				"tooltip": "Favor: Kerberoi",
-				"description": "Favor +1 per round; boons at:\n{2 points}: Kerberoi gain Divinity for 2 rounds.\n{3 points}: Ares' Valor: Kerberoi attack once more this round.\n{5 points}: Dread of Hades: all enemies -2 Morale for 2 rounds.\n\n{Affinity}: Hades's god powers are stronger, see each spell."
+				"description": "Gains 1 Favor at the start of each round and receives a boon at each mark:\n{2 points}: Kerberoi gain Divinity for 2 rounds.\n{3 points}: Ares' Valor: Kerberoi attack once more this round.\n{5 points}: Dread of Hades: reduces the morale of all enemies by 2 for 2 rounds.\n\n{Affinity}: Hades's god powers are stronger, see each spell."
 			}
 		},
 		"images": {
@@ -1333,7 +1333,7 @@
 						"god": "hades"
 					},
 					"icon": "aom/gre/abicons/specFavor.png",
-					"description": "{Favor: Kerberoi}\nFavor +${val} a round; boons\nat 2, 3 and 5"
+					"description": "{Favor: Kerberoi}\nGains ${val} Favor every round. Grants boons at 2, 3 and 5 Favor."
 				},
 				"aomGreGod": {
 					"type": "AOM_GRE_GOD_HADES",
@@ -1382,7 +1382,7 @@
 			"specialty": {
 				"name": "Precision Master",
 				"tooltip": "Precision Master",
-				"description": "Precision grows with hero level, more so on lower-level creatures.\n\n{Affinity}: Hades's god powers are stronger, see each spell."
+				"description": "Casts Precision with increased effect, based on hero level compared to the level of the target unit (the bonus is greater when used on weaker units).\n\n{Affinity}: Hades's god powers are stronger, see each spell."
 			}
 		},
 		"images": {
@@ -1468,7 +1468,7 @@
 			"specialty": {
 				"name": "Favor: Toxotai",
 				"tooltip": "Favor: Toxotai",
-				"description": "Favor +1 per round; boons at:\n{2 points}: Toxotai gain Divinity for 2 rounds.\n{3 points}: Moon Arrows: Toxotai +30% ranged damage for 2 rounds.\n{5 points}: Dread of Hades: all enemies -2 Morale for 2 rounds.\n\n{Affinity}: Hades's god powers are stronger, see each spell."
+				"description": "Gains 1 Favor at the start of each round and receives a boon at each mark:\n{2 points}: Toxotai gain Divinity for 2 rounds.\n{3 points}: Moon Arrows: Toxotai deal 30% more ranged damage for 2 rounds.\n{5 points}: Dread of Hades: reduces the morale of all enemies by 2 for 2 rounds.\n\n{Affinity}: Hades's god powers are stronger, see each spell."
 			}
 		},
 		"images": {
@@ -1521,7 +1521,7 @@
 						"god": "hades"
 					},
 					"icon": "aom/gre/abicons/specFavor.png",
-					"description": "{Favor: Toxotai}\nFavor +${val} a round; boons\nat 2, 3 and 5"
+					"description": "{Favor: Toxotai}\nGains ${val} Favor every round. Grants boons at 2, 3 and 5 Favor."
 				},
 				"aomGreGod": {
 					"type": "AOM_GRE_GOD_HADES",
@@ -1656,7 +1656,7 @@
 			"specialty": {
 				"name": "Weakness Master",
 				"tooltip": "Weakness Master",
-				"description": "Weakness grows with hero level, more so on lower-level creatures.\n\n{Affinity}: Hades's god powers are stronger, see each spell."
+				"description": "Casts Weakness with increased effect, based on hero level compared to the level of the target unit (the bonus is greater when used on weaker units).\n\n{Affinity}: Hades's god powers are stronger, see each spell."
 			}
 		},
 		"images": {
@@ -1742,7 +1742,7 @@
 			"specialty": {
 				"name": "Sirens",
 				"tooltip": "Creature bonus: Sirens",
-				"description": "Increases the Attack and Defense of Sirens and their upgrades by 20% for every 5 levels, and their Speed by 1.\n\n{Affinity}: Hades's god powers are stronger, see each spell."
+				"description": "Increases the Speed of Sirens and their upgrades by 1, and their Attack and Defense skills by 20% for every 5 levels attained.\n\n{Affinity}: Hades's god powers are stronger, see each spell."
 			}
 		},
 		"images": {
@@ -1872,7 +1872,7 @@
 					"val": 5,
 					"valueType": "BASE_NUMBER",
 					"icon": "aom/gre/abicons/specHarvest.png",
-					"description": "{Harvest Goddess}\nEach round the army heals\n${val}% health, revives dead"
+					"description": "{Harvest Goddess}\nEach round the army heals ${val}% health, revives dead."
 				},
 				"aomGreGod": {
 					"type": "AOM_GRE_GOD_DEMETER",
@@ -1926,7 +1926,7 @@
 			"specialty": {
 				"name": "Favor: Hamadryads",
 				"tooltip": "Favor: Hamadryads",
-				"description": "Favor +1 per round; boons at:\n{2 points}: Hamadryads gain Divinity for 2 rounds.\n{3 points}: Wild Renewal: Hamadryads heal 30% of their health.\n{5 points}: Plenty: all living troops heal 30% of their health (no resurrection).\n\n{Affinity}: Demeter's god powers are stronger, see each spell."
+				"description": "Gains 1 Favor at the start of each round and receives a boon at each mark:\n{2 points}: Hamadryads gain Divinity for 2 rounds.\n{3 points}: Wild Renewal: Hamadryads heal 30% of their health.\n{5 points}: Plenty: all living troops heal 30% of their health (no resurrection).\n\n{Affinity}: Demeter's god powers are stronger, see each spell."
 			}
 		},
 		"images": {
@@ -1979,7 +1979,7 @@
 						"god": "demeter"
 					},
 					"icon": "aom/gre/abicons/specFavor.png",
-					"description": "{Favor: Hamadryads}\nFavor +${val} a round; boons\nat 2, 3 and 5"
+					"description": "{Favor: Hamadryads}\nGains ${val} Favor every round. Grants boons at 2, 3 and 5 Favor."
 				},
 				"aomGreGod": {
 					"type": "AOM_GRE_GOD_DEMETER",
@@ -2124,7 +2124,7 @@
 			"specialty": {
 				"name": "Death Ripple Master",
 				"tooltip": "Death Ripple Master",
-				"description": "Death Ripple grows with hero level, more so on lower-level creatures.\n\n{Affinity}: Demeter's god powers are stronger, see each spell."
+				"description": "Casts Death Ripple with increased effect, based on hero level compared to the level of the target unit (the bonus is greater when used on weaker units).\n\n{Affinity}: Demeter's god powers are stronger, see each spell."
 			}
 		},
 		"images": {
@@ -2215,7 +2215,7 @@
 			"specialty": {
 				"name": "+350 Gold",
 				"tooltip": "Resource bonus: +350 gold per day",
-				"description": "Provides the kingdom with an extra 350 gold per day.\n\n{Affinity}: Demeter's god powers are stronger, see each spell."
+				"description": "Adds 350 gold to the kingdom each day.\n\n{Affinity}: Demeter's god powers are stronger, see each spell."
 			}
 		},
 		"images": {
@@ -2311,7 +2311,7 @@
 			"specialty": {
 				"name": "Hamadryads",
 				"tooltip": "Creature bonus: Hamadryads",
-				"description": "Increases the Attack and Defense of Hamadryads and their upgrades by 20% for every 4 levels, and their Speed by 1.\n\n{Affinity}: Demeter's god powers are stronger, see each spell."
+				"description": "Increases the Speed of Hamadryads and their upgrades by 1, and their Attack and Defense skills by 20% for every 4 levels attained.\n\n{Affinity}: Demeter's god powers are stronger, see each spell."
 			}
 		},
 		"images": {

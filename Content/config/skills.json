@@ -111,7 +111,7 @@
 			}
 		},
 		"basic": {
-			"description": "{Basic Legends}\n\nEnlisting needs 1 rank less;\nin battle each different Legend hero on your side\ngives Legend heroes +1 Attack and Defense (max +2).\n\n{#F800F8|Link effects}\n {#002366|Odysseus}: Odysseus +2 Attack and Defense.\n {#D7D7D7|Leadership}: Legend heroes +1 Morale.\n {#D7D7D7|Offense}: Legend heroes a further +10% damage to myth units.\n {#D7D7D7|Temple Prayer}: +1 prayer at the start of battle for each Legend hero on the field.",
+			"description": "{Basic Legends}\n\nEnlisting needs 1 rank less;\nin battle each different Legend hero on your side\ngives Legend heroes +1 Attack and Defense (max +2).\n\n{#F800F8|Link effects}\n {#002366|Odysseus}: increases the Attack and Defense of Odysseus by 2.\n {#D7D7D7|Leadership}: increases the morale of Legend heroes by 1.\n {#D7D7D7|Offense}: Legend heroes deal a further 10% damage to myth units.\n {#D7D7D7|Temple Prayer}: adds 1 prayer at the start of battle for each Legend hero on the field.",
 			"images": {
 				"small": "aom/gre/skills/aomGreLegend_basic_32",
 				"medium": "aom/gre/skills/aomGreLegend_basic_44",
@@ -132,7 +132,7 @@
 			}
 		},
 		"advanced": {
-			"description": "{Advanced Legends}\n\nEnlisting needs 2 ranks less;\nin battle each different Legend hero on your side\ngives Legend heroes +1 Attack and Defense (max +3).\n\n{#F800F8|Link effects}\n {#002366|Odysseus}: Odysseus +2 Attack and Defense.\n {#D7D7D7|Leadership}: Legend heroes +1 Morale.\n {#D7D7D7|Offense}: Legend heroes a further +10% damage to myth units.\n {#D7D7D7|Temple Prayer}: +1 prayer at the start of battle for each Legend hero on the field.",
+			"description": "{Advanced Legends}\n\nEnlisting needs 2 ranks less;\nin battle each different Legend hero on your side\ngives Legend heroes +1 Attack and Defense (max +3).\n\n{#F800F8|Link effects}\n {#002366|Odysseus}: increases the Attack and Defense of Odysseus by 2.\n {#D7D7D7|Leadership}: increases the morale of Legend heroes by 1.\n {#D7D7D7|Offense}: Legend heroes deal a further 10% damage to myth units.\n {#D7D7D7|Temple Prayer}: adds 1 prayer at the start of battle for each Legend hero on the field.",
 			"images": {
 				"small": "aom/gre/skills/aomGreLegend_advanced_32",
 				"medium": "aom/gre/skills/aomGreLegend_advanced_44",
@@ -153,7 +153,7 @@
 			}
 		},
 		"expert": {
-			"description": "{Expert Legends}\n\nEnlisting needs 3 ranks less;\nin battle each different Legend hero on your side\ngives Legend heroes +1 Attack and Defense (max +4).\n\n{#F800F8|Link effects}\n {#002366|Odysseus}: Odysseus +2 Attack and Defense.\n {#D7D7D7|Leadership}: Legend heroes +1 Morale.\n {#D7D7D7|Offense}: Legend heroes a further +10% damage to myth units.\n {#D7D7D7|Temple Prayer}: +1 prayer at the start of battle for each Legend hero on the field.",
+			"description": "{Expert Legends}\n\nEnlisting needs 3 ranks less;\nin battle each different Legend hero on your side\ngives Legend heroes +1 Attack and Defense (max +4).\n\n{#F800F8|Link effects}\n {#002366|Odysseus}: increases the Attack and Defense of Odysseus by 2.\n {#D7D7D7|Leadership}: increases the morale of Legend heroes by 1.\n {#D7D7D7|Offense}: Legend heroes deal a further 10% damage to myth units.\n {#D7D7D7|Temple Prayer}: adds 1 prayer at the start of battle for each Legend hero on the field.",
 			"images": {
 				"small": "aom/gre/skills/aomGreLegend_expert_32",
 				"medium": "aom/gre/skills/aomGreLegend_expert_44",
@@ -263,7 +263,7 @@
 			}
 		},
 		"basic": {
-			"description": "{Basic Temple Prayer}\n\nGathers 1 prayer each round in battle, up to 3;\ncasting a Greek god power spends it all, +8% effect per point.\n\n{#F800F8|Link effects}\n {#002366|Orpheus}: Orpheus +2 Attack and Defense.\n {#D7D7D7|Wisdom}: +1 maximum prayer.\n {#D7D7D7|Mysticism}: starts each battle with 1 prayer.\n {#D7D7D7|Legends}: +1 prayer at the start of battle for each Legend hero on the field.",
+			"description": "{Basic Temple Prayer}\n\nGathers 1 prayer each round in battle, up to 3;\ncasting a Greek god power spends it all, increasing its effect by 8% per point.\n\n{#F800F8|Link effects}\n {#002366|Orpheus}: increases the Attack and Defense of Orpheus by 2.\n {#D7D7D7|Wisdom}: increases maximum prayer by 1.\n {#D7D7D7|Mysticism}: starts each battle with 1 prayer.\n {#D7D7D7|Legends}: adds 1 prayer at the start of battle for each Legend hero on the field.",
 			"images": {
 				"small": "aom/gre/skills/aomGrePray_basic_32",
 				"medium": "aom/gre/skills/aomGrePray_basic_44",
@@ -279,7 +279,7 @@
 			}
 		},
 		"advanced": {
-			"description": "{Advanced Temple Prayer}\n\nGathers 1 prayer each round in battle, up to 4;\ncasting a Greek god power spends it all, +8% effect per point.\n\n{#F800F8|Link effects}\n {#002366|Orpheus}: Orpheus +2 Attack and Defense.\n {#D7D7D7|Wisdom}: +1 maximum prayer.\n {#D7D7D7|Mysticism}: starts each battle with 1 prayer.\n {#D7D7D7|Legends}: +1 prayer at the start of battle for each Legend hero on the field.",
+			"description": "{Advanced Temple Prayer}\n\nGathers 1 prayer each round in battle, up to 4;\ncasting a Greek god power spends it all, increasing its effect by 8% per point.\n\n{#F800F8|Link effects}\n {#002366|Orpheus}: increases the Attack and Defense of Orpheus by 2.\n {#D7D7D7|Wisdom}: increases maximum prayer by 1.\n {#D7D7D7|Mysticism}: starts each battle with 1 prayer.\n {#D7D7D7|Legends}: adds 1 prayer at the start of battle for each Legend hero on the field.",
 			"images": {
 				"small": "aom/gre/skills/aomGrePray_advanced_32",
 				"medium": "aom/gre/skills/aomGrePray_advanced_44",
@@ -295,7 +295,7 @@
 			}
 		},
 		"expert": {
-			"description": "{Expert Temple Prayer}\n\nGathers 2 prayer each round in battle, up to 5;\ncasting a Greek god power spends it all, +8% effect per point.\n\n{#F800F8|Link effects}\n {#002366|Orpheus}: Orpheus +2 Attack and Defense.\n {#D7D7D7|Wisdom}: +1 maximum prayer.\n {#D7D7D7|Mysticism}: starts each battle with 1 prayer.\n {#D7D7D7|Legends}: +1 prayer at the start of battle for each Legend hero on the field.",
+			"description": "{Expert Temple Prayer}\n\nGathers 2 prayer each round in battle, up to 5;\ncasting a Greek god power spends it all, increasing its effect by 8% per point.\n\n{#F800F8|Link effects}\n {#002366|Orpheus}: increases the Attack and Defense of Orpheus by 2.\n {#D7D7D7|Wisdom}: increases maximum prayer by 1.\n {#D7D7D7|Mysticism}: starts each battle with 1 prayer.\n {#D7D7D7|Legends}: adds 1 prayer at the start of battle for each Legend hero on the field.",
 			"images": {
 				"small": "aom/gre/skills/aomGrePray_expert_32",
 				"medium": "aom/gre/skills/aomGrePray_expert_44",

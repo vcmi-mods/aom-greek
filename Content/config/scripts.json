@@ -19,7 +19,7 @@
 			},
 			"additionalProperties": false
 		},
-		"description": "{Extra Damage}\nAttacks deal ${val}% extra\ndamage"
+		"description": "{Extra Damage}\nAttacks deal ${val}% extra damage."
 	},
 	"aomGreRoar": {
 		"implements": "battleEvent",
@@ -31,7 +31,7 @@
 			"properties": {},
 			"additionalProperties": false
 		},
-		"description": "{Roar}\nFirst attack: enemies within\n2 hexes take ${val}% of it"
+		"description": "{Roar}\nThe first attack also deals ${val}% damage to enemies within 2 hexes."
 	},
 	"aomGreLure": {
 		"implements": "battleEvent",
@@ -43,7 +43,7 @@
 			"properties": {},
 			"additionalProperties": false
 		},
-		"description": "{Lure}\nEach round pulls in an enemy\nwithin ${val} hexes"
+		"description": "{Lure}\nEach round pulls in an enemy within ${val} hexes."
 	},
 	"aomGreHeads": {
 		"implements": "battleEvent",
@@ -59,7 +59,7 @@
 			},
 			"additionalProperties": false
 		},
-		"description": "{Regrowth}\nNew head each round: +${val}\nAttack, +1 retal."
+		"description": "{Regrowth}\nEach round grows a head, gaining +${val} Attack and 1 more retaliation."
 	},
 	"aomGreGrow": {
 		"implements": "battleEvent",
@@ -78,7 +78,7 @@
 			},
 			"additionalProperties": false
 		},
-		"description": "{Battle Fury}\n+${val} Attack per enemy\nstack destroyed"
+		"description": "{Battle Fury}\nIncreases Attack by ${val} for each enemy stack destroyed."
 	},
 	"aomGreMentor": {
 		"implements": "battleEvent",
@@ -90,7 +90,7 @@
 			"properties": {},
 			"additionalProperties": false
 		},
-		"description": "{Mentor}\nEach round heals allies\nwithin 3 hexes by ${val}% (no resurrection)"
+		"description": "{Mentor}\nEach round heals allies within 3 hexes by ${val}% (no resurrection)."
 	},
 	"aomGreStone": {
 		"implements": "battleEvent",
@@ -109,7 +109,7 @@
 			},
 			"additionalProperties": false
 		},
-		"description": "{Petrify}\n${val}% chance to petrify\nthe target for 1 round"
+		"description": "{Petrify}\nHas a ${val}% chance to petrify the target for 1 round."
 	},
 	"aomGreAura": {
 		"implements": "battleEvent",
@@ -125,7 +125,7 @@
 			},
 			"additionalProperties": false
 		},
-		"description": "{Adjacent Bonus}\nAdjacent allies gain a bonus"
+		"description": "{Adjacent Bonus}\nAdjacent allies gain a bonus."
 	},
 	"aomGreSear": {
 		"implements": "battleEvent",
@@ -137,7 +137,7 @@
 			"properties": {},
 			"additionalProperties": false
 		},
-		"description": "{Seared Necks}\nA head-grower it hits grows\nno head next round"
+		"description": "{Seared Necks}\nA head-grower it hits grows no head next round."
 	},
 	"aomGreRise": {
 		"implements": "battleEvent",
@@ -153,7 +153,7 @@
 			},
 			"additionalProperties": false
 		},
-		"description": "{Underworld Rising}\n${val}% of fallen friendly\nhumanoids rise as Shades"
+		"description": "{Underworld Rising}\n${val}% of fallen friendly humanoids rise as Shades."
 	},
 	"aomGreWolf": {
 		"implements": "battleEvent",
@@ -165,7 +165,7 @@
 			"properties": {},
 			"additionalProperties": false
 		},
-		"description": "{Feral Surge}\n${val}% of humanoids it\nkills rise as wolves"
+		"description": "{Feral Surge}\n${val}% of humanoids it kills rise as wolves."
 	},
 	"aomGreToss": {
 		"implements": "battleEvent",
@@ -181,7 +181,7 @@
 			},
 			"additionalProperties": false
 		},
-		"description": "{Displacing Attack}\nMoves the target after\nattacking"
+		"description": "{Displacing Attack}\nMoves the target after attacking."
 	},
 	"aomGreVolley": {
 		"implements": "battleEvent",
@@ -193,7 +193,7 @@
 			"properties": {},
 			"additionalProperties": false
 		},
-		"description": "{Volley}\nOnce per battle a shot hits\nall around the target"
+		"description": "{Volley}\nOnce per battle a shot hits all around the target."
 	},
 	"aomGreBurst": {
 		"implements": "battleEvent",
@@ -205,7 +205,7 @@
 			"properties": {},
 			"additionalProperties": false
 		},
-		"description": "{Shell Burst}\nWhen killed, damages\nadjacent enemies"
+		"description": "{Shell Burst}\nWhen killed, damages adjacent enemies."
 	},
 	"aomGrePetro": {
 		"implements": "battleEvent",
@@ -217,7 +217,7 @@
 			"properties": {},
 			"additionalProperties": false
 		},
-		"description": "{Greek Petrobolos}\nWith Ballistics replaces the\ncatapult"
+		"description": "{Greek Petrobolos}\nWith Ballistics replaces the catapult."
 	},
 	"aomGrePetroWM": {
 		"implements": "battleEvent",
@@ -229,7 +229,7 @@
 			"properties": {},
 			"additionalProperties": false
 		},
-		"description": "{Greek Petrobolos}\nBoulders, fire boulders,\nextra siege shots"
+		"description": "{Greek Petrobolos}\nBoulders, fire boulders, extra siege shots."
 	},
 	"aomGreBurn": {
 		"implements": "battleEvent",
@@ -241,7 +241,7 @@
 			"properties": {},
 			"additionalProperties": false
 		},
-		"description": "{Burning}\nTakes ${val} fire damage\neach round"
+		"description": "{Burning}\nTakes ${val} fire damage each round."
 	},
 	"aomGreZeus": {
 		"implements": "battleEvent",
@@ -257,7 +257,7 @@
 			},
 			"additionalProperties": false
 		},
-		"description": "{King of the Gods}\nLegends +${val} Attack, +1\nSpeed; +1 Attack each"
+		"description": "{King of the Gods}\nLegends gain +${val} Attack and +1 Speed. Each one grants your army +1 Attack."
 	},
 	"aomGreTide": {
 		"implements": "battleEvent",
@@ -269,7 +269,7 @@
 			"properties": {},
 			"additionalProperties": false
 		},
-		"description": "{Lord of the Seas}\nA wave pushes back enemy\nground troops at the start"
+		"description": "{Lord of the Seas}\nA wave pushes back enemy ground troops at the start."
 	},
 	"aomGreFavor": {
 		"implements": "battleEvent",
@@ -291,7 +291,7 @@
 			},
 			"additionalProperties": false
 		},
-		"description": "{Favor}\nFavor +${val} per round;\nboons at 2, 3 and 5"
+		"description": "{Favor}\nGains ${val} Favor every round. Grants boons at 2, 3 and 5 Favor."
 	},
 	"aomGreHarvest": {
 		"implements": "battleEvent",
@@ -303,7 +303,7 @@
 			"properties": {},
 			"additionalProperties": false
 		},
-		"description": "{Harvest Goddess}\nHeals ${val}% of health each\nround, revives dead"
+		"description": "{Harvest Goddess}\nHeals ${val}% of health every round, revives dead."
 	},
 	"aomGreDamage": {
 		"implements": "spellEffect",
@@ -394,7 +394,7 @@
 			},
 			"additionalProperties": false
 		},
-		"description": "{God Site}\nThe effect of a Greek god-\npower site each round."
+		"description": "{God Site}\nThe effect of a Greek god- power site each round."
 	},
 	"aomGreWithered": {
 		"implements": "battleEvent",
@@ -413,7 +413,7 @@
 			},
 			"additionalProperties": false
 		},
-		"description": "{Withered}\nCannot heal."
+		"description": "{Withered}\nThis unit cannot be healed."
 	},
 	"aomGrePigBack": {
 		"implements": "battleEvent",
@@ -432,7 +432,7 @@
 			},
 			"additionalProperties": false
 		},
-		"description": "{Swine Curse}\nTurned into a pig; changes\nback in a few rounds."
+		"description": "{Swine Curse}\nTurned into a pig. Changes back in a few rounds."
 	},
 	"aomGrePray": {
 		"implements": "battleEvent",
@@ -444,7 +444,7 @@
 			"properties": {},
 			"additionalProperties": false
 		},
-		"description": "{Temple Prayer}\nGathers prayer in battle,\nspent on Greek god powers."
+		"description": "{Temple Prayer}\nGathers prayer in battle, spent on Greek god powers."
 	},
 	"aomGreLegend": {
 		"implements": "battleEvent",
@@ -456,7 +456,7 @@
 			"properties": {},
 			"additionalProperties": false
 		},
-		"description": "{Legends}\nLegends +1 Attack and\nDefense per Legend"
+		"description": "{Legends}\nEach Legend in the army increases the Attack and Defense of Legends by 1."
 	},
 	"aomGreEpic": {
 		"implements": "spellEffect",
@@ -481,7 +481,7 @@
 			},
 			"additionalProperties": false
 		},
-		"description": "{Patroclus' Vengeance}\nFirst stack lost: army\n+${val} Attack, +1 Speed"
+		"description": "{Patroclus' Vengeance}\nWhen the first stack is lost, your army gains +${val} Attack and +1 Speed."
 	},
 	"aomGreSwarm": {
 		"implements": "battleEvent",
@@ -500,7 +500,7 @@
 			},
 			"additionalProperties": false
 		},
-		"description": "{Swarm}\nAnt Myrmidons +${val}% each\nround, max ${cap}×"
+		"description": "{Swarm}\nAnt Myrmidons grow by ${val}% every round, up to ${cap} times their number."
 	},
 	"aomGreSwarmStrike": {
 		"implements": "battleEvent",
@@ -512,7 +512,7 @@
 			"properties": {},
 			"additionalProperties": false
 		},
-		"description": "{Swarm Strike}\n+${val}% damage per other\nally beside the target"
+		"description": "{Swarm Strike}\nDeals ${val}% extra damage for each other ally beside the target."
 	},
 	"aomGreWrath": {
 		"implements": "spellEffect",
@@ -537,6 +537,6 @@
 			},
 			"additionalProperties": false
 		},
-		"description": "{Relic}\nBattle effects of the\nthree Greek relic sets"
+		"description": "{Relic}\nBattle effects of the three Greek relic sets."
 	}
 }
