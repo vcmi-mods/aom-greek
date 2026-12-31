@@ -37,6 +37,7 @@ The Greek town of **Age of Mythology: Retold**, where battle-hardened veterans b
 ## Optional submods
 
 - **Wiki page**: explains the mechanics in the in-game wiki.
+- **Stack Experience** (off by default): turns on stack experience for the whole game. Without it Hoplite and Toxotes veterans cannot enlist as Legend heroes at the Hero Shrine. Creatures of the original game get rank bonuses only with In The Wake of Gods.
 - **Compatibility** with Atlantis, Norse, Aztec, Egyptian, Shenzhou and Takamagahara: loads by itself when that mod is enabled, so their myth units count as myth units here too.
 
 ## Requirements
@@ -88,6 +89,7 @@ Models, animations, sounds and music come from **Age of Mythology: Retold** (© 
 ## 可选子模组
 
 - **百科**：在游戏内百科里讲解本城机制。
+- **兵种经验**（默认关闭）：为整局游戏开启兵种经验。英雄祠的入谱（老兵成为谱上英雄）要开了才能用。原版的兵要另装 In The Wake of Gods 才有等级加成。
 - **兼容**大西洲、北欧、阿兹特克、埃及、神州、高天原：对方启用时自动加载，让它们的神话兵在本城的能力里也算神话单位。
 
 ## 需求

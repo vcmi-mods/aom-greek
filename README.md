@@ -21,9 +21,10 @@
 - Artifacts: the Gifts of Olympus set (8 components and 1 combination artifact), the four trophies, and 21 Greek relics in three sets that combine into the Altar of Olympus, the Golden Fleece and the Nest of Echidna
 - Tavern rumors
 
-Submods (optional, enabled by default):
+Submods (optional, enabled by default unless noted):
 
 - **Greek Wiki Page** (希腊百科): adds a glossary page to the in-game wiki explaining the Roll of Heroes and enlisting, patron gods and Favor, god powers, Temple Prayer, Ages, the Trials of the Heroes and the Temple of Olympus.
+- **Stack Experience** (兵种经验, off by default): turns on stack experience for the whole game, so that Hoplite and Toxotes veterans can enlist as Legend heroes at the Hero Shrine. Creatures of the original game get rank bonuses only with Stack Experience of [In The Wake of Gods](https://github.com/vcmi-mods/wake-of-gods).
 - **Compatibility with Atlantis, Norse, Aztec, Egypt, Shenzhou and Takamagahara** (six submods): load only when [Age of Mythology: Atlantis](https://github.com/vcmi-mods/aom-atlantean), [Norse](https://github.com/vcmi-mods/aom-norse), [Aztec](https://github.com/vcmi-mods/aom-aztec), [Egyptian](https://github.com/vcmi-mods/aom-egyptian), [Shenzhou](https://github.com/vcmi-mods/aom-shenzhou) or [Takamagahara](https://github.com/vcmi-mods/aom-takamagahara) is enabled, and make their myth units count as myth units for the Greek Legend heroes (Myth Slayer and similar abilities).
 
 Languages: English (base) and Chinese. Players using any other game language get English.
