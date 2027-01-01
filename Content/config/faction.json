@@ -1,7 +1,7 @@
 {
 	"aomGreek": {
 		"name": "Greeks",
-		"description": "{Greeks}\nAlignment: Good, Lawful\nNative terrain: Grass\nLocation: Enroth, the Aegean\nThe Greeks build their city-states between the mountains and the bays and worship four patron gods: Zeus, Poseidon, Hades and Demeter. Hoplites form the phalanx, archers shoot from behind, and Pegasi, Hamadryads, Nemean Lions and Sirens step out of the myths to fight for the city; veterans who swear their oath before the Hero Shrine become heroes of legend. On the day the temple on Mount Olympus is finished, the gods crown the heroes themselves.",
+		"description": "{Greeks}\nAlignment: Good, Lawful\nNative terrain: Grass\nLocation: Enroth, the Aegean\nThe Greeks build their city-states between the mountains and the bays and worship four patron gods: Zeus, Poseidon, Hades and Demeter. Hoplites form the phalanx, archers shoot from behind, and Pegasi, Hamadryads, Nemean Lions and Sirens step out of the myths to fight for the city; veterans who swear their oath before the Hero Shrine become heroes of legend. On the day the temple on Mount Olympus is finished, the gods crown the heroes themselves.\n\n{How to play}: every hero serves a patron god and receives a blessing at the Temple of the Patrons. Veteran Hoplites and Toxotes can be enlisted in town as heroes of legend, such as Achilles and Odysseus. This needs stack experience, so turn on the Stack Experience submod. The in-game wiki (F1) has a full page.",
 		"alignment": "good",
 		"nativeTerrain": [
 			"grass"
@@ -498,7 +498,7 @@
 					"cost": {
 						"gold": 1500,
 						"ore": 5,
-						"crystal": 2
+						"mercury": 2
 					},
 					"requires": [
 						"allOf",
@@ -516,7 +516,7 @@
 					"cost": {
 						"gold": 1500,
 						"ore": 5,
-						"crystal": 2
+						"mercury": 2
 					},
 					"upgrades": "dwellingLvl3"
 				},
@@ -526,7 +526,7 @@
 					"cost": {
 						"gold": 1500,
 						"ore": 5,
-						"crystal": 2
+						"mercury": 2
 					},
 					"upgrades": "dwellingUpLvl3",
 					"mode": "auto"
@@ -537,7 +537,7 @@
 					"cost": {
 						"gold": 2000,
 						"wood": 5,
-						"crystal": 3
+						"sulfur": 3
 					},
 					"requires": [
 						"allOf",
@@ -555,7 +555,7 @@
 					"cost": {
 						"gold": 2000,
 						"wood": 5,
-						"crystal": 3
+						"sulfur": 3
 					},
 					"upgrades": "dwellingLvl4"
 				},
@@ -565,7 +565,7 @@
 					"cost": {
 						"gold": 2000,
 						"wood": 5,
-						"crystal": 3
+						"sulfur": 3
 					},
 					"upgrades": "dwellingUpLvl4",
 					"mode": "auto"
@@ -617,7 +617,7 @@
 						"gold": 3000,
 						"wood": 5,
 						"ore": 5,
-						"crystal": 5
+						"gems": 5
 					},
 					"requires": [
 						"allOf",
@@ -635,7 +635,7 @@
 					"cost": {
 						"gold": 4000,
 						"ore": 5,
-						"crystal": 5
+						"gems": 5
 					},
 					"upgrades": "dwellingLvl6"
 				},
@@ -645,7 +645,7 @@
 					"cost": {
 						"gold": 4000,
 						"ore": 5,
-						"crystal": 5
+						"gems": 5
 					},
 					"upgrades": "dwellingUpLvl6",
 					"mode": "auto"
@@ -680,7 +680,8 @@
 					"cost": {
 						"gold": 6000,
 						"ore": 10,
-						"crystal": 10
+						"mercury": 5,
+						"crystal": 5
 					},
 					"upgrades": "dwellingLvl7"
 				},
@@ -690,7 +691,8 @@
 					"cost": {
 						"gold": 6000,
 						"ore": 10,
-						"crystal": 10
+						"sulfur": 5,
+						"crystal": 5
 					},
 					"upgrades": "dwellingUpLvl7",
 					"mode": "auto"
