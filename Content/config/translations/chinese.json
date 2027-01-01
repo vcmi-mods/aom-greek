@@ -897,7 +897,7 @@
 	"creatures.aom-greek.aomGreToxotesScout.bonus.b0_no_distance_penalty": "{鹰眼}\n任意射程造成全额伤害。",
 	"creatures.aom-greek.aomGreToxotesScout.name.plural": "轻装游射手",
 	"creatures.aom-greek.aomGreToxotesScout.name.singular": "轻装游射手",
-	"faction.aom-greek.aomGreek.description": "{希腊}\n种族阵营： 正义，守序\n种族地形： 草地\n所在地： 恩洛斯大陆-爱琴海\n希腊人在群山与海湾之间建起城邦，敬奉宙斯、波塞冬、哈迪斯和德墨忒尔四位主神。重甲兵结成方阵，弓兵在后放箭，天马、树神、涅墨亚狮子和塞壬从神话里走出来为城邦而战；老兵在英雄祠前立誓，便能成为谱上的英雄。奥林匹斯山顶的圣殿建成之日，众神会亲自为英雄们加冕。",
+	"faction.aom-greek.aomGreek.description": "{希腊}\n种族阵营： 正义，守序\n种族地形： 草地\n所在地： 恩洛斯大陆-爱琴海\n希腊人在群山与海湾之间建起城邦，敬奉宙斯、波塞冬、哈迪斯和德墨忒尔四位主神。重甲兵结成方阵，弓兵在后放箭，天马、树神、涅墨亚狮子和塞壬从神话里走出来为城邦而战；老兵在英雄祠前立誓，便能成为谱上的英雄。奥林匹斯山顶的圣殿建成之日，众神会亲自为英雄们加冕。\n\n{玩法}：每位英雄侍奉一位主神，到主神神殿可得到祝福。有经验的重甲兵和希腊弓兵可以在城里入谱，成为阿喀琉斯、奥德修斯这样的谱上英雄。入谱需要兵种经验，请启用“兵种经验”子模组。详见游戏内百科（F1）。",
 	"faction.aom-greek.aomGreek.name": "希腊",
 	"faction.aom-greek.aomGreek.randomName.0": "雅典",
 	"faction.aom-greek.aomGreek.randomName.1": "斯巴达",
